@@ -1,0 +1,25 @@
+278                            CALCULATIONS OF CELESTIAL NAVIGATION
+
+
+          ha 16° 14.6'                                     a2         0.3'
+         St-p    -3.3'                                    -1°       -60.0'
+          Ho 16° 11.3'
+                                                         sum        - 8.1'
+               June 2                                     Ho    16° 11.3'
+         WT 5h24m49s ΑΜ                                  Lat    16° 03.2'
+         WE      (S)23s                              Since LHA          is an entering value in all three correc-
+               h m s
+          ZT 5 25 12                              tion tables, and since this is affected by the longitude, other
+          ZD (+)7                                 observations, if available, should be solved and plotted
+         UT 12h25m12s June 2                      first, to obtain a good longitude for the Polaris solution. For
+         12h 71° 26.9'                            greater accuracy, particularly in higher latitudes, and espe-
+        m s                                       cially if considerable doubt exists as to the longitude, it is
+      25 12     6° 19.0'                          good practice to find the azimuth of Polaris and draw the
+  GHA          77° 45.9'                          line of position perpendicular to it, through the point de-
+          λ   110° 07.3'W                         fined by the latitude found in the computation and the lon-
+  LHA         327° 38.8'                          gitude used in the solution. The azimuth at various latitudes
+                                                  to 65°N is given below the Polaris corrections. This table
+              Polaris                             can be extrapolated to higher latitudes, but Polaris would
+        a0        51.2'                           not ordinarily be used much beyond latitude 65°. In the ex-
+        a1         0.4'                           ample given above the azimuth is 000.8°.
+

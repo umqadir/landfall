@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alphard</name>
+  <!-- Q130068 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>1634852</oid>
+    <oname>* alf Hya</oname>
+    <otype>*</otype>
+    <jpos>09:27:35.24 -08:39:30.9</jpos>
+    <jradeg>141.896844596</jradeg>
+    <jdedeg>-8.658599532</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.67</errRAmas><errDEmas>1.14</errDEmas>
+    <pm>
+      <v>37.59</v><e>0.23</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>336.1</pa>
+      <pmRA>-15.23</pmRA><epmRA>0.13</epmRA>
+      <pmDE>34.37</pmDE><epmDE>0.19</epmDE>
+    </pm>
+    <plx><v>18.09</v><e>0.18</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-4.561</v><e>0.0001</e><q>A</q><r>2018A&amp;A...616A...7S</r></Vel>
+    <spType>K3IIIa</spType><spNum>0.00021200.001E.0000000000000000</spNum>
+    <alias>2MASS J09273524-0839308</alias>
+    <alias>* 30 Hya</alias>
+    <alias>* alf Hya</alias>
+    <alias>BD-08 2680</alias>
+    <alias>CCDM J09277-0841A</alias>
+    <alias>CSI-08 2680 1</alias>
+    <alias>CSV 101049</alias>
+    <alias>FK5 354</alias>
+    <alias>Gaia DR2 5741512800984781824</alias>
+    <alias>GC 13044</alias>
+    <alias>GCRV 6136</alias>
+    <alias>GEN# +1.00081797</alias>
+    <alias>GSC 05460-01592</alias>
+    <alias>HD 81797</alias>
+    <alias>[HFE83] 657</alias>
+    <alias>HIC 46390</alias>
+    <alias>HIP 46390</alias>
+    <alias>HR 3748</alias>
+    <alias>IDS 09227-0814 A</alias>
+    <alias>IRAS 09251-0826</alias>
+    <alias>IRC -10217</alias>
+    <alias>JP11 1813</alias>
+    <alias>[L91b] 151</alias>
+    <alias>N30 2249</alias>
+    <alias>NAME Alphard</alias>
+    <alias>NSV 4496</alias>
+    <alias>PLX 2247</alias>
+    <alias>PLX 2247.00</alias>
+    <alias>PMC 90-93 253</alias>
+    <alias>PPM 192393</alias>
+    <alias>RAFGL 1353</alias>
+    <alias>ROT 1471</alias>
+    <alias>SACS 209</alias>
+    <alias>SAO 136871</alias>
+    <alias>SKY# 18272</alias>
+    <alias>SV* P 621</alias>
+    <alias>SV* SVS 75</alias>
+    <alias>TD1 13937</alias>
+    <alias>TIC 46799297</alias>
+    <alias>TYC 5460-1592-1</alias>
+    <alias>UBV 9023</alias>
+    <alias>UBV M 15411</alias>
+    <alias>WDS J09276-0840A</alias>
+    <alias>WEB 8768</alias>
+    <alias>YZ 98 3683</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:36:36z)==== -->

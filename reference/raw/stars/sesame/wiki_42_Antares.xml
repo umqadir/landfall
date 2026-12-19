@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Antares</name>
+  <!-- Q130132 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>2401703</oid>
+    <oname>* alf Sco</oname>
+    <otype>s*r</otype>
+    <jpos>16:29:24.45 -26:25:55.2</jpos>
+    <jradeg>247.35191542</jradeg>
+    <jdedeg>-26.432002612</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>10.71</errRAmas><errDEmas>6.68</errDEmas>
+    <pm>
+      <v>26.26</v><e>1.44</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>207</pa>
+      <pmRA>-12.11</pmRA><epmRA>0.76</epmRA>
+      <pmDE>-23.30</pmDE><epmDE>1.22</epmDE>
+    </pm>
+    <plx><v>5.89</v><e>1.00</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-3.50</v><e>0.8</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>M1.5Iab+B2Vn</spType><spNum>0.00026700.000C.0000001000100000</spNum>
+    <alias>* 21 Sco</alias>
+    <alias>2MASS J16292443-2625549</alias>
+    <alias>AAVSO 1623-26</alias>
+    <alias>ADS 10074 A</alias>
+    <alias>* alf Sco</alias>
+    <alias>* alf Sco A</alias>
+    <alias>CCDM J16294-2626A</alias>
+    <alias>CD-26 11359</alias>
+    <alias>Ced 132</alias>
+    <alias>CMC 184415</alias>
+    <alias>CPD-26 5648</alias>
+    <alias>CSI-26 11359 21</alias>
+    <alias>CSI-26 11359 23</alias>
+    <alias>DG 141</alias>
+    <alias>Elia 2-74</alias>
+    <alias>FK5 616</alias>
+    <alias>GC 22157</alias>
+    <alias>GCRV 9479</alias>
+    <alias>GEN# +1.00148478</alias>
+    <alias>GEN# +1.00148479</alias>
+    <alias>GN 16.26.3</alias>
+    <alias>** GNT 1A</alias>
+    <alias>GSC 06803-02158</alias>
+    <alias>HD 148478</alias>
+    <alias>HIC 80763</alias>
+    <alias>HIP 80763</alias>
+    <alias>HR 6134</alias>
+    <alias>IDS 16233-2613 A</alias>
+    <alias>IRAS 16262-2619</alias>
+    <alias>IRC -30265</alias>
+    <alias>LBN 1108</alias>
+    <alias>LBN 351.88+15.11</alias>
+    <alias>N30 3686</alias>
+    <alias>NAME Antares</alias>
+    <alias>PLX 3741</alias>
+    <alias>PMC 90-93 439</alias>
+    <alias>PPM 265579</alias>
+    <alias>RAFGL 1863</alias>
+    <alias>ROT 2345</alias>
+    <alias>SAO 184415</alias>
+    <alias>SKY# 29714</alias>
+    <alias>SRS 30616</alias>
+    <alias>TD1 19208</alias>
+    <alias>TIC 175934060</alias>
+    <alias>TYC 6803-2158-1</alias>
+    <alias>UBV 21661</alias>
+    <alias>UBV M 21449</alias>
+    <alias>V* alf Sco</alias>
+    <alias>VDB 107</alias>
+    <alias>WDS J16294-2626A</alias>
+    <alias>WEB 13658</alias>
+    <alias>WISEA J162924.49-262554.8</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:38:21z)==== -->

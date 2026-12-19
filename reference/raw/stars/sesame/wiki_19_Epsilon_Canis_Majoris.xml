@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Epsilon Canis Majoris</name>
+  <!-- Q130043 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 192ms [192] -->
+    <oid>948520</oid>
+    <oname>* eps CMa</oname>
+    <otype>*</otype>
+    <jpos>06:58:37.54 -28:58:19.5</jpos>
+    <jradeg>104.656453151</jradeg>
+    <jdedeg>-28.972086157</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.40</errRAmas><errDEmas>0.97</errDEmas>
+    <pm>
+      <v>3.50</v><e>0.19</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>68</pa>
+      <pmRA>3.24</pmRA><epmRA>0.16</epmRA>
+      <pmDE>1.33</pmDE><epmDE>0.11</epmDE>
+    </pm>
+    <plx><v>8.05</v><e>0.14</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>27.30</v><e>0.4</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>B1.5II</spType><spNum>0.00007300.0018.0000000000000000</spNum>
+    <alias>1AXG J065840-2857</alias>
+    <alias>1RXS J065837.3-285814</alias>
+    <alias>* 21 CMa</alias>
+    <alias>2EUVE J0658-28.9</alias>
+    <alias>2MASS J06583754-2858197</alias>
+    <alias>2RE J0658-285</alias>
+    <alias>2RE J065836-285810</alias>
+    <alias>2XMM J065837.5-285820</alias>
+    <alias>ADS 5654 A</alias>
+    <alias>AKARI-IRC-V1 J0658375-285820</alias>
+    <alias>ALS 14800</alias>
+    <alias>CCDM J06586-2858A</alias>
+    <alias>CD-28 3666</alias>
+    <alias>CEL 1473</alias>
+    <alias>CPD-28 1586</alias>
+    <alias>** CPO 7A</alias>
+    <alias>CSI-28 3666 21</alias>
+    <alias>* eps CMa</alias>
+    <alias>EUVE J0658-28.9</alias>
+    <alias>FK5 268</alias>
+    <alias>GC 9188</alias>
+    <alias>GCRV 4590</alias>
+    <alias>GEN# +1.00052089</alias>
+    <alias>GSC 06535-03619</alias>
+    <alias>HD 52089</alias>
+    <alias>HIC 33579</alias>
+    <alias>HIP 33579</alias>
+    <alias>HR 2618</alias>
+    <alias>IDS 06547-2850 A</alias>
+    <alias>IRAS 06566-2854</alias>
+    <alias>IRC -30071</alias>
+    <alias>JP11 1473</alias>
+    <alias>MCW 492</alias>
+    <alias>N30 1515</alias>
+    <alias>NAME Adhara</alias>
+    <alias>PMC 90-93 192</alias>
+    <alias>PPM 251347</alias>
+    <alias>RE J0658-285</alias>
+    <alias>RE J065836-285811</alias>
+    <alias>ROT 1127</alias>
+    <alias>RX J0658.6-2858</alias>
+    <alias>SACS 151</alias>
+    <alias>SAO 172676</alias>
+    <alias>SKY# 12435</alias>
+    <alias>SRS 30268</alias>
+    <alias>TD1 8751</alias>
+    <alias>TIC 63198307</alias>
+    <alias>TYC 6535-3619-1</alias>
+    <alias>UBV 6891</alias>
+    <alias>UBV M 12697</alias>
+    <alias>uvby98 100052089</alias>
+    <alias>WDS J06586-2858A</alias>
+    <alias>WEB 6753</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:35:53z)==== -->

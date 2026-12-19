@@ -1,0 +1,80 @@
+                                                            TIME                                                          319
+
+        CE (F) 4m25s 1600 May 18                                good comparing watch should be compared with the radio
+       corr. (+)0m05s (diff. × rate) (8.5d x 0.6s/d)            signal, and this watch used to determine chronometer error,
+                                                                as indicated in Example 3, substituting the watch for chro-
+    (4) CE (F) 4m30s 0530 May 27
+                                                                nometer A.
+     Because GMT is on a 24 hour basis and chronometer
+                                                                1711. Watch Time
+time on a 12 hour basis, a 12 hour ambiguity exists. This is
+ignored in finding chronometer error. However, if chro-
+                                                                     Watch time (WT) is usually an approximation of zone
+nometer error is applied to chronometer time to find GMT,
+                                                                time, except that for timing celestial observations it is easi-
+a 12 hour error can result. This can be resolved by mentally
+                                                                est to set a comparing watch to GMT. If the watch has a sec-
+applying the zone description to local time to obtain
+                                                                ond-setting hand, the watch can be set exactly to ZT or
+approximate GMT. A time diagram can be used for resolv-
+                                                                GMT, and the time is so designated. If the watch is not set
+ing doubt as to approximate GMT with date. If the Sun for
+                                                                exactly to one of these times, the difference is known as
+the kind of time used (mean or apparent) is between the
+                                                                watch error (WE), labeled fast (F) or slow (S) to indicate
+lower branches of two time meridians (as the standard
+                                                                whether the watch is ahead of or behind the correct time. If
+meridian for local time, and ZT 0 or Zulu meridian for
+                                                                a watch is to be set exactly to ZT or GMT, set it to some
+GMT, the date at the place farther east is one day later than
+                                                                whole minute slightly ahead of the correct time and
+at the place farther west).
+                                                                stopped. When the set time arrives, start the watch and
+                                                                check it for accuracy.
+Example 2: On August 14 the DR long. of a ship is about
+124°E, and the zone time is about 0500. Chronometer error
+                                                                Example 1: A chronometer 9m46s fast on GMT reads
+is 12m27s slow.                                                 approximately 7h23m. At the next whole five minutes of
+Required: GMT and date when the chronometer reads               GMT a comparing watch is to be set to GMT exactly.
+8h44m22s                                                        Required: (1) What should the watch read at the moment of
+                                                                starting? (2) What should the chronometer read?
+Solution:
+         ZT 0500 Aug 14                                         Solutions:
+         ZD +(-8)                                                         C 7h23m00s
+        GMT 2100 Aug 13
+                                                                         CE (F) 9m46s
+          C    8h44m22s
+                                                                        GMT 7h13m14s
+         CE (S) 12m27s
+                                                                    (1)GMT 7h15m00s (next whole 5m)
+        GMT     20h56m49s                                               CE (F) 9m46s
+                                                                    (2) C 7h24m46s
+      The A chronometer, usually the best (having the most
+nearly uniform rate), is compared directly with the time sig-
+nal. Other chronometers, designated B, C, etc., may then be          The UTC (GMT) may be in offset by 12h, but if the
+compared with the A chronometer.                                watch is graduated to 12 hours, this will not be reflected. If
+                                                                a watch with a 24-hour dial is used, the actual GMT should
+Example 3: At GMT 1400 chronometer A is checked by              be applied.
+time signal, and found to read 1h57m09s. A little later, when        If watch error is to be determined, it is done by compar-
+                                                                ing the reading of the watch with that of the chronometer at
+it reads 2h05m00s chronometer B reads 2h11m38s?
+                                                                a selected moment. This may be at some selected GMT, as
+Required: (1) Error of chronometer A. (2) Error of chro-
+                                                                in Example 1.
+nometer B.
+                                                                Example 2: If, in example 1, the watch had read 7h14m48s
+Solutions:
+                                                                at the moment the chronometer read 7h24m46s, what would
+       GMT 14h00m00s                                            be the watch error on GMT?
+         CA 1h57m09s
+    (1) CEA     (S) 2m51s
+         CA     2h05m00s                                        Solutions:
+                                                                    GMT 7h15m00s
+       GMT 14h07m51s
+                                                                     WT 7h14m48s
+        CB 2h11m38s
+                                                                     WE    (S) 12s
+    (2) CEB (F) 3m47s
+                                                                     A more convenient chronometer time might be
+    If time signals are not available at the chronometer, a     selected, as a whole minute. The possible 12h error is not of
+

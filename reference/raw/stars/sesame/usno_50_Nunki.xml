@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Nunki</name>
+  <!-- Q130161 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 343ms [343] -->
+    <oid>2503532</oid>
+    <oname>* sig Sgr</oname>
+    <otype>**</otype>
+    <jpos>18:55:15.92 -26:17:48.2</jpos>
+    <jradeg>283.816360406</jradeg>
+    <jdedeg>-26.296724115</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>2.55</errRAmas><errDEmas>1.67</errDEmas>
+    <pm>
+      <v>55.53</v><e>0.35</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>164.2</pa>
+      <pmRA>15.14</pmRA><epmRA>0.19</epmRA>
+      <pmDE>-53.43</pmDE><epmDE>0.29</epmDE>
+    </pm>
+    <plx><v>14.32</v><e>0.29</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-11.2</v><e>2</e><q>B</q><r>1979IAUS...30...57E</r></Vel>
+    <spType>B2.5V</spType><spNum>0.00007D00.0030.0000000000000000</spNum>
+    <alias>2MASS J18551592-2617481</alias>
+    <alias>* 34 Sgr</alias>
+    <alias>ALS 15063</alias>
+    <alias>[B10] 4784</alias>
+    <alias>** BED 1</alias>
+    <alias>CCDM J18552-2618A</alias>
+    <alias>CD-26 13595</alias>
+    <alias>CPD-26 6590</alias>
+    <alias>FK5 706</alias>
+    <alias>GC 25941</alias>
+    <alias>GCRV 11359</alias>
+    <alias>GEN# +1.00175191</alias>
+    <alias>GSC 06868-01829</alias>
+    <alias>HD 175191</alias>
+    <alias>HIC 92855</alias>
+    <alias>HIP 92855</alias>
+    <alias>HR 7121</alias>
+    <alias>IDS 18491-2625 A</alias>
+    <alias>IRAS 18521-2621</alias>
+    <alias>IRC -30396</alias>
+    <alias>JP11 3036</alias>
+    <alias>N30 4193</alias>
+    <alias>NAME Nunki</alias>
+    <alias>PLX 4365.01</alias>
+    <alias>PMC 90-93 501</alias>
+    <alias>PPM 269078</alias>
+    <alias>ROT 2679</alias>
+    <alias>SAO 187448</alias>
+    <alias>* sig Sgr</alias>
+    <alias>SKY# 34848</alias>
+    <alias>** SMY 4A</alias>
+    <alias>SRS 30706</alias>
+    <alias>TD1 23447</alias>
+    <alias>TIC 91093307</alias>
+    <alias>TYC 6868-1829-1</alias>
+    <alias>UBV 16048</alias>
+    <alias>UBV M 23293</alias>
+    <alias>UCAC4 319-206211</alias>
+    <alias>uvby98 100175191 A</alias>
+    <alias>WDS J18553-2618A</alias>
+    <alias>WDS J18553-2618Aa,Ab</alias>
+    <alias>WEB 16074</alias>
+    <alias>WISE J185515.72-261750.5</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:39:11z)==== -->

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alnilam</name>
+  <!-- Q130030 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 171ms [171] -->
+    <oid>799866</oid>
+    <oname>* eps Ori</oname>
+    <otype>s*b</otype>
+    <jpos>05:36:12.81 -01:12:06.9</jpos>
+    <jradeg>84.053388941</jradeg>
+    <jdedeg>-1.201919136</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>3.69</errRAmas><errDEmas>1.67</errDEmas>
+    <pm>
+      <v>1.64</v><e>0.46</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>118</pa>
+      <pmRA>1.44</pmRA><epmRA>0.19</epmRA>
+      <pmDE>-0.78</pmDE><epmDE>0.42</epmDE>
+    </pm>
+    <plx><v>1.65</v><e>0.45</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>27.30</v><e>0.8</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>B0Ia</spType><spNum>0.00006400.0008.0000000000000000</spNum>
+    <alias>1E 0533.6-0113</alias>
+    <alias>1RXS J053612.8-011201</alias>
+    <alias>1RXS J053619.2-011312</alias>
+    <alias>2E 0533.6-0113</alias>
+    <alias>2E 1411</alias>
+    <alias>2MASS J05361280-0112070</alias>
+    <alias>* 46 Ori</alias>
+    <alias>AG-01 596</alias>
+    <alias>ALS 14791</alias>
+    <alias>BD-01 969</alias>
+    <alias>CCDM J05363-0112A</alias>
+    <alias>Ced 55h</alias>
+    <alias>CEL 852</alias>
+    <alias>CSI-01 969 1</alias>
+    <alias>EM* MWC 504</alias>
+    <alias>* eps Ori</alias>
+    <alias>EUVE J0536-01.1</alias>
+    <alias>FK5 210</alias>
+    <alias>GC 6960</alias>
+    <alias>GCRV 3454</alias>
+    <alias>GEN# +1.00037128</alias>
+    <alias>HD 37128</alias>
+    <alias>[HFE83] 386</alias>
+    <alias>HGAM 449</alias>
+    <alias>HIC 26311</alias>
+    <alias>HIP 26311</alias>
+    <alias>HR 1903</alias>
+    <alias>IDS 05311-0116 A</alias>
+    <alias>IRAS 05336-0113</alias>
+    <alias>IRC +00079</alias>
+    <alias>JP11 1181</alias>
+    <alias>[KSP2003] J053612.85-011208.3</alias>
+    <alias>MCW 342</alias>
+    <alias>N30 1204</alias>
+    <alias>NAME Alnilam</alias>
+    <alias>PLX 1283</alias>
+    <alias>PLX 1283.00</alias>
+    <alias>PMC 90-93 151</alias>
+    <alias>PPM 175945</alias>
+    <alias>RAFGL 4428S</alias>
+    <alias>ROT 885</alias>
+    <alias>SAO 132346</alias>
+    <alias>[SC93b] 326</alias>
+    <alias>SKY# 9067</alias>
+    <alias>TD1 4963</alias>
+    <alias>TIC 427451176</alias>
+    <alias>TYC 4766-2450-1</alias>
+    <alias>UBV 5563</alias>
+    <alias>UBV M 11224</alias>
+    <alias>uvby98 100037128</alias>
+    <alias>V* eps Ori</alias>
+    <alias>WDS J05362-0112A</alias>
+    <alias>WEB 5173</alias>
+    <alias>WH 328</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:35:27z)==== -->

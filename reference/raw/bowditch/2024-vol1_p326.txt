@@ -1,0 +1,64 @@
+314                                                          TIME
+
+
+     In contrast, a time interval is expressed as hours and      both the months and days should be solved together. Thus,
+minutes, as 5h26m. When either the time of day or a time         in the example above, the answer would be 17 months, 39
+interval is given to seconds, this same form is used, as         days. If 12 months are converted to one year, this becomes
+                                                                 five months, 39 days. Since the fifth month is May, this
+21h15m18s. The kind of time may be indicated, usually by
+                                                                 might be stated as May 39. Since there are 31 days in May,
+abbreviation.
+                                                                 this is 39 - 31 = 8 days into the next month, or June 8.
+     When a time interval is to be added to or subtracted
+from a time, the solution can be arranged conveniently in             A simpler method of determining the number of
+tabular form.                                                    elapsed days between any two dates is to use the Julian day
+                                                                 of each date, if the information is available. This also elim-
+Example 1: What is the time and date 14h36m53s after             inates possible error due to change of calendar if long inter-
+21h14m18s on July 24?                                            vals are involved. The Julian day is the consecutive number
+Solutions:                                                       of the day starting at 1200 on January 1, 4713 BC. Julian
+                                                                 day is listed in the Astronomical Almanac.
+        21h 14m 18s July 24
+      + 14h 36m 53s                                              1705. Time and Longitude Arc
+        35h 51m 11s July 24                                           The time of day is an indication of the interval since the
+          h    m   s
+       = 11 51 11 July 25                                        day began. One day represents one complete rotation of
+                                                                 360° of the Earth with respect to a selected celestial point.
+     The fact that the sum of hours exceeds 24 is an indica-     Each day is divided into 24 hours of 60 minutes, each min-
+tion that the date increases by one. Similarly, in subtracting   ute having 60 seconds. Thus, each day has 24 x 60 = 1,440
+an interval, the date is one day earlier if 24h must be added    minutes or 1,440 x 60 = 86,400 seconds. This is time
+to the time before the subtraction can be made. That is,         regardless of the celestial reference point used, and since
+since 2400 of one day is 0000 of the following day, one          the various references are in motion with respect to each
+might say that 2700 on one day is 2700 - 2400 = 0300 on          other, as “seen” from the Earth, apparent solar, mean solar,
+the following day. In the example above, 11h51m11s on July       and sidereal days are of different lengths. Since they all
+                                                                 have the same number and kind of fractional parts, these
+25 is the same as 11h51m11s + 24h00m00s = 35h51m11s on
+                                                                 parts are themselves of different length in the different
+July 24.
+                                                                 kinds of time. Mean solar units are customarily used to
+     Date is sometimes expressed as an additional unit of        indicate time intervals. The smallest unit normally used in
+the time sequence. Thus, 21h14m18s on July 24 might be           celestial navigation is the second, but in some electronic
+stated 24d2lh14m18s. This system is of particular value          equipment the millisecond (one-thousandth of a second),
+when an interval of several days is to be added or sub-          microsecond (one-millionth of a second), and the mil-
+tracted.                                                         limicrosecond or nanosecond (one- billionth of a second)
+                                                                 are used.
+Example 2: What is the time and date 9d16h35m04s before               Time of day is an indication of the phase of rotation of
+5h11m33s on September 15?                                        the Earth. That is, it indicates how much of a day has
+                                                                 elapsed, or what part of a rotation has been completed.
+Solution:                                                        Thus, at zero hours the day begins. One hour later, the Earth
+      15d 05h 11m 33s                                            has turned through 1/24 of a day, or 1/24 of 360°, or
+   - 9d 16h 35m 04s                                              360°÷24=15°. Six hours after the day begins, it has turned
+                                                                 through 6/24 = 1/4 day, or 360°÷4=90°. Twelve hours after
+      5d 12h 36m 29s or 12h 36m 29s Sept. 5                      the start of the day, the day is half gone, having turned
+    By this method the month and day, if of significance,        through 180°. Smaller intervals can also be stated in angular
+are recorded separately, or they, too, can be added to the       units, for since one hour or 60 minutes is equivalent to 15°,
+sequence.                                                        one minute of time is equivalent to 15°÷60=0.25° = 15’,
+                                                                 and one second of time is equivalent to 15’÷60=0.25’ =
+Example 3: What is the time and date 3 years, 6 months,          15”. Thus,
+25 days, 12 hours, 19 minutes, and 44 seconds after                                 Time            Arc
+7h52m24s on November 14, 2019?                                                   1d = 24h = 360° = 1 circle
+Solution:                                                                        60m = 1h = 15°
+      2019y 11m 14d 07h 52m 24s                                                       4m = 1° = 60'
+   +     3y 06m 25d 12h 19m 44s                                                  60s = 1m = 15'
+      2023y 06m 08d 20h 12m 08s or 20h 12m 08s June 8, 2023                            4s = 1' = 60"
+      Since a month may contain a variable number of days,                             1s = 15" = 0.25'
+

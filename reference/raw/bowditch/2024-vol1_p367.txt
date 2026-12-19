@@ -1,0 +1,61 @@
+                                                      SIGHT REDUCTION                                                         355
+
+the values of the third side and adjacent angle.                   the same as those tabulated on the left-hand page of the
+     The tables have been designed primarily for use with          opening. The LHA's tabulated at the bottom of the right-
+the Marcq St.-Hilaire or intercept method of sight reduc-          hand page are limited to the range 90° increasing to 270°,
+tion, utilizing a position assumed or chosen so that interpo-      one of the two LHA's at the bottom of the page is in the
+lation for latitude and local hour angle is not required. For      range 90° increasing to 180°; the other LHA is in the range
+entering arguments of integral degrees of latitude, declina-       180° increasing to 270°; the LHA in the range 90° increas-
+tion, and local hour angle, altitudes and their differences are    ing to 180° is the supplement of the LHA at the top of the
+tabulated to the nearest tenth of a minute, azimuth angles to      page in the range 0° increasing to 90°. When the LHA is
+the nearest tenth of a degree. But the tables are designed for     90°, the left and right-hand pages are identical.
+precise interpolation of altitude for declination only by                The horizontal rules, known as the Contrary-Same
+means of interpolation tables which facilitate linear interpo-     Line or C-S Line, indicate the degree of declination in
+lation and provide additionally for the effect of second dif-      which the celestial horizon occurs.
+ferences (Section 2009). The data are applicable to the solu-            Figure 2006c illustrates four of the eight possible celes-
+tions of sights of all celestial bodies; there are no limiting     tial triangles for specific numerical values of latitude and
+values of altitude, latitude, hour angle, or declination.          declination, and the LHA's tabulated on the left and right-
+     The tables are divided into six volumes, each of which        hand pages of an opening of the tables (Figure 2006a and
+includes two eight-degree zones of latitude. An overlap of         Figure 2006b). The diagram on the plane of the celestial
+1° occurs between volumes. The six volumes cover latitude          meridian at the upper left of Figure 2006c indicates that the
+bands 0° to 15°, 15° to 30°, 30° to 45°, 45° to 60°, 60° to        celestial body always lies above the celestial horizon when
+75°, and 75° to 90°. Each consecutive opening of the pages         the observer's latitude has the same name as the declination
+of a latitude zone differs from the preceding one by 1° of lo-     of the body and the values of LHA are those tabulated on
+cal hour angle (LHA). As shown in Figure 2006a and                 the left-hand page of an opening of the tables. The diagram
+Figure 2006b, the values of LHA are prominently displayed          at the upper right reveals that for the various combinations
+at the top and bottom of each page; the horizontal argument        of arguments on the right-hand page, including whether the
+heading each column is latitude, and the vertical argument         name of the observer's latitude is the same as or contrary to
+is declination (Dec.). For each combination of arguments,          the name of the declination, the numerical value of the dec-
+the tabulations are: the tabular altitude (ht or Tab. He), the     lination governs whether the body is above or below the
+altitude difference (d) with its sign, and the azimuth angle       celestial horizon. The declination governs whether the body
+(Z).                                                               is above or below the celestial horizon. For example, the
+     Within each opening, the data on the left-hand page are       following arguments are used for entering the tables:
+the altitudes, altitude differences, and azimuth angles of
+                                                                       LHA 60°
+celestial bodies when the latitude of the observer has the
+                                                                       Latitude 45°N (Contrary Name to Declination)
+same name as the declinations of the bodies. For any LHA
+tabulated on a left-hand page and any combination of the               Declination 5°S
+tabular latitude and declination arguments, the tabular alti-      The respondents are:
+tude and associated azimuth angle respondents on the left-
+hand page are those of a body above the celestial horizon of           Tabular altitude,    ht (Tab. Hc)       16°53.6'
+the observer.                                                          Altitude difference, d                   (-)46.2'
+     The LHA's tabulated on the left-hand pages are limited            Azimuth angle,       Z                    115.6°
+to the following ranges: 0° increasing to 90°, and 360°                 As can be verified by an inspection of the upper-right
+decreasing to 270°. On any left-hand page there are two tab-       diagram, the altitude respondent is for a body 16°53.6'
+ulated LHA's, one LHA in the range 0° increasing to 90°,           above the celestial horizon. Further inspection of the tabu-
+and the second in the range 360° decreasing to 270°.               lar data (Figure 2006b) and the diagram reveals that with
+     On the right-hand page of each opening, the data above        the LHA and latitude (Contrary Name) remaining constant,
+the horizontal rules are the tabular altitudes, altitude differ-   the altitude of the body decreases as the declination
+ences, and azimuth angles of celestial bodies above the            increases in numerical value. Between values of declination
+celestial horizon when the latitude of the observer has a          26° and 27° the body crosses the celestial horizon. When
+name contrary to the name of the declinations of the bodies        the declination reaches 35°, the altitude is 6°39.6' below the
+and the LHA's of the bodies are those tabulated at the top of      celestial horizon; the tabular azimuth angle is the supple-
+the page. The data below the horizontal rules are the tabular      ment of the actual azimuth angle of 134.4°.
+altitudes, altitude differences, and azimuth angles of celes-           As an additional example, the following arguments are
+tial bodies above the celestial horizon when the latitude of       used for entering the tables:
+the observer has the same name as the declinations of the
+bodies, and the LHA's of the bodies are those tabulated at             LHA 240° (t 120°E)
+the bottom of the page.                                                Latitude 45°S (Same Name as Declination)
+     The LHA's tabulated at the top of a right-hand page are           Declination 5°S
+

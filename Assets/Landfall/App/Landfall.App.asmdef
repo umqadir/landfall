@@ -1,0 +1,23 @@
+{
+    "name": "Landfall.App",
+    "rootNamespace": "Landfall.App",
+    "references": [
+        "Landfall.Common",
+        "Landfall.Sky",
+        "Landfall.Play",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.Management",
+        "Unity.XR.OpenXR",
+        "Unity.XR.MetaOpenXR"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

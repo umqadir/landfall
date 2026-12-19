@@ -1,0 +1,61 @@
+302                                                  SIGHT REDUCTION
+
+
+time, enter the daily pages of the Nautical Almanac to            position’s LHA (329°) and assumed latitude (39°N
+calculate the star’s Greenwich Hour Angle (GHA) and               contrary name); and (2) the body’s declination (S11° 08.4').
+declination.                                                           Find the page in the Sight Reduction Table
+                                                                  corresponding to an LHA of 329° and an assumed latitude
+   Tab GHA                        324° 28.4'                      of N 39°, with latitude contrary to declination. Enter this
+   GHA Increment                  2° 52.0'                        table with the body’s whole degree of declination. In this
+   SHA                            158° 45.3'                      case, the body’s whole degree of declination is 11°. This
+   GHA                            486° 05.7'                      declination corresponds to a tabulated altitude of 32° 15.9'.
+   +/- 360°                       not required                    This value is for a declination of 11°; the true declination is
+                                                                  11° 08.4'. Therefore, interpolate to determine the correction
+   Assumed Longitude              157° 05.7'                      to add to the tabulated altitude to obtain the computed
+   LHA                            329°                            altitude.
+   Tabulated Dec/d                S 11° 08.4'/n.a.                     The difference between the tabulated altitudes for 11°
+   d Correction                   —                               and 12° is given in Pub. 229 as the value d; in this case, d =
+   True Declination               S 11° 08.4'                     -53.0. Express as a ratio the declination increment (in this
+   Assumed Latitude               N 39° contrary                  case, 8.4') and the total interval between the tabulated dec-
+                                                                  lination values (in this case, 60') to obtain the percentage of
+     First, record the GHA of Aries from the May 17, 1995         the distance between the tabulated declination values repre-
+daily page: 324° 28.4'.                                           sented by the declination increment. Next, multiply that
+                                                                  percentage by the increment between the two values for
+     Next, determine the incremental addition for the             computed altitude. In this case:
+minutes and seconds after 0600 from the Increments and
+                                                                          8.4
+Corrections table in the back of the Nautical Almanac. The                ------ × ( – 53.0 ) = – 7.4
+increment for 11 minutes and 26 seconds is 2° 52'.                         60
+                                                                       Subtract 7.4' from the tabulated altitude to obtain the
+      Then, calculate the GHA of the star. Remember:              final computed altitude: Hc = 32° 08.5'.
+
+      GHA (star) = GHA         + SHA (star)                          Dec Inc / + or - d         8.4' / -53.0
+                                                                     hc (tabulated)             32° 15.9'
+                                                                     Correction (+ or -)        -7.4'
+     The Nautical Almanac lists the SHA of selected stars on         hc (computed)              32° 08.5'
+each daily page. The SHA of Spica on May 17, 1995: 158° 45.3'.
+     Pub. 229’s entering arguments are whole degrees of                It will be valuable here to review exactly what ho
+LHA and assumed latitude. Remember that LHA = GHA -               and hc represent. Recall the methodology of the
+west longitude or GHA + east longitude. Since in this             altitude-intercept method. The navigator first measures
+example the vessel is in west longitude, subtract its             and corrects an altitude for a celestial body. This
+assumed longitude from the GHA of the body to obtain the          corrected altitude, h o, corresponds to a circle of equal
+LHA. Assume a longitude meeting the criteria listed in            altitude passing through the navigator’s actual position
+Article 2005.                                                     whose center is the geographic position (GP) of the
+     From those criteria, the assumed longitude must end in       body. The navigator then determines an assumed
+05.7 minutes so that, when subtracted from the calculated         position (AP) near, but not coincident with, his actual
+GHA, a whole degree of LHA will result. Since the DR              position; he then calculates an altitude for an observer
+longitude was 157° 10.0', then the assumed longitude              at that assumed position (AP).The circle of equal
+ending in 05.7' closest to the DR longitude is 157° 05.7'.        altitude passing through this assumed position is
+Subtracting this assumed longitude from the calculated            concentric with the circle of equal altitude passing
+GHA of the star yields an LHA of 329°.                            through the navigator’s actual position. The difference
+     The next value of concern is the star’s true declination.    between the body’s altitude at the assumed position (h c)
+This value is found on the May 17th daily page next to the        and the body’s observed altitude (ho) is equal to the
+star’s SHA. Spica’s declination is S 11° 08.4'. There is no d     differences in radii length of the two corresponding
+correction for a star sight, so the star’s true declination       circles of equal altitude. In the above problem,
+equals its tabulated declination. The assumed latitude is         therefore, the navigator knows that the equal altitude
+determined from the whole degree of latitude closest to the       circle passing through his actual position is:
+DR latitude at the time of the sight. In this case, the assumed   away from the equal altitude circle passing through his
+latitude is N 39°. It is marked “contrary” because the DR         assumed position. Since ho is greater than h c, the
+latitude is north while the star’s declination is south.          navigator knows that the radius of the equal altitude
+     The following information is known: (1) the assumed          circle passing through his actual position is less than
+

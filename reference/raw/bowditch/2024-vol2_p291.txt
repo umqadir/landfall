@@ -1,0 +1,48 @@
+                                    CALCULATIONS OF CELESTIAL NAVIGATION                                                     277
+
+              May 31                                                  As shown in Figure 717, the zone times of meridian
+             360° 00.0'                                          transit are noted on several successive meridians. This is
+        λ 112° 46.0'E                                            accomplished by extracting the LMT of meridian transit
+      GHA 247° 14.0'                                             from the daily page of the Nautical Almanac and converting
+        4h 240° 31.9'                                            this time to the zone time for each meridian. The time when
+      m s
+    26 48    6° 42.1'                                            the ship and the Sun are on the same meridian can then be
+       UT 4 26m48s May 31
+             h                                                   obtained by inspection to within approximately one-half
+       ZD (-)8        (rev.)                                     minute.
+             h m s
+       ZT 12 26 48 (second estimate)
+
+
+
+
+                                    Figure 717. Semidiameter, phase and augmentation.
+
+718. Latitude by Polaris                                         function of LHA Aries and date, is the correction to the first
+                                                                 term for the variation of Polaris from its adopted mean po-
+      Another special method of finding latitude, available in   sition; it is increased by a constant (0.6') to make it positive.
+most of the northern hemisphere, utilizes the fact that Polar-   The sum of the added constants is 1°, so that:
+is is less than 1° from the north celestial pole. As indicated
+                                                                      Latitude = corrected sextant altitude - 1° + a0 + a1 + a2
+in Appendix G, the altitude of the elevated pole above the
+celestial horizon is equal to the latitude. Since Polaris is          The table at the top of each Polaris correction page
+never far from the pole, its observed altitude (Ho), with        is entered with LHA Aries, and the first correction (a0) is
+suitable correction, is the latitude.                            taken out by single interpolation. The second and third
+      The Nautical Almanac has tables based on the follow-       corrections (a1 and a2, respectively) are taken from the
+ing formula:                                                     double entry tables without interpolation, using the LHA
+                                                                 Aries column with the latitude for the second correction
+    Latitude - corrected sextant altitude =                      and with the month for the third correction.
+    (- p cos h) + (½p sin p sin2 h tan (latitude))
+                                                                 Example: During morning twilight on June 2, 2024, the
+    where p = polar distance of Polaris = 90° - Dec.             0525 DR position of a ship is lat. 15°43.6'N, long.
+    h = local hour angle of Polaris = LHA Aries + SHA.           110°07.3'W. At watch time 5h24m49s AM the navigator ob-
+                                                                 serves Polaris with a marine sextant having an index error
+     The value a0, which is a function of LHA Aries only,        of 3.0' on the arc, from a height of eye of 44 feet. The watch
+is the value of both terms of the above formula calculated       is 23" slow on zone time. The hs is 16°24.0'.
+for mean values of the SHA and Dec. of Polaris, for a mean
+latitude of 50°, and adjusted by the addition of a constant      Solution:
+(58.8'). The value a1, which is a function of LHA Aries and                       Star
+latitude, is the excess of the value of the second term over                 hs 16° 24.0'
+its mean value for latitude 50°, increased by a constant                     IC     -3.0'
+(0.6') to make it always positive. The value a2, which is a                   D     -6.4'
+

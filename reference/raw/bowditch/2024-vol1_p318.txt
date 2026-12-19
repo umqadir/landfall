@@ -1,0 +1,63 @@
+306                                      SEXTANT ALTITUDE CORRECTIONS
+
+
+      corrections for temperature (T) and atmospheric pres-      corrections and apply them to apparent altitudes:
+      sure (B) from Tables 27 and 28, respectively, can be           Moon correction (M), from inside back cover, and fac-
+      used in place of the combined correction).                       ing page, of Nautical Almanac;
+                                                                     lower or upper limb correction (L or U), from inside
+Example 1: On June 2, 2024, the lower limb of the Sun is               back cover, and facing page, of Nautical Almanac (HP
+observed with a marine sextant having an index error of                is found on the corresponding date and time table);
+1.8' off the arc, from a height of eye of 45 feet. The hs is         additional correction (add’l, (-)30', for upper limb obser-
+1°24.4', air temperature 88°F, and atmospheric pressure                vation only);
+29.78 inches.                                                        combiner temperature (T) and atmospheric pressure
+Required: Ho using (1) Nautical Almanac (2) Tables 27                  (B) from Tables 27 and 28, respectively, can be used
+and 28.                                                                in place of the combined correction).
+Solution:
+              (1) S(L)          (2) S(L)                         Example 3: At GMT 17h14m27s on June 2, 2024, the upper
+              hs 1° 24.4'       hs 1° 24.4'                      limb of the Moon is observed with a marine sextant having
+              IC   +1.8'        IC   +1.8'                       no index error, from a height of eye of 33 feet. The hs is
+               D    -6.5'        D    -6.5'                      2°35.4', air temperature 63° F, and atmospheric pressure
+             ha 1° 19.7'        ha 1° 19.7'                      29.81 inches.
+             A3     -5.8'       A3     -5.8'                     Required: Ho using (1) Nautical Almanac and (2) Tables
+             A4    +2.1'         T    +1.5'                      27 and 28.
+             Ho 1° 16.0'         B      0.0'
+                                Ho 1° 15.4'                      Solution: At 1700 GMT HP is 59.6
+                                                                             (1) M(U)          (2) M(U)
+    If the moment at which either limb is tangent to the                     hs 2° 35.4'       hs 2° 35.4'
+horizon is noted, an observation of 0° altitude has been                     IC      —         IC      —
+made without a sextant.                                                       D     -5.6'       D     -5.6'
+                                                                             ha 2° 29.8'      ha 2° 29.8'
+Example 2: On June 2, 2024, the Sun is observed at sunset
+                                                                             M +52.2'         M     +52.2'
+as the upper limb drops below the horizon, from a height of
+                                                                             U     +5.0'      U      +5.0'
+eye of 38 feet. The air temperature is -10° F, and atmo-
+spheric pressure 30.06 inches. Double extrapolation would                   A4     +0.4'       T     +0.4'
+be needed to solve this problem by the Nautical Almanac. A                add’l    -30.0'      B       0.0'
+better solution is provided by means of Tables 27 and 28.                   Ho 2° 57.4'   add’l      -30.0'
+Required: Ho using Tables 27 and 28.                                                           Ho 2° 57.4'
+
+Solution:                                                            A lower limb solution would be the same, except that
+                  S(U)                                           an L correction would have been used from the Nautical Al-
+             hs 0° 00.0'                                         manac and there would be no “add’l” correction. The
+             IC       —                                          Moon correction table on the inside back cover, and facing
+              D      -6.0'                                       page, of the Nautical Almanac extends to a minimum alti-
+                                                                 tude of 0°. The corrections for negative altitudes can be
+            ha (-)0° 06.0'
+                                                                 found by extrapolation.
+            A3      -50.8'
+             T       -4.8'                                            To correct low altitudes of the planets Venus and Mars,
+             B       -0.3'                                       apply index correction and dip to sextant altitude to find ap-
+            Ho (-)1° 01.9'                                       parent altitude. Using this altitude as an entering value, find
+                                                                 the following corrections and apply them to apparent alti-
+Note:A3 of -50.8' is found by extrapolating to (-)0°06.0' as     tude:
+follows: 0°06.0': -48.4', 0°00.0': -49.6 = 1.2' difference.           star-planet correction (St-P), from page A3 of the Nau-
+Therefore (-)0°06.0' = -49.6 + -1.2' = -50.8'.                          tical Almanac;
+     Corrections are applied algebraically. Therefore, for            additional correction (add’l), from page A2 of the Nau-
+negative altitudes a negative correction is numerically add-            tical Almanac;
+ed, and a positive correction is numerically subtracted.              combined temperature-atmospheric pressure correction
+                                                                        (TB), from page A4 of the Nautical Almanac (separate
+     To correct low altitudes of the Moon, apply index cor-             corrections for temperature (T) and atmospheric pres-
+rection and dip to sextant altitude to find apparent altitude.          sure (B) from Tables 27 and 28, respectively, can be
+Using this altitude as an entering value, find the following            used in place of the combined correction).
+

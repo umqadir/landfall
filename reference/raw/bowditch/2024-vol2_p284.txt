@@ -1,0 +1,67 @@
+270                                  CALCULATIONS OF CELESTIAL NAVIGATION
+
+
+longitude it is between the phenomenon on the given date               Moonrise                Moonset
+and the preceding one.                                                 58°N 0133 June 2      58°N 1529 June 2
+     For the given date, enter the daily-page table with lati-   (2°/-3m) T I (-) 1    (2°/+5m) T I (+) 1
+tude, and extract the LMT for the tabulated latitude next          LMT (G) 0132 June 2 LMT (G) 1530 June 2
+smaller than the observer's latitude (unless this is an exact
+tabulated value). Apply a correction from Table I of the al-           58°N 0130 June 1           58°N 1352 June 1
+                                                                        m                         m
+manac “Tables for Interpolating Sunrise, Moonrise, etc.” to      (2°/+1 ) T I 0        (2°/+1 ) T I  0
+interpolate for latitude, determining the sign of the correc-      LMT (G) 0130 June 1    LMT (G) 1352 June 1
+tion by inspection. Repeat this procedure for the day fol-        LMT (G) 0132 June 2         LMT (G) 1530 June 2
+lowing the given date, if in west longitude; or for the day          diff.   2                   diff. 1 38
+preceding, if in east longitude. Using the difference be-            T II    0                   T II (-)47
+tween these two times, and the longitude, enter Table II of       LMT (G) 0132 June 2         LMT (G) 1530 June 2
+the almanac “Tables for Interpolating Sunrise, Sunset, etc.”        LMT 0132 June 2             LMT 1443 June 2
+and take out the correction. Apply this correction to the             dλ (-) 5                     dλ (-) 5
+LMT of moonrise or moonset at the Greenwich meridian on              ZT 0127 June 2               ZT 1438 June 2
+the given date to find the LMT at the position of the observ-
+er. The sign to be given the correction is such as to make the         As with the Sun, there are times in high latitudes when
+corrected time fall between the times for the two dates be-      interpolation is inaccurate or impossible. With the Moon,
+tween which interpolation is being made. This is nearly al-      this condition occurs when the Moon rises or sets at one lat-
+ways positive (+) in west longitude and negative (-) in east     itude, but not at the next higher tabulated latitude, as with
+longitude. Convert the corrected LMT to ZT.                      the Sun. It also occurs when the Moon rises or sets on one
+                                                                 day but not on the preceding or following day.
+Example 1: Find the zone time of moonrise and moonset at               Because of the eastward revolution of the Moon
+lat. 58°23.6'N, long 144°05.5'W on June 1, 2024.                 around the Earth, there is one day each synodical month
+                                                                 (29½ days) when the Moon does not rise, and one day when
+Solution:                                                        it does not set. These occur near last quarter and first quar-
+                       L 58°23.6'N June 1                        ter, respectively. Since this day is not the same at all lati-
+                       λ 144°05.5'W                              tudes or at all longitudes, the time of moonrise or moonset
+DR latitude lies between tabular latitudes 58°N and 60°N         found from the almanac may occasionally be the preceding
+in the Nautical Almanac (d lat = 0° 23.6').                      or succeeding one to that desired. When interpolating near
+                                                                 midnight, one should exercise caution to prevent an error.
+            Moonrise                   Moonset                         Refer to the right-hand daily page of the Nautical Al-
+          58°N 0130 June 1        58°N 1352 June 1               manac for July 8, 9, 10 (Appendix E). On July 9 moonset
+(2°/+1m) T I  0        (2°/+1m) T I 0                            occurs at 2345 at latitude 70°N, and at 0119 at latitude
+    LMT (G) 0130 June 1 LMT (G) 1352 June 1                      72°N. These are not the same moonset, the one at 0119 oc-
+                                                                 curring approximately one day later than the one occurring
+       58°N 0133 June 2           58°N 1529 June 2               at 2345. This is indicated by the two times, which differ by
+      m                          m                               nearly 24 hours. The table indicates that with increasing
+(2°/-3 ) T I (-) 1    (2°/+5 )T I (+) 1
+  LMT (G) 0132 June 2    LMT (G) 1530 June 2                     northerly latitude, moonset occurs later. Between 70°N and
+ LMT (G) 0130 June 1         LMT (G) 1352 June 1                 72°N the time crosses midnight to the following day.
+    diff.   2                   diff. 1 38                       Hence, between these latitudes interpolation should be
+                                                                 made between 2345 on July 9 and 0119 on July 10.
+    T II    0                   T II (+)39
+                                                                       For another example, refer to the right-hand daily page
+ LMT (G) 0130 June 1         LMT (G) 1352 June 1
+                                                                 of the Nautical Almanac for June 2, 3, 4 (Appendix E). On
+   LMT 0130 June 1             LMT 1431 June 1
+                                                                 June 2 moonrise occurs at 0110 at latitude 70°N, and at
+    dλ (-) 24                     dλ (-) 24
+                                                                 0103 at latitude 72°N. On June 3 at 70°N (72°N) moonrise
+    ZT 0106 June 1              ZT 1407 June 1
+                                                                 occurs at 0038 (0020), moonset occurs at 1853 (1938) and
+                                                                 then another moonrise occurs at 2349 (2302) after which
+Example 2: Find the zone time of moonrise and moonset at         the moon does not set as indicated by the white boxes. On
+lat. 58°23.6'N, long 166°10.5'E on June 2, 2024.                 June 4 and 5 the moon never sets below the horizon north
+                                                                 of latitude 70°.
+Solution:                                                              The effect of the revolution of the Moon around the
+                       L 58°23.6'N June 2                        Earth is to cause the Moon to rise or set later from day to
+                       λ 166°07.5'E                              day. The daily retardation due to this effect does not differ
+DR latitude lies between tabular latitudes 58°N and 60°N         greatly from 50m. The change in declination of the Moon
+in the Nautical Almanac (d lat = 0° 23.6')                       may increase or decrease this effect. The effect due to
+

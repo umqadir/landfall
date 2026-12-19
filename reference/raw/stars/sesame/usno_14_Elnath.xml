@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Elnath</name>
+  <!-- Q130028 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 339ms [339] -->
+    <oid>794302</oid>
+    <oname>* bet Tau</oname>
+    <otype>PM*</otype>
+    <jpos>05:26:17.51 +28:36:26.8</jpos>
+    <jradeg>81.572971332</jradeg>
+    <jdedeg>28.607451725</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>3.69</errRAmas><errDEmas>1.58</errDEmas>
+    <pm>
+      <v>175.07</v><e>0.46</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>172.5</pa>
+      <pmRA>22.76</pmRA><epmRA>0.18</epmRA>
+      <pmDE>-173.58</pmDE><epmDE>0.42</epmDE>
+    </pm>
+    <plx><v>24.36</v><e>0.34</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>9.2</v><e>2</e><q>B</q><r>1979IAUS...30...57E</r></Vel>
+    <spType>B7III</spType><spNum>0.0000AA00.0020.0000000000000000</spNum>
+    <alias>* 112 Tau</alias>
+    <alias>1RXS J052619.9+283621</alias>
+    <alias>* 23 Aur</alias>
+    <alias>2MASS J05261751+2836271</alias>
+    <alias>AG+28 516</alias>
+    <alias>AKARI-IRC-V1 J0526175+283625</alias>
+    <alias>ALS 15829</alias>
+    <alias>ASCC 661203</alias>
+    <alias>BD+28 795</alias>
+    <alias>* bet Tau</alias>
+    <alias>CCDM J05263+2836A</alias>
+    <alias>CEL 688</alias>
+    <alias>CSI+28 795 1</alias>
+    <alias>FK5 202</alias>
+    <alias>* gam Aur</alias>
+    <alias>GC 6681</alias>
+    <alias>GCRV 3257</alias>
+    <alias>GEN# +1.00035497</alias>
+    <alias>GSC 01859-01470</alias>
+    <alias>HD 35497</alias>
+    <alias>HGAM 398</alias>
+    <alias>HIC 25428</alias>
+    <alias>HIP 25428</alias>
+    <alias>HR 1791</alias>
+    <alias>IDS 05200+2831 A</alias>
+    <alias>IRAS 05231+2833</alias>
+    <alias>IRC +30112</alias>
+    <alias>JP11 1072</alias>
+    <alias>LSPM J0526+2836</alias>
+    <alias>N30 1163</alias>
+    <alias>NAME Elnath</alias>
+    <alias>PLX 1231</alias>
+    <alias>PLX 1231.00</alias>
+    <alias>PMC 90-93 145</alias>
+    <alias>PPM 94361</alias>
+    <alias>Renson 9110</alias>
+    <alias>ROT 794</alias>
+    <alias>SAO 77168</alias>
+    <alias>SKY# 8655</alias>
+    <alias>SRS 30202</alias>
+    <alias>TD1 4565</alias>
+    <alias>TIC 285473140</alias>
+    <alias>TYC 1859-1470-1</alias>
+    <alias>UBV 3965</alias>
+    <alias>UBV 5151</alias>
+    <alias>UBV M 10935</alias>
+    <alias>USNO-B1.0 1186-00083031</alias>
+    <alias>uvby98 100035497</alias>
+    <alias>WDS J05263+2836A</alias>
+    <alias>WEB 4928</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:35:20z)==== -->

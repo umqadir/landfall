@@ -1,0 +1,61 @@
+222                                     TIME MEASUREMENTS AND CONVERSIONS
+
+
+Solution:                                                         two consecutive calendar days. It coincides with the 180th
+                        h   m                                     meridian over most of its length, but political convention
+              83° = 5 32
+          29.6' =           lm58.4s                               skews it East or West in a few place. In crossing this line,
+                                                                  the date is altered by one day. The date becomes one day
+      83°29.6' = 5h33m58.4s
+                                                                  earlier when traveling eastward from east longitude to west
+     In this solution, 58.4s was obtained by eye interpola-       longitude. Conversely the date becomes one day later when
+tion in the quarter-minute part of the table.                     traveling westward across it. That is, at any moment the
+                                                                  date immediately to the west of the date line (east longi-
+Example 6: Convert 17h09m42s to arc units, using the Nau-         tude) is one day later than the date immediately to the east
+tical Almanac arc to time conversion table.                       of the line, except at UTC 1200, when the (mean time) date
+                                                                  is the same all over the world. At any other time two dates
+Solution:                                                         occur, one boundary between dates being the date line, and
+            17h08m = 257°                                         the other being the midnight line along the lower branch of
+               lm42s =          25.5'                             the meridian over which the mean sun is located. At UTC
+          h     m   s
+       17 08 42 = 257°25.5'                                       1200 these two boundaries coincide. In the solution of prob-
+                                                                  lems, error can sometimes be avoided by converting local
+304. Time Passage and Longitude                                   time to Greenwich time, and then converting this to local
+                                                                  time on the opposite side of the date line. See Figure 305.
+     As indicated in the preceding article, time is a measure
+of rotation of the Earth, and any given time interval can be
+represented by a corresponding angle through which the
+Earth turns. Suppose the celestial reference point were di-
+rectly over a certain reference of the Earth. An hour later the
+Earth would have turned through 15° eastward, and the ce-
+lestial reference would be directly over a meridian 15°
+farther west. Any difference of longitude is a measure of the
+angle through which the Earth must rotate for the local time
+at the western meridian to become what it was at the eastern
+meridian before the rotation took place. Therefore, places to
+the eastward of an observer have later time, and those to the
+westward have earlier time, and the difference is exactly
+equal to the difference in longitude, expressed in time units.
+When a meridian other than the local meridian is used as the
+time reference, the difference in time of two places is equal
+to the difference of longitude of their time reference merid-
+ians. It is from this principle that longitude navigation
+through the use of a chronometer is derived. If an error free
+chronometer was set precisely at 12h at a given local noon,
+properly adjusted for the equation of time, then any longi-
+tudinal excursion (distance traveled east or west) could be
+determined through the interval of time passage on the
+chronometer, compared to the transit of the Sun across the
+new local (present) meridian.
+
+305. The Date Line
+
+     Since time becomes later toward the east, and earlier
+toward the west, time at the lower branch of one's meridian
+is 12 hours earlier or later depending upon the direction of
+reckoning. A traveler making a trip around the world gains
+or loses an entire day. To provide a starting place for each
+new mean solar day, a date line extending from Earth's
+poles is fixed by informal agreement, called the Interna-         Figure 305. Transversing the Date Line (viewed from the
+tional Date Line. The International Date Line separates                                South Pole).
+

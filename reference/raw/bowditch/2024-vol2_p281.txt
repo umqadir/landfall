@@ -1,0 +1,76 @@
+                                        CALCULATIONS OF CELESTIAL NAVIGATION                                                       267
+
+     cos b = cos c cos a + sin c sin a cos B                   (1b)     by computation (Section 710), using the formula:
+    As applied to the astronomical triangle of Figure 706b,                      cos t = tan d cot L                               (8c)
+equation 1b is stated as:                                                   or
+                                                                                 sin h = sin d csc L                               (8d)
+cos (90°-d) = cos (90°-L) cos (90°-h) + sin (90°-L) sin (90°-h) cos Z
+     sin d = sin L sin h + cos L cos h cos Z                            Example: The latitude of the observer is 30°25.0'N; the
+                                                                        declination of the celestial body 22°06.2'N; the altitude of
+               sin d - sin L sin h
+     cos Z =                                                     (6)    the body is 53°27.0'; and the meridian angle is 39°54.7'W.
+                  cos L cos h
+                                                                        Required: Altitude of the body.
+Example: The latitude of the observer is 30°00.0'N; the
+                                                                        Solution: By equation 7.
+center of the Sun is on the visible horizon; the declination
+                                                                         sin Z = sin t cos d sec h
+of the Sun is 18°00.0'N.
+                                                                                = sin 39°54.7' cos 22°06.2' sec 53°27.0'
+Required: Altitude angle of the Sun.
+                                                                                = (0.64161)(0.92651)(1.67919)
+                                                                                = 0.99821
+Solution: By equation 6.
+                                                                              Z = 88.6° or 93.4° ?
+Computation for azimuth angle is made for an altitude of -
+0°41.1', determined as follows:                                         By logarithmic solution,
+    Dip at 41 feet height of eye (-) 6.2'                                    l sin Z = l sin t + l cos d + l sec h
+    Refraction at -6.2' altitude  (-) 35.3'                                   = l sin 39°54.7' + l cos 22°06.2' + l sec 53°27.0'
+    Parallax                     (+) 0.1'                                     = (9.80726) + (9.96685) + (10.22510)
+                                 (-) 41.4'                                   Z = 88.6° or 93.4° ?
+
+          sin 18° - sin 30° sin -0°41.1                                      If the altitude is less, or the meridian angle is greater
+ cos Z =                                                         (6)
+               cos 30° cos -0°41.1'                                     than the value when the body is on the prime vertical, the
+         (0.30902) - (0.50000)(-0.01204)                                numerical value of the azimuth angle is the lesser of the two
+ cos Z =
+              (0.86603)(0.99993)                                        angles. If the altitude is greater or the meridian angle is less
+         0.31504                                                        when on the prime vertical, the numerical value of the azi-
+ cos Z =            = 0.36380
+         0.86597                                                        muth angle is the greater of the two angles.
+    Z = 68°40.0'                                                             Entering Table 20 with latitude 30°25' and declination
+                                                                        22°06.2' (same name as latitude) as arguments, the meridi-
+709. Time and Altitude Azimuth                                          an angle and altitude of the body when on the prime vertical
+                                                                        are determined as:
+    The time and altitude azimuth or azimuth angle is com-
+                                                                                 t = 46.1°,       h = 48.1°
+puted using meridian angle, declination, and altitude as the
+known quantities. The most common formula is derived                        Since the altitude is greater than the value when the
+from the law of sines.                                                  body is on the prime vertical, the numerical value of the az-
+    By the law of sines, the relationship between the angles            imuth angle is the greater of the two quantities, i.e., the az-
+and sides opposite of the spherical triangle shown in Figure            imuth angle is N93.4°W; Zn is 266.6°.
+705a is:
+                                                                        710. Finding Time on the Prime Vertical
+                           sin b sin a
+                                =                              (3d)
+                           sin B sin A
+                                                                             A celestial body having a declination of opposite name
+    As applied to the astronomical triangle of Figure 706b,             to the latitude crosses the prime vertical below the horizon.
+equation 3d is stated as:                                               Its nearest visible approach is at the time of rising and set-
+                                                                        ting.
+                   sin (90°- d)   sin (90°- h)
+                                =                              (3d)          If a celestial body has a declination of the same name
+                       sin Z           sin t
+                                                                        as the latitude, but is numerically greater, it does not cross
+     sin Z cos h = sin t cos d                                          the prime vertical. Its nearest approach (in azimuth) is at the
+           sin Z = sin t cos d sec h                             (7)    point at which its azimuth angle is maximum. At this point
+                                                                        the meridian angle is given by the formula
+     The weakness of this method is that it does not indicate
+                                                                            sec t = tan d cot L                                    (8a)
+whether the celestial body is north or south of the prime
+vertical. Usually there is no question on this point, but if Z          and its altitude by the formula
+is near 90°, the quadrant may be in doubt. If this occurs, the
+                                                                            csc h = sin d csc L                                    (8b)
+meridian angle or altitude when on the prime vertical can be
+determined from table 20 (for declinations less than 23°) or                A celestial body having a declination of the same name
+

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Ankaa</name>
+  <!-- Q129993 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 189ms [189] -->
+    <oid>1152728</oid>
+    <oname>* alf Phe</oname>
+    <otype>SB*</otype>
+    <jpos>00:26:17.05 -42:18:21.5</jpos>
+    <jradeg>6.571047515</jradeg>
+    <jdedeg>-42.305987194</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>6.50</errRAmas><errDEmas>5.71</errDEmas>
+    <pm>
+      <v>425.75</v><e>0.98</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>146.8</pa>
+      <pmRA>233.05</pmRA><epmRA>0.74</epmRA>
+      <pmDE>-356.30</pmDE><epmDE>0.65</epmDE>
+    </pm>
+    <plx><v>38.50</v><e>0.73</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>74.6</v><e>0.9</e><q>A</q><r>1979IAUS...30...57E</r></Vel>
+    <spType>K0.5IIIb</spType><spNum>0.0001F900.0022.0000000000000000</spNum>
+    <alias>2MASS J00261699-4218216</alias>
+    <alias>* alf Phe</alias>
+    <alias>CD-42 116</alias>
+    <alias>Ci 20 32</alias>
+    <alias>CNS5 127</alias>
+    <alias>CPC 0 173</alias>
+    <alias>CPD-42 34</alias>
+    <alias>FK5 12</alias>
+    <alias>Gaia DR3 4993479684438433792</alias>
+    <alias>GC 519</alias>
+    <alias>GCRV 237</alias>
+    <alias>GEN# +1.00002261</alias>
+    <alias>GJ 9013</alias>
+    <alias>GSC 07527-01031</alias>
+    <alias>HD 2261</alias>
+    <alias>HIC 2081</alias>
+    <alias>HIP 2081</alias>
+    <alias>HR 99</alias>
+    <alias>IRAS 00238-4234</alias>
+    <alias>JP11 384</alias>
+    <alias>LTT 231</alias>
+    <alias>N30 77</alias>
+    <alias>NAME Ankaa</alias>
+    <alias>NLTT 1388</alias>
+    <alias>PLX 71</alias>
+    <alias>PPM 304876</alias>
+    <alias>RAFGL 64</alias>
+    <alias>SAO 215093</alias>
+    <alias>SBC7 16</alias>
+    <alias>SBC9 21</alias>
+    <alias>SKY# 732</alias>
+    <alias>TD1 223</alias>
+    <alias>TIC 80256524</alias>
+    <alias>TYC 7527-1031-1</alias>
+    <alias>UBV 321</alias>
+    <alias>UCAC4 239-000445</alias>
+    <alias>uvby98 100002261</alias>
+    <alias>WEB 393</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:34:03z)==== -->

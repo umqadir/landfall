@@ -1,0 +1,77 @@
+                                   CALCULATIONS OF CELESTIAL NAVIGATION                                                        263
+
+avoiding calculation mistakes due to not using the proper       Example 3: The latitude of the observer is 45°00.0'S; the
+sign with a trigonometric function (Section 138). However,      declination of the celestial body is 5°00.0'S; the local hour
+for cases II and III it is necessary to know whether the body   angle is 240°. (Case III)
+is above or below the celestial horizon.                        Required: Altitude of the body.
+    Case I (t < 90° and Same Name)
+                                                                Solution: By natural functions (table 2)
+     If LHA is in the range 0° increasing to 90°, or 270° in-   sin h = sin L sin d + cos L cos d cos LHA         (2a)
+creasing to 360° and the latitude is same name as declina-       = sin 45° sin 5° + cos 45° cos 5° cos 240°
+tion; the two terms on the right-hand side of the equation       = (0.70711)(0.08716) + (0.70111)(0.99619)(-0.50000)
+are added. The body is above the celestial horizon.              = 0.06163 + -0.35221
+                                                                 = -0.29058
+    Case II (t < 90° and Contrary Name)
+                                                                 h = -16°53.6'
+     If LHA is in the range 0° increasing to 90°, or 270° in-
+creasing to 360° and the latitude is of contrary name, the      Example 4: The latitude of the observer is 45°00.0'S; the
+lesser quantity is subtracted from the greater on the right-    declination of the celestial body is 5°00.0'N; the local hour
+hand side of the equation. The body can be above or below       angle is 240°. (Case IV)
+the celestial horizon.                                          Required: Altitude of the body.
+    Case III (t > 90° and Same Name)
+                                                                Solution: By natural functions (table 2)
+      If LHA is in the range greater than 90° and increasing    sin h = sin L sin d + cos L cos d cos LHA          (2a)
+to 270° and the latitude is same name as declination, the        = sin 45° sin -5°+ cos 45° cos -5° cos 240°
+lesser quantity is subtracted from the greater on the right-     = (0.70711)(-0.08716) + (0.70111)(0.99619)(-0.50000)
+hand side of the equation. The body can be above or below        = -0.06163 + -0.35221
+the celestial horizon.                                           = -0.41384
+      Case IV (t > 90° and Contrary Name).                       h = -24°26.8'
+      If LHA is in the range greater than 90° and increasing
+                                                                Example 5: The latitude of the observer is 30°25.0'N; the
+to 270° and the latitude is of contrary name, the two quan-
+                                                                declination of the celestial body is 22°06.2'N; the meridian
+tities on the right-hand side of the equation are added. The
+                                                                angle is 39°54.7'W. (Case I)
+body is below the celestial horizon.
+                                                                Required: Altitude of the body.
+      Astronomical triangles corresponding to the four cases
+are drawn on diagrams on the plane of the celestial meridian
+                                                                Solution: (1) By natural (Table 2) and (2) logarithmic func-
+in Figure 705c..
+                                                                tions (Tables 1,3)
+Example 1: The latitude of the observer is 45°00.0'N; the       sin h = sin L sin d + cos L cos d cos t                        (2b)
+declination of the celestial body is 5°00.0'N; the local hour   = sin 30°25.0' sin 22°06.2' + cos 30°25.0' cos 22°06.2' cos 39°54.7'
+angle is 60°. (Case I)                                            = (0.50628)(0.37628) + (0.86237)(0.92651)(0.76703)
+Required: Altitude of the body.                                   = 0.19050 + 0.61285
+                                                                  = 0.80335
+Solution: By natural functions (table 2)
+                                                                  (1) h = 53°27.1'
+sin h = sin L sin d + cos L cos d cos LHA         (2a)
+                                                                      For logarithmic solution by tables 1 and 3, the follow-
+ = sin 45° sin 5° + cos 45° cos 5° cos 60°
+                                                                ing modification is used:
+ = (0.70711)(0.08716) + (0.70111)(0.99619)(0.50000)
+                                                                      A = sin L sin d        B = cos L cos d cos t
+ = 0.06163 + 0.35221
+                                                                                  sin h = A + B
+ = 0.41384
+                                                                  log A = l sin 30°25.0' + l sin 22°06.2'
+ h = 24°26.8'
+                                                                  log A = 9.70439 + 9.57551
+                                                                        = 9.27990
+Example 2: The latitude of the observer is 45°00.0'N; the
+                                                                      A = 0.19050 (Table 1)
+declination of the celestial body is 5°00.0'S; the local hour
+                                                                  log B = l cos 30°25.0' + l cos 22°06.2' + l cos 39°54.7'
+angle is 60°. (Case II)
+                                                                  log B = 9.93569 + 9.96685 + 9.88481
+Required: Altitude of the body.
+                                                                        = 9.78735
+Solution: By natural functions (table 2)                             B = 0.61284 (Table 1)
+sin h = sin L sin d + cos L cos d cos LHA         (2a)            sin h = 0.19050 + 0.61284
+ = sin 45° sin -5° + cos 45° cos -5° cos 60°                          h = 0.80334
+ = (0.70711)(-0.08716) + (0.70111)(0.99619)(0.50000)              (2) h = 53°27.0'
+ = -0.06163 + 0.35221
+ = 0.29058                                                      Example 6: The latitude of the observer is 30°25.0'N; the
+ h = 16°53.6'                                                   declination of the celestial body is 22°06.2'S; the meridian
+

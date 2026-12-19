@@ -1,0 +1,66 @@
+378                                                  SIGHT REDUCTION
+
+
+Required: Deviation.                                              nation is 5°11.3'S. At sunrise the Sun is observed on the vis-
+                                                                  ible horizon bearing 098.5° pgc.
+Solution: (See Figure 2019b.)
+                                                                  Required: Gyrocompass error.
+            18.0° 18.4033° 18.5°
+    32°     21.4    21.9      22.0                                Solution: The observed bearing of the Sun on the visible
+    33.41°          22.25                                         horizon is 098.5° pgc. The computed amplitude of the Sun
+    34°     21.9    22.4      22.5                                when it is on the visible horizon (that is, Hc = -0.7°) is
+                                                                  found by:
+A = 22.25° + 90° = 112.25° T
+Correction is 0.5° (Apply one-half correction towards the         Amplitude = sin-1 [(sin -5.19° - (sin 59.78° sin -0.7°)) /
+elevated pole, see Figure 2019c.)                                             (cos 59.78° cos -0.7°)].
+Moon correction is 0.25°                                          Note: declination is negative as it is in the opposite hemi-
+Corrected bearing = 0.25° + 108° = 108.25°                        sphere from the observer.
+Compass error is 112.25° - 108.25° = 4.0°E = 2.0°E
+Deviation = 4.0°E - 2.0°E = 2.0°E                                 Evaluating, we find the amplitude is 9.1°. This is 9.1°
+                                                                  degrees away from E, in the “negative” (or southerly)
+. 2020. Amplitude by Calculation                                  direction, so the calculated azimuth is 90° + 9.1° = 99.1°.
+                                                                  The gyrocompass error is 99.1° - 98.5° = 0.6° E.
+     As an alternative to using the amplitude tables, if a cal-
+culator is available then the amplitudes can be computed          Example 3: The DR latitude of a ship is 51°24.6' N. The
+using a slightly modified version of the altitude-azimuth         navigator observes the setting Sun on the celestial horizon.
+formula. The modification is needed because azimuth (Z)           Its declination is N 19°40.4'. Its observed bearing is 303°
+and amplitude (A) angles are complimentary, and the co-           pgc.
+functions of complimentary angles are equal; i.e., cosine Z       Required: Gyrocompass error.
+= sine A. In the following formulas, northerly latitudes and      Solution: The observed bearing of the Sun on the celestial
+declinations are given positive values, and southerly lati-       horizon is 303° pgc. The computed amplitude of the Sun
+tudes and declinations are considered negative. If the result-    when it is on the celestial horizon is found by:
+ing amplitude is positive, it is north of the prime vertical;
+conversely, a negative amplitude is south of the prime ver-       Amplitude = sin-1 [(sin 19.66667°) / (cos 51.41°)].
+tical.                                                            Evaluating, we find the amplitude is 32.6°. This is 32.6°
+                                                                  degrees away from W, in the “positive” (or northerly)
+      a) The general case, when a body is not on the celes-
+                                                                  direction, so the calculated azimuth is 270° + 32.6° =
+         tial horizon, the formula is:
+                                                                  302.6°. The gyrocompass error is 303° - 302.6° = 0.4° W.
+Amplitude = sin-1[(sin DEC- (sin LAT sin Hc))/(cos LAT cos Hc)]
+                                                                  Example 4: The DR latitude of a ship is LAT 33°24.6' S, at
+      where DEC is the celestial body's declination, LAT is       a time when the declination of the Moon is 18°24'S An
+      the observer's latitude, and Hc is the object's computed    amplitude of the Moon is observed with the center of the
+      altitude. For the Sun on the visible horizon, Hc = -0.7°.   Moon is on the visible horizon bearing 101.0° psc. The vari-
+      b) When a body is on the celestial horizon (that is, its    ation is 2° E.
+         altitude, Hc = 0), the formula becomes:                  Required: Deviation.
+      Amplitude = sin-1 [sin DEC / cos LAT]                       Solution: The observed bearing of the Moon on the visible
+                                                                  horizon is 108.0° psc. The computed amplitude of the Moon
+Example 1: Observer's DR latitude is 51°24.6'N, Sun's dec-        when it is on the visible horizon (that is, Hc = +0.35,) is
+lination is 19°40.4'N. At sunset the Sun is observed on the       found by:
+visible horizon bearing 303° pgc.
+Required: Gyrocompass error.                                      Amplitude = sin-1 [(sin 18.40333° - (sin 33.41° sin 0.35°))
+                                                                             / (cos 33.41° cos 0.35°)].
+Solution: The observed bearing of the Sun on the visible
+horizon is 303° pgc. The computed amplitude of the Sun            Note: Hc = +0.35 because as stated at the bottom of Table
+when it is on the visible horizon (that is, Hc = -0.7°) is        23, For the Moon apply half the correction toward the ele-
+found by:                                                         vated pole. This correction (Hc = +0.35) is different from
+                                                                  that of the Sun (Hc = -0.7) because the Moon is actually
+Amplitude = sin-1 [(sin 19.66667° - (sin 51.41° sin -0.7°)) /     above the celestial horizon when observed on the visible
+            (cos 51.41° cos -0.7°)].                              horizon.
+Evaluating, we find the amplitude is 33.7°. This is 33.7°         Evaluating, we find the amplitude is 21.9°. This is 21.9°
+degrees away from W, in the “positive” (or northerly)             degrees towards E, in the “positive” (or southerly) direc-
+direction, so the calculated azimuth is 270° + 33.7° =            tion, so the calculated azimuth is 90° + 21.9° = 111.9°. The
+303.7°. The gyrocompass error is 303.7° - 303° = 0.7° E.          compass error is 111.9° - 108.0° = 3.9° E, deviation = 3.9°
+Example 2: Observer's DR latitude is 59°47'N, Sun's decli-        E - 2° E = 1.9 E.
+

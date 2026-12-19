@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Regulus</name>
+  <!-- Q130070 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>1689590</oid>
+    <oname>* alf Leo</oname>
+    <otype>PM*</otype>
+    <jpos>10:08:22.31 +11:58:01.9</jpos>
+    <jradeg>152.092962438</jradeg>
+    <jdedeg>11.967208776</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>3.08</errRAmas><errDEmas>1.85</errDEmas>
+    <pm>
+      <v>248.79</v><e>0.41</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>271.3</pa>
+      <pmRA>-248.73</pmRA><epmRA>0.21</epmRA>
+      <pmDE>5.59</pmDE><epmDE>0.35</epmDE>
+    </pm>
+    <plx><v>41.13</v><e>0.35</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>0.719522</v><e>0.614515</e><q>A</q><r>2020AJ....160..120J</r></Vel>
+    <spType>B8IVn</spType><spNum>0.0000B400.0028.0000001000000000</spNum>
+    <alias>2E 1005.5+1213</alias>
+    <alias>2E 2231</alias>
+    <alias>2MASS J10082229+1158018</alias>
+    <alias>* 32 Leo</alias>
+    <alias>ADS 7654 A</alias>
+    <alias>AG+12 1199</alias>
+    <alias>* alf Leo</alias>
+    <alias>AP J10082229+1158018</alias>
+    <alias>ASCC 949713</alias>
+    <alias>BD+12 2149</alias>
+    <alias>CCDM J10083+1159A</alias>
+    <alias>CNS5 2491</alias>
+    <alias>CSI+12 2149 1</alias>
+    <alias>CSV 101099</alias>
+    <alias>FK5 380</alias>
+    <alias>GC 13926</alias>
+    <alias>GCRV 6417</alias>
+    <alias>GEN# +1.00087901A</alias>
+    <alias>GJ 9316 A</alias>
+    <alias>HD 87901</alias>
+    <alias>[HFE83] 708</alias>
+    <alias>HGAM 596</alias>
+    <alias>HIC 49669</alias>
+    <alias>HIP 49669</alias>
+    <alias>HR 3982</alias>
+    <alias>IRAS 10056+1212</alias>
+    <alias>IRC +10226</alias>
+    <alias>JP11 1896</alias>
+    <alias>LSPM J1008+1158</alias>
+    <alias>LTT 12716</alias>
+    <alias>N30 2414</alias>
+    <alias>NAME Regulus</alias>
+    <alias>NLTT 23490</alias>
+    <alias>NSV 4750</alias>
+    <alias>PLX 2384</alias>
+    <alias>PMC 90-93 274</alias>
+    <alias>PMSC 10030+1227A</alias>
+    <alias>PPM 127140</alias>
+    <alias>RAFGL 4771S</alias>
+    <alias>ROT 1536</alias>
+    <alias>SAO 98967</alias>
+    <alias>SKY# 19511</alias>
+    <alias>SRS 30380</alias>
+    <alias>** STF 5006A</alias>
+    <alias>SV* ZI 793</alias>
+    <alias>TD1 14585</alias>
+    <alias>TIC 357348164</alias>
+    <alias>TYC 833-1381-1</alias>
+    <alias>UBV 9452</alias>
+    <alias>UBV M 15960</alias>
+    <alias>USNO-B1.0 1019-00203254</alias>
+    <alias>uvby98 100087901 A</alias>
+    <alias>WDS J10084+1158A</alias>
+    <alias>WEB 9160</alias>
+    <alias>YPAC 43</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:36:39z)==== -->

@@ -1,0 +1,51 @@
+# tesseract OCR of pdftoppm -r 300 render of 2024_vol1.pdf page 381; values in fixtures verified by eye against the image
+SIGHT REDUCTION 369
+means of apparent time (Section 1703). Meridian transit of the zone time of transit and then applying the dA between
+occurs at LAT 1200™00°. This can be converted to any — “his DR and the 1200 DR to the time found by computation.
+other kind of time desired. May 31
+
+; ; _ ; 360° 00.0'
+Example 2: Find the zone time of meridian transit of the A 112° 46.0'E
+Sun as observed aboard a ship steaming at 20 knots on GHA 247° T4.0'
+course 255° on May 31, 2024, using the positional data h 5 ;
+given in Figure 2013 4° 240° 31.9
+. 26"48° 6° 42.1'
+Solution: hy gm gos
+May 31 UT 4°26""48° May 31
+360 °00.0' ZD (-)8 __(rev.)
+A 112° 55.0'E ZT 12"26"48° (second estimate)
+OHA 247° 05.0" As shown in Figure 2013, the zone times of meridian
+4° 240° 31.9' transit are noted on several successive meridians. This is
+26125 6° 33.1' accomplished by extracting the LMT of meridian transit
+UT 4"26""125 M, ay 31 from the daily page of the Nautical Almanac and converting
+ZD (-)8 (rev.) this time to the zone time for each meridian. The time when
+haem yrs pp: . the ship and the Sun are on the same meridian can then be
+ZT 12°26"'12' (first estimate) . . . we .
+obtained by inspection to within approximately one-half
+The second estimate of the zone time of meridian tran- minute.
+sit is found by plotting the DR position for the first estimate .
+20°
+S
+eo
+Ni
+x 10°
+°
+CPs
+S$ 20 30°
+33°N
+113°E
+Figure 2013. Time of meridian passage.
+2014. Longitude at Meridian Passage gitude: (1) the graphical method and (2) the calculation
+method. The graphical method is discussed first below.
+Determining a vessel’s longitude at LAN is straightfor- For about 30 minutes before the estimated time of
+ward. In the western hemisphere, the Sun’s GHA at LAN LAN, measure and record several sextant altitudes and their
+equals the vessel’s longitude. In the eastern hemisphere, corresponding times. See Figure 2014. Continue taking
+subtract the Sun’s GHA from 360° to determine longitude. sights for about 30 minutes after the Sun has descended
+The difficult part lies in determining the precise moment of | from the maximum recorded altitude. Increase the sighting
+meridian passage. frequency near the meridian passage. One sight every 20-30
+Determining the time of meridian passage presents a _—_ seconds should yield good results near meridian passage;
+problem because the Sun appears to hang for a finite time at less frequent sights are required before and after.
+its local maximum altitude. Therefore, noting the time of Plot the resulting data on a graph of sextant altitude
+maximum sextant altitude is not sufficient for determining versus time and draw a fair curve through the plotted data.
+the precise time of LAN. Two methods are available to Next, draw a series of horizontal lines across the curve
+obtain LAN with a precision sufficient for determining lon- formed by the data points. These lines will intersect the

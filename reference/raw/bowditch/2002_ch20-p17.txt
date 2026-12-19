@@ -1,0 +1,61 @@
+                                                         SIGHT REDUCTION                                                       311
+
+   Date                                 16 May 1995                    the DR latitude is N 39° 55.0' and the Sun’s declination is N 19°
+   DR Latitude (1156 ZT)                39° 55.0' N                    19.3'. The observer is to the north of the Sun’s declination;
+   DR Longitude (1156 ZT)               157° 23.0' W                   therefore, name the zenith distance north. Next, compare the
+   Central Meridian                     150° W                         names of the zenith distance and the declination. If their names
+   d Longitude (arc)                    7° 23' W                       are the same (i.e., both are north or both are south), add the two
+   d Longitude (time)                   +29 min. 32 sec                values together to obtain the latitude. This was the case in this
+   Meridian Passage (LMT)               1156                           problem. Both the Sun’s declination and zenith distance were
+   ZT (first estimate)                  12-25-32                       north; therefore, the observer’s latitude is the sum of the two.
+   DR Longitude (12-25-32)              157° 25.2'                          If the name of the body’s zenith distance is contrary to
+   d Longitude (arc)                    7° 25.2'                       the name of the Sun’s declination, then subtract the smaller
+   d Longitude (time)                   +29 min. 41 sec                of the two quantities from the larger, carrying for the name
+   Meridian Passage                     1156                           of the difference the name of the larger of the two
+   ZT (second estimate)                 12-25-41                       quantities. The result is the observer’s latitude. The
+   ZT (actual transit)                  12-23-30 local                 following examples illustrate this process.
+   Zone Description                     +10                            Zenith Distance        N 25° Zenith Distance            S 50°
+   GMT                                  22-23-30                       True Declination S 15° True Declination N10°
+   Date (GMT)                           16 May 1995                    Latitude               N 10° Latitude                   S 40°
+   Tabulated Declination / d            N 19° 09.0' / +0.6
+   d correction                         +0.2'                          2011. Longitude at Meridian Passage
+   True Declination                     N 19° 09.2'
+   Index Correction                     +2.1'                                Determining a vessel’s longitude at LAN is straight-
+   Dip (48 ft)                          -6.7'                          forward. In the western hemisphere, the Sun’s GHA at
+   Sum                                  -4.6'                          LAN equals the vessel’s longitude. In the eastern
+   hs (at LAN)                          69° 16.0'                      hemisphere, subtract the Sun’s GHA from 360° to
+   ha                                   69° 11.4'                      determine longitude. The difficult part lies in determining
+   Altitude Correction                  +15.6'                         the precise moment of meridian passage.
+   89° 60'                              89° 60.0'                            Determining the time of meridian passage presents a
+   ho                                   69° 27.0'                      problem because the Sun appears to hang for a finite time
+   Zenith Distance                      N 20° 33.0'                    at its local maximum altitude. Therefore, noting the time
+   True Declination                     N 19° 09.2'                    of maximum sextant altitude is not sufficient for
+   Latitude                             39° 42.2'                      determining the precise time of LAN. Two methods are
+                                                                       available to obtain LAN with a precision sufficient for
+longitude difference. The correction for 7° of arc is 28' of time,     determining longitude: (1) the graphical method and (2)
+and the correction for 25.2' of arc is 1'41" of time. Finally, apply   the calculation method. The graphical method is
+this time correction to the original tabulated time of meridian        discussed first below.
+passage (1156 ZT). The resulting time, 12-25-41 ZT, is the
+                                                                             See Figure 2011. For about 30 minutes before the
+second estimate of LAN.
+                                                                       estimated time of LAN, measure and record several sextant
+      Solving for latitude requires that the navigator calculate       altitudes and their corresponding times. Continue taking
+two quantities: the Sun’s declination and the Sun’s zenith             sights for about 30 minutes after the Sun has descended
+distance. First, calculate the Sun’s true declination at LAN. The      from the maximum recorded altitude. Increase the sighting
+problem states that LAN is 12-28-30. (Determining the exact            frequency near the meridian passage. One sight every 20-30
+time of LAN is covered in Article 2011.) Enter the time of             seconds should yield good results near meridian passage;
+observed LAN and add the correct zone description to                   less frequent sights are required before and after.
+determine GMT. Determine the Sun’s declination in the same                   Plot the resulting data on a graph of sextant altitude
+manner as in the sight reduction problem in Article 2006. In this      versus time and draw a fair curve through the plotted
+case, the tabulated declination was N 19° 19.1', and the d             data. Next, draw a series of horizontal lines across the
+correction +0.2'. The true declination, therefore, is N 19° 19.3'.     curve formed by the data points. These lines will
+      Next, calculate zenith distance. Recall from Navigational        intersect the faired curve at two different points. The x
+Astronomy that zenith distance is simply 90° - observed altitude.      coordinates of the points where these lines intersect the
+Therefore, correct hs to obtain ha; then correct ha to obtain ho.      faired curve represent the two different times when the
+Then, subtract ho from 90° to determine the zenith distance.           Sun’s altitude was equal (one time when the Sun was
+Name the zenith distance North or South depending on the               ascending; the other time when the Sun was descending).
+relative position of the observer and the Sun’s declination. If the    Draw three such lines, and ensure the lines have
+observer is to the north of the Sun’s declination, name the zenith     sufficient vertical separation. For each line, average the
+distance north. Conversely, if the observer is to the south of the     two times where it intersects the faired curve. Finally,
+Sun’s declination, name the zenith distance south. In this case,       average the three resulting times to obtain a final value
+

@@ -1,0 +1,65 @@
+228                                     TIME MEASUREMENTS AND CONVERSIONS
+
+
+cific location is also an hour angle measurement of the Sun,        9h31m04s on December 25?
+but since the day starts at midnight, 12 hours is added. That
+                                                                  Answer: T 4h53m54s on Dec. 30.
+is, local solar time = 12 hours + local hour angle (expressed
+in hours) of the position of the Sun in the sky.                  302c. What is the time and date 2 years, 11 months, 16 days,
+      As with time, LHA at two places differs by their differ-      10 hours, 23 minutes, and 48 seconds before 2h46m17s
+ence in longitude. In addition, it is often convenient to           on October 4, 2023?
+express hour angle in terms of the shorter arc between the
+                                                                  Answer: T 16h22m29s on Oct. 17, 2020.
+local meridian and the body, that is, instead of 0° to 360°, it
+can be expressed 0° to 180°. This is similar to measurement       302d. What is the time and date 412 days, 15 hours, 6 min-
+of longitude from the Greenwich meridian. Local hour an-            utes, and 56 seconds after 22h27m03s on March 16,
+gle measured in this way is called meridian angle (t),              2020?
+which must be labeled east or west, like longitude, to indi-
+                                                                  Answer: T 13h33m59s on May 3, 2021.
+cate the direction of measurement. A westerly meridian
+angle is numerically equal to LHA, while an easterly merid-       303a. Convert 6h28m31s to arc units, without use of a con-
+ian angle is equal to 360° - LHA. Mathematically, LHA = t           version table.
+(W), and LHA = 360° - t (E). Meridian angle is used in the        Answer: 97°07'45" or 97°07.8'.
+solution of the navigational triangle.
+                                                                  303b. Convert 217°28.8' to time units, without use of a con-
+                                                                    version table.
+Example 1: Find LHA and t of the Sun at GMT 3h24m16s
+on June 1, 2024, for long. 118°48.2'W.                            Answer: 14h29m55s.
+                                                                  303c. Convert 196°21'46" to time units, without use of a
+Solution:                                                           conversion table.
+        GMT           3h24m16s June 1                             Answer: 13h05m27.1s or 13h05m27s.
+                 h
+             3       225°32.0'
+      24m16s   6°04.0'                                            303d. Convert 107°49'44" to time units, using Appendix E.
+        GHA 231°36.0'                                             Answer: 7h11m19s.
+           λ 118°48.2'W
+                                                                  303e. Convert 211 °37.3' to time units, using Appendix E.
+       LHA 112°47.8'
+                                                                  Answer: 14h06m29s.
+          t 112°47.8'W
+                                                                  303f. Convert 8h49m33s to arc units, using Appendix E.
+                                                  h   m   s       Answer: 132 °23.2'.
+Example 2: Find LHA and t of Kochab at ZT 18 24 47 on
+May 31, 2024, for long. 55°27.3'W.
+                                                                  306a. For an observer at long. 97°24.6'E the ZT is
+Solutions:                                                          19h10m26s.
+               Kochab                                             Required: (1) Zone description, (2) UTC.
+         ZT   18h24m47s May 31                                    Answer: Sun: (1) ZD -6, (2) UTC13hl0m26s.
+         ZD +(+4)
+        GMT 22h24m47s May 31                                      306b. The GMT is 11h32m07s.
+            22h 219°53.3'                                         Required: (1) ZT at long. 133°24.7'W, (2) ZT at long.
+      24m47s   6°12.8'                                              111°4.93'E.
+        SHA 137°18.7'                                             Answer: (1) ZT 2h32m07s, (2) ZT 18h32m07s.
+       GHA     3°24.8'
+           λ 55°27.3'W                                            306c. At long. 165°18.2'E the ZT is 17h08m51s on July 11.
+       LHA 307°57.5'                                              Required: (1) UTC and date, (2) ZT and date at long.
+          t  52°02.5'E                                              125°36.7'W.
+                                                                  Answer: (1) GMT 6h08m51s on July 11, (2) ZT 22h08m51s
+313. Problems                                                       on July 10.
+
+302a. What is the time and date 9h13m29s before 3h15m34s          306d. On January 26 the 0800 DR long. of a ship is
+  May 9?                                                            128°03.2'E. Twenty-six hours later the EP long. is
+Answer: T l8h02m05s May 8.                                          125°01.4'E.
+                                                                  Required: ZT and date of arrival at the second longitude.
+302b. What is the time and date 4dl9h22m50s after                 Answer: ZT 0900 Jan. 27.
+

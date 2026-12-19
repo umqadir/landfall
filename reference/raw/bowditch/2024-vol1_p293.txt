@@ -1,0 +1,59 @@
+                                               NAVIGATIONAL ASTRONOMY                                                        281
+
+                                                                   Example 3: On July 9, 2024, at 0817 GMT an unidentifi-
+                                                                   able star is observed through a break in the clouds. The azi-
+                                                                   muth of the star is 210°T at an altitude of 34°04.8'. DR posi-
+                                                                   tion at the time of observation is Lat. 34°12.5'N, Long.
+                                                                   057°40.0'W.
+                                                                   Required: Identify the celestial body.
+
+                                                                   Solution: (Figure 1441d) Orient the blue template for lati-
+                                                                   tude 35° N on the north side of the star base, as in example
+                                                                   1. Find the point on the star base of 210°T at an approxi-
+                                                                   mate altitude of 34°04.8'. Since no celestial body appears
+                                                                   at the that location, lift one side of the blue template and
+                                                                   lightly mark the location using a pencil. Put the side of the
+                                                                   blue template back down and verify that your mark is in the
+                                                                   correct location. If not, try remarking until you get it right.
+                                                                   Swap out the blue template for the red meridian angle-dec-
+                                                                   lination template, north side. Rotate the red template, if
+                                                                   necessary, to place the radial line with the pointer over
+                                                                   your mark. The declination of the star is about 16°S and the
+                                                                   right ascension (RA) is about 328°. Therefore, 360° - RA
+                                                                   equals SHA of about 032° (Figure 1441e). From the star
+Figure 1441d. Plotting a celestial body on the star base of Star   list near the back of the Nautical Almanac, the star is iden-
+                           Finder.                                 tified as Deneb Algedi.
+
+                                                                   1442. Identification by Computation
+
+                                                                        If the altitude and azimuth of the celestial body, and the
+                                                                   approximate latitude of the observer, are known, the navi-
+                                                                   gational triangle can be solved for meridian angle and dec-
+                                                                   lination. The meridian angle can be converted to LHA, and
+                                                                   this to GHA. With this and GHA            at the time of obser-
+                                                                   vation, the SHA of the body can be determined. With SHA
+                                                                   and declination, one can identify the body by reference to
+                                                                   an almanac. Any method of solving a spherical triangle,
+                                                                   with two sides and the included angle being given, is suit-
+                                                                   able for this purpose.
+                                                                        Although no formal star identification tables are
+                                                                   included in Pub. No. 229, a simple approach to star identi-
+                                                                   fication is to scan the pages of the appropriate latitudes, and
+                                                                   observe the combination of arguments which give the alti-
+                                                                   tude and azimuth angle of the observation. Thus the decli-
+                                                                   nation and LHA H are determined directly. The star’s SHA
+                                                                   is found from SHA H = LHA H – LHA                  . From these
+                                                                   quantities the star can be identified from the Nautical Alma-
+                                                                   nac.
+                                                                        Another solution is available through an interchange of
+                                                                   arguments using the nearest integral values. The procedure
+Figure 1441e. Blue and red template together on the star base.     consists of entering Pub. No. 229 with the observer’s lati-
+                                                                   tude (same name as declination), with the observed azimuth
+been observed. Unless a copy of The Astronomical Alma-             angle (converted from observed true azimuth as required)
+nac or another book containing the required information is         as LHA and the observed altitude as declination, and
+available, the observation cannot be used. If right ascension      extracting from the tables the altitude and azimuth angle
+of the body is available, but not its SHA, the value taken         respondents. The extracted altitude becomes the body’s
+from the star finder (360° - SHA) is converted to time units       declination; the extracted azimuth angle (or its supplement)
+and used directly, since RA=360°-SHA.                              is the meridian angle of the body. Note that the tables are
+                                                                   always entered with latitude of same name as declination.
+

@@ -1,0 +1,51 @@
+314                                                  SIGHT REDUCTION
+
+
+(162° 03.5'). See Figure 2012. The first correction, A0, is a        Tabulated GHA     (2300 hrs.)              194° 32.7'
+function solely of the LHA of Aries. Enter the table column          Increment (18-56)                          4° 44.8'
+indicating the proper range of LHA of Aries; in this case,           GHA                                        199° 17.5'
+enter the 160°-169° column. The numbers on the left hand             DR Longitude (-W +E)                       37° 14.0'
+side of the A0 correction table represent the whole degrees of
+LHA        ; interpolate to determine the proper A0 correction.        To calculate the A1 correction, enter the A1 correction
+                                                                  table with the DR latitude, being careful to stay in the 160°-
+In this case, LHA       was 162° 03.5'. The A0 correction for
+                                                                  169° LHA column. There is no need to interpolate here; simply
+LHA = 162° is 1° 25.4' and the A0 correction for LHA = 163°       choose the latitude that is closest to the vessel’s DR latitude. In
+is 1° 26.1'. The A0 correction for 162° 03.5' is 1° 25.4'.        this case, L is 50°N. The A1 correction corresponding to an
+    LHA                            162° 03.5'                     LHA range of 160°-169° and a latitude of 50°N is + 0.6'.
+    A0 (162° 03.5')                +1° 25.4'                           Finally, to calculate the A2 correction factor, stay in the
+    A1 (L = 50°N)                  +0.6'                          160°-169° LHA            column and enter the A2 correction
+    A2 (April)                     +0.9'                          table. Follow the column down to the month of the year; in
+    Sum                            1° 26.9'                       this case, it is April. The correction for April is + 0.9'.
+    Constant                       -1° 00.0'                           Sum the corrections, remembering that all three are
+    Observed Altitude              49° 31.6'                      always positive. Subtract 1° from the sum to determine the
+    Total Correction               +26.9'                         total correction; then apply the resulting value to the
+    Latitude                       N 49° 58.5'                    observed altitude of Polaris. This is the vessel’s latitude.
+
+
+                            THE DAY’S WORK IN CELESTIAL NAVIGATION
+
+2013. Celestial Navigation Daily Routine                               line.
+                                                                       5. Calculate an azimuth of the Sun for a compass
+     The navigator need not follow the entire celestial rou-           check, if no amplitude was taken at sunrise.
+tine if celestial navigation is not the primary navigation             6. At LAN, obtain a Sun line and advance the morning
+method. It is appropriate to use only the steps of the celes-          Sun line for the noon fix. Compute a longitude deter-
+tial day’s work that are necessary to provide a meaningful             mined at LAN for an additional LOP.
+check on the primary fix source and maintain competency                7. Mid afternoon, again take and reduce a Sun sight.
+in celestial techniques.                                               This is primarily for use with an advanced noon Sun
+     The list of procedures below provides a complete daily            line, or with a Moon or Venus line if the skies are over-
+celestial routine to follow. This sequence works equally               cast during evening twilight.
+well for all sight reduction methods, whether tabular, math-           8. Calculate an azimuth of the Sun for a compass check
+ematical, computer program, or celestial navigation                    at about the same time as the afternoon Sun observa-
+calculator. See Figure 2013 for an example of a typical                tion. The navigator may replace this azimuth with an
+day’s celestial plot.                                                  amplitude observation at sunset.
+                                                                       9. During evening twilight, reduce celestial observa-
+      1. Before dawn, compute the time of morning twilight             tions for a fix.
+      and plot the dead reckoning position for that time.              10. Be alert at all times for the moon or brighter planets
+      2. At morning twilight, take and reduce celestial obser-         which may be visible during daylight hours for addi-
+      vations for a fix. At sunrise take an amplitude of the           tional LOP’s, and Polaris at twilight for a latitude line.
+      Sun for a compass check.
+      3. Mid-morning, wind the chronometer and determine               Chapter 7, Chapter 17, and Chapter 20 contain detailed ex-
+      chronometer error with a radio time tick.                   planations of the procedures required to carry out the various
+      4. Mid-morning, reduce a Sun sight for a morning Sun        functions of this routine.
+

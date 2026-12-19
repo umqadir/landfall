@@ -1,0 +1,39 @@
+376                                                SIGHT REDUCTION
+
+
+     The latitude’s actual value (51.4°) is 0.4 of the way          W 32.6°N = 302.6° T
+between the base value (51°) and the value used to deter-           Gyro Error = 0.4° W.
+mine the tabulated amplitude (52°). The declination’s
+actual value (19.67°) is 0.3 of the way between the base        2019. Amplitude of a Body Observed on the Visible
+value (19.5°) and the value used to determine the tabulated     Horizon
+amplitude (20.0°). To determine the total correction to base
+amplitude, multiply these increments (0.4 and 0.3) by the
+                                                                     In higher latitudes, amplitude observations should be
+respective difference between the base and tabulated values
+                                                                made when the body is on the visible horizon because the
+(+0.8 and +0.9, respectively) and sum the products. The
+total correction is +0.6°. Add the total correction (+0.6°)     value of the correction is large enough to cause significant
+to the base amplitude (32.0°) to determine the final ampli-     error if the observer misjudges the exact position of the
+tude (32.6°) which will be converted to a true bearing.         celestial horizon. The observation will yield precise results
+     Because of its northerly declination (in this case), the   whenever the visible horizon is clearly defined.
+Sun was 32.6° north of west when it was on the celestial             When observing a body on the visible horizon, a cor-
+horizon. Therefore its true bearing was 302.6° (270° +          rection from Volume II, Table 23 - Correction of Amplitude
+32.6°) at this moment. Comparing this with the gyro bear-       as Observed on the Visible Horizon must be applied. This
+ing of 303° gives an error of 0.4°W, which can be rounded       correction accounts for the slight change in bearing as the
+to 1/2°W.                                                       body moves between the visible and celestial horizons. It
+                                                                reduces the bearing on the visible horizon to the celestial
+        L = 51° 24.6' N = 51.4° N
+                                                                horizon, from which the table is computed.
+      dec. = N 19° 40.4' = N 19.67°
+                                                                     For the Sun, stars, and planets, apply this correction to
+              19.5° 19.67° 20.0°                                the observed bearing in the direction away from the ele-
+      51°     32.0 32.3      32.9                               vated pole. For the Moon, apply one half of the correction
+      51.41°         32.6                                       toward the elevated pole. Note that the algebraic sign of the
+      52°     32.8 33.1      33.7                               correction does not depend upon the body’s declination, but
+             pgc = 303.0°                                       only on the observer’s latitude.
+
+
+
+
+                                   Figure 2019a. Extracts from Table 23 for Example 1.
+

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Epsilon Sagittarii</name>
+  <!-- Q130157 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 189ms [189] -->
+    <oid>2371233</oid>
+    <oname>* eps Sgr</oname>
+    <otype>PM*</otype>
+    <jpos>18:24:10.31 -34:23:04.6</jpos>
+    <jradeg>276.042993351</jradeg>
+    <jdedeg>-34.384616486</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.94</errRAmas><errDEmas>1.23</errDEmas>
+    <pm>
+      <v>130.31</v><e>0.26</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>197.6</pa>
+      <pmRA>-39.42</pmRA><epmRA>0.14</epmRA>
+      <pmDE>-124.20</pmDE><epmDE>0.22</epmDE>
+    </pm>
+    <plx><v>22.76</v><e>0.24</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-15.00</v><e>3.7</e><q>C</q><r>2007AN....328..889K</r></Vel>
+    <spType>B9IVp_lB?</spType><spNum>0.0000BE00.0028.1000000000010000</spNum>
+    <alias>1RXS J182410.8-342259</alias>
+    <alias>* 20 Sgr</alias>
+    <alias>2E 1820.8-3424</alias>
+    <alias>2E 4062</alias>
+    <alias>2MASS J18241032-3423046</alias>
+    <alias>ALS 15808</alias>
+    <alias>CCDM J18242-3423A</alias>
+    <alias>CD-34 12784</alias>
+    <alias>CPC 17 9906</alias>
+    <alias>CSI-34 12784 21</alias>
+    <alias>* eps Sgr</alias>
+    <alias>EUVE J1824-34.3</alias>
+    <alias>FK5 689</alias>
+    <alias>GC 25100</alias>
+    <alias>GCRV 10865</alias>
+    <alias>GEN# +1.00169022</alias>
+    <alias>** GOL 2A</alias>
+    <alias>GSC 07401-03471</alias>
+    <alias>HD 169022</alias>
+    <alias>HIC 90185</alias>
+    <alias>HIP 90185</alias>
+    <alias>HR 6879</alias>
+    <alias>IDS 18175-3427 A</alias>
+    <alias>IRAS 18208-3424</alias>
+    <alias>JP11 2965</alias>
+    <alias>N30 4084</alias>
+    <alias>NAME Kaus Australis</alias>
+    <alias>PLX 4222</alias>
+    <alias>PLX 4222.00</alias>
+    <alias>PMC 90-93 491</alias>
+    <alias>PPM 297655</alias>
+    <alias>SAO 210091</alias>
+    <alias>[SC95] M 591</alias>
+    <alias>[SC96] GC 585</alias>
+    <alias>[SC96] Mis 1335</alias>
+    <alias>** SEE 351A</alias>
+    <alias>SKY# 33590</alias>
+    <alias>SRS 30689</alias>
+    <alias>TIC 66389641</alias>
+    <alias>TYC 7401-3471-1</alias>
+    <alias>UBV 15626</alias>
+    <alias>UBV M 22887</alias>
+    <alias>UCAC4 279-185534</alias>
+    <alias>uvby98 100169022</alias>
+    <alias>WDS J18242-3423A</alias>
+    <alias>WEB 15421</alias>
+    <alias>WISE J182410.41-342310.0</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:39:01z)==== -->

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Pollux</name>
+  <!-- Q130048 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 274ms [274] -->
+    <oid>1003999</oid>
+    <oname>* bet Gem</oname>
+    <otype>PM*</otype>
+    <jpos>07:45:18.94 +28:01:34.3</jpos>
+    <jradeg>116.328957774</jradeg>
+    <jdedeg>28.02619889</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>2.46</errRAmas><errDEmas>1.85</errDEmas>
+    <pm>
+      <v>628.22</v><e>0.35</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>265.82</pa>
+      <pmRA>-626.55</pmRA><epmRA>0.18</epmRA>
+      <pmDE>-45.80</pmDE><epmDE>0.30</epmDE>
+    </pm>
+    <plx><v>96.54</v><e>0.27</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>3.391</v><e>0.0003</e><q>A</q><r>2018A&amp;A...616A...7S</r></Vel>
+    <spType>K0IIIb</spType><spNum>0.0001F400.0022.0000000000000000</spNum>
+    <alias>1RXS J074519.3+280123</alias>
+    <alias>2E 0742.2+2808</alias>
+    <alias>2E 1872</alias>
+    <alias>2MASS J07451891+2801340</alias>
+    <alias>* 78 Gem</alias>
+    <alias>ADS 6335 A</alias>
+    <alias>AG+28 833</alias>
+    <alias>ASCC 674757</alias>
+    <alias>BD+28 1463</alias>
+    <alias>* bet Gem</alias>
+    <alias>** BU 580A</alias>
+    <alias>CCDM J07454+2802A</alias>
+    <alias>Ci 20 437</alias>
+    <alias>CNS5 1912</alias>
+    <alias>CSI+28 1463 1</alias>
+    <alias>CSV 100892</alias>
+    <alias>CTI 074434.0+280331</alias>
+    <alias>FK5 295</alias>
+    <alias>GC 10438</alias>
+    <alias>GCRV 5166</alias>
+    <alias>GEN# +1.00062509</alias>
+    <alias>GJ 286</alias>
+    <alias>HD 62509</alias>
+    <alias>HIC 37826</alias>
+    <alias>HIP 37826</alias>
+    <alias>HR 2990</alias>
+    <alias>IDS 07392+2816 A</alias>
+    <alias>IRAS 07422+2808</alias>
+    <alias>IRC +30194</alias>
+    <alias>JP11 1588</alias>
+    <alias>LFT 548</alias>
+    <alias>LHS 1945</alias>
+    <alias>LSPM J0745+2801</alias>
+    <alias>LTT 12065</alias>
+    <alias>N30 1758</alias>
+    <alias>NAME Pollux</alias>
+    <alias>NLTT 18379</alias>
+    <alias>NSV 3712</alias>
+    <alias>PLX 1826</alias>
+    <alias>PLX 1826.00</alias>
+    <alias>PM 07423+2809</alias>
+    <alias>PMC 90-93 216</alias>
+    <alias>PPM 97924</alias>
+    <alias>RAFGL 1183</alias>
+    <alias>ROT 1249</alias>
+    <alias>SAO 79666</alias>
+    <alias>SKY# 14351</alias>
+    <alias>SRS 30295</alias>
+    <alias>SV* ZI 656</alias>
+    <alias>TD1 10866</alias>
+    <alias>TIC 423088367</alias>
+    <alias>TYC 1920-2194-1</alias>
+    <alias>UBV 7418</alias>
+    <alias>UBV M 13566</alias>
+    <alias>USNO-B1.0 1180-00191173</alias>
+    <alias>uvby98 100062509</alias>
+    <alias>WDS J07453+2802A</alias>
+    <alias>WEB 7472</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:36:02z)==== -->

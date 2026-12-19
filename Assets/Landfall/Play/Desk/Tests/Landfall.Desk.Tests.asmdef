@@ -1,0 +1,26 @@
+{
+    "name": "Landfall.Desk.Tests",
+    "rootNamespace": "Landfall.Desk.Tests",
+    "references": [
+        "Landfall.Core",
+        "Landfall.Common",
+        "Landfall.Play",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

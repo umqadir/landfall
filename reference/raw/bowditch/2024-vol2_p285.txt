@@ -1,0 +1,63 @@
+                                    CALCULATIONS OF CELESTIAL NAVIGATION                                                     271
+
+change of declination increases with latitude, and in ex-         between sunrise and meridian transit or between meridian
+treme conditions it may be greater than the effect due to rev-    transit and sunset. The dot scale near the top of the graph in-
+olution of the Moon. Hence, the interval between succes-          dicates the LMT of meridian transit, the time represented by
+sive moonrises or moonsets is more erratic in high latitudes      the minute dot nearest the vertical date line being used. If
+than in low latitudes. When the two effects act in the same       the intersection occurs in the area marked “Sun above hori-
+direction, daily differences can be quite large. Thus, at lati-   zon,” the Sun does not set; and if in the area marked “Sun
+tude 72°N the moon is always above the horizon on July 8,         below horizon,” the Sun does not rise.
+and then rises at 0427 on July 9, and at 0709 on July 10.
+When they act in opposite directions, they are small, and         Example 4: Find the zone time of sunrise at lat. 71°30.0'N,
+when the effect due to change in declination is larger than       long 10°00.0'W near Jan Mayen Island, on August 25,
+that due to revolution, the Moon sets earlier on succeeding       2024.
+days. Thus, at latitude 72°N the Moon sets at 0139 on June
+13, and at 0102 on June 14 (37m versus 50m) (Appendix             Solution:
+E). If this happens near last quarter or first quarter, two                   August 25
+moonrises or moonsets might occur on the same day, one a                    LMT 1202 LAN, from top of graph
+few minutes after the day begins, and the other a few min-                   dλ (-)20
+utes before it ends. On June 3, 2024, for instance, at latitude              ZT 1142 LAN
+72°N, the Moon rises at 0020, sets at 1938, and rises again
+at 2302 the same day. On those days on which no moonrise               semidur. 8h24m from graph
+or no moonset occurs, the next succeeding one is shown                      ZT 0318 sunrise (-semidur.)
+with 24h added to the time. Thus, at latitude 60°N the Moon                 ZT 2006 sunset (+semidur.)
+rises at 2335 on May 24, while the next moonrise occurs                A vertical line through August 25 passes nearest the
+25h13m later, at 0048 on May 26. This is listed both as           dot representing LAN 1202 on the scale near the top of the
+2448 on May 25 and as 0048 on May 26.
+                                                                  graph. This is LMT; at longitude 10°00.0'W the ZT is 20m
+     Interpolation for longitude is always made between
+                                                                  earlier, or at 1142. The intersection of the vertical date line
+consecutive moonrises or moonsets, regardless of the days
+on which they fall.                                               with the horizontal latitude line occurs between the 8h and
+                                                                  9h curves, at approximately 8h24m. Hence, sunrise occurs
+Example 3: Find the zone time of moonset at lat. 71°38.7'N,       at this interval before LAN and sunset at this interval after
+long 56°21.8'W during the night of July 9 - 10, 2024              LAN.
+
+Solution:                                                              The “Duration of Twilight” graphs, located near the
+       L 71° 38.7'N July 9 - 10                                   back of the Nautical Almanac on the same page as the
+       λ 56° 21.8'W                                               “Semiduration of Sunlight” graphs, gives the number of
+           Moonset                                                hours between the beginning of morning civil twilight (cen-
+        70°N 2345 July 9                                          ter of Sun 6° below the horizon) and sunrise, or between
+          T I (+)16                                               sunset and the end of evening civil twilight. If the Sun does
+     LMT (G) 0001 July 10                                         not rise, but twilight does occur, the time taken from the
+                                                                  graph is half the total length of the single twilight period, or
+         70°N 2315 July 10                                        the number of hours from beginning of morning twilight to
+         T I (+) 8                                                LAN, or from LAN to end of evening twilight. If the inter-
+    LMT (G) 2323 July 10                                          section occurs in the area marked “continuous twilight or
+    LMT (G) 0001 July 10                                          sunlight,” the center of the Sun does not get more than 6°
+        diff.   38                                                below the horizon; and if in the area marked “no twilight
+       T II (-) 7                                                 nor sunlight,” the Sun remains more than 6° below the hori-
+    LMT (G) 0001 July 10                                          zon throughout the entire day.
+      LMT 2354 July 9
+       dλ (-) 15                                                  Example 5: Find the zone time of beginning of morning twi-
+       ZT 2339 July 9                                             light and ending of evening twilight at the place and date of
+                                                                  Example 4.
+     Interpolation for the first entry is between 2345 on July
+9 (lat. 70°N) and 0005 on July 10 (lat. 72°N); for the second
+                                                                  Solution:
+entry, between 2315 on July 10 and 2325 on July 10.
+                                                                        Twilight                      Twilight
+     The “Semiduration of Sunlight” graphs, located near            ZT 0318 sunrise                ZT 2006 sunset
+the back of the Nautical Almanac on the same page as the           dur. 1h46m from graph    dur. 1h53m from graph
+“Duration of Twilight” graphs, gives the number of hours            ZT 0122 morning twilight ZT 2152 evening twilight
+

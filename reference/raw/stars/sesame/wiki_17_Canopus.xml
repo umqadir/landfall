@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Canopus</name>
+  <!-- Q130036 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>2997002</oid>
+    <oname>* alf Car</oname>
+    <otype>*</otype>
+    <jpos>06:23:57.10 -52:41:44.3</jpos>
+    <jradeg>95.987957829</jradeg>
+    <jdedeg>-52.695661384</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>6.06</errRAmas><errDEmas>4.58</errDEmas>
+    <pm>
+      <v>30.62</v><e>0.86</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>41</pa>
+      <pmRA>19.93</pmRA><epmRA>0.69</epmRA>
+      <pmDE>23.24</pmDE><epmDE>0.52</epmDE>
+    </pm>
+    <plx><v>10.55</v><e>0.56</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>20.30</v><e>0.5</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A9II</spType><spNum>0.00012200.0018.0000000000000000</spNum>
+    <alias>1AXG J062403-5241</alias>
+    <alias>1E 0622.8-5239</alias>
+    <alias>1ES 0622-52.6</alias>
+    <alias>1RXS J062357.2-524139</alias>
+    <alias>2E 0622.8-5240</alias>
+    <alias>2E 1642</alias>
+    <alias>2EUVE J0624-52.6</alias>
+    <alias>2MASS J06235709-5241441</alias>
+    <alias>* alf Car</alias>
+    <alias>CEL 1228</alias>
+    <alias>CPC 19 2125</alias>
+    <alias>CPD-52 914</alias>
+    <alias>EUVE J0624-52.6</alias>
+    <alias>EXSS 0622.7-5240</alias>
+    <alias>FK5 245</alias>
+    <alias>GC 8302</alias>
+    <alias>GCRV 4091</alias>
+    <alias>GEN# +1.00045348</alias>
+    <alias>HD 45348</alias>
+    <alias>HIC 30438</alias>
+    <alias>HIP 30438</alias>
+    <alias>HR 2326</alias>
+    <alias>IRAS 06228-5240</alias>
+    <alias>JP11 1384</alias>
+    <alias>N30 1391</alias>
+    <alias>NAME Canopus</alias>
+    <alias>PLX 1497</alias>
+    <alias>PLX 1497.00</alias>
+    <alias>PPM 335149</alias>
+    <alias>ROT 1039</alias>
+    <alias>SAO 234480</alias>
+    <alias>SKY# 10936</alias>
+    <alias>SRS 30245</alias>
+    <alias>TD1 7115</alias>
+    <alias>TIC 255559489</alias>
+    <alias>TYC 8534-2277-1</alias>
+    <alias>UBV 6431</alias>
+    <alias>UBV M 12094</alias>
+    <alias>uvby98 100045348</alias>
+    <alias>WEB 6060</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:35:41z)==== -->

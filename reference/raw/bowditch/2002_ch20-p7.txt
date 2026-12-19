@@ -1,0 +1,60 @@
+                                                    SIGHT REDUCTION                                                    301
+
+     Altitude Intercept: Compare hc and ho. Subtract the             a) If in northern latitudes:
+smaller from the larger. The resulting difference is the                     LHA > 180°, then Z n = Z
+magnitude of the altitude intercept. If ho is greater than hc,
+                                                                             LHA < 180°, then Z n = 360° – Z
+then label the altitude intercept “Toward.” If hc is greater
+than ho, then label the altitude intercept “Away.”
+     Azimuth Angle: Obtain the azimuth angle (Z) from                b) If in southern latitudes:
+Pub. 229, using the same arguments which determined tab-
+ulated computed altitude. Visual interpolation is                           LHA > 180°, then Z n = 180° – Z
+sufficiently accurate.                                                      LHA < 180°, then Z n = 180°+ Z
+     True Azimuth: Calculate the true azimuth (Zn) from
+the azimuth angle (Z) as follows:
+
+
+                                                   SIGHT REDUCTION
+
+     The section above discussed the basic theory of sight       with the correction corresponding to each interval listed
+reduction and presented a method to be followed when             between the interval’s endpoints. In this case, 48 feet lies
+reducing sights. This section puts that method into practice     between the tabulated 46.9 to 48.4 feet interval; the
+in reducing sights of a star, the Sun, the Moon, and planets.    corresponding correction for this interval is -6.7'. Add the IC
+                                                                 and the dip correction, being careful to carry the correct sign.
+2006. Reducing Star Sights to a Fix                              The sum of the corrections here is -4.6'. Apply this correction
+                                                                 to the sextant altitude to obtain the apparent altitude (ha).
+    On May 16, 1995, at the times indicated, the navigator            Next, apply the altitude correction. Find the altitude
+takes and records the following sights:                          correction table on the inside front cover of the Nautical
+                                                                 Almanac next to the dip table. The altitude correction varies
+     Star         Sextant Altitude      Zone Time                as a function of both the type of body sighted (Sun, star, or
+                                                                 planet) and the body’s apparent altitude. For the problem
+     Kochab       47° 19.1'             20-07-43                 above, enter the star altitude correction table. Again, the
+     Spica        32° 34.8'             20-11-26                 correction is given within an altitude interval; ha in this case
+                                                                 was 32° 30.2'. This value lies between the tabulated
+     Height of eye is 48 feet and index correction (IC) is       endpoints 32° 00.0' and 33° 45.0'. The correction
++2.1'. The DR latitude for both sights is 39° N. The DR          corresponding to this interval is -1.5'. Applying this
+longitude for the Spica sight is 157° 10'W. The DR               correction to ha yields an observed altitude of 32° 28.7'.
+longitude for the Kochab sight is 157° 08.0'W. Determine              Having calculated the observed altitude, determine the
+the intercept and azimuth for both sights. See Figure 2006.      time and date of the sight in Greenwich Mean Time:
+     First, convert the sextant altitudes to observed
+altitudes. Reduce the Spica sight first:                            Date                       16 May 1995
+                                                                    DR Latitude                39° N
+      Body                             Spica                        DR Longitude               157° 10' W
+      Index Correction                 +2.1'                        Observation Time           20-11-26
+      Dip (height 48 ft)               -6.7'                        Watch Error                0
+      Sum                              -4.6'                        Zone Time                  20-11-26
+      Sextant Altitude (hs)            32° 34.8'                    Zone Description           +10
+      Apparent Altitude (ha)           32° 30.2'                    GMT                        06-11-26
+      Altitude Correction              -1.5'                        GMT Date                   17 May 1995
+      Additional Correction            0
+      Horizontal Parallax              0                              Record the observation time and then apply any watch
+      Correction to ha                 -1.5'                     error to determine zone time. Then, use the DR longitude at
+      Observed Altitude (ho)           32° 28.7'                 the time of the sight to determine time zone description. In
+                                                                 this case, the DR longitude indicates a zone description of
+     Determine the sum of the index correction and the dip       +10 hours. Add the zone description to the zone time to
+correction. Go to the inside front cover of the Nautical         obtain GMT. It is important to carry the correct date when
+Almanac to the table entitled “DIP.” This table lists dip        applying this correction. In this case, the +10 correction
+corrections as a function of height of eye measured in either    made it 06-11-26 GMT on May 17, when the date in the
+feet or meters. In the above problem, the observer’s height of   local time zone was May 16.
+eye is 48 feet. The heights of eye are tabulated in intervals,        After calculating both the observed altitude and the GMT
+

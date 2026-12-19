@@ -1,0 +1,48 @@
+# tesseract OCR of pdftoppm -r 300 render of 2024_vol1.pdf page 375; values in fixtures verified by eye against the image
+SIGHT REDUCTION 363
+Spica Regulus Procyon Canopus
+UTC June2 — ghogmo3s_— June 2) gghzgsgs June2  ggh3z5m595 = June2_—s gg'ay™558
+GHA Aries 11° 17.0' 11° 17.0' 11° 17.0' 11° 17.0'
+Increments 6° 01.7' 7° 30.7' 8° 56.2' 10° 30.5"
+SHA Star 158° 22.6' 207° 35.1' 265° 04.8' 263° 53.1'
+GHA Star 175° 41,3' 226° 22.8' 265° 04.8' 285° 40.6'
+an 128° 18.7'E 127° 37.3'E 127° 55.2'E 128° 19.4'E
+LHA Star 304° 00.0' 354° 00.0' 033° 00.0' 054° 00.0'
+Dec 11° 17.4'S 11° 50.9'N 5° 09.8'N 52° 42.6'S
+Dec Inc. 17.4! 50.9' 09.8' 42.6'
+aL 41° 00.0'S 41° 00.0'S 41° 00.0'S 41° 00.0'S
+ht(Tab Hc) 32° 38.8' 37° 42,3' 34° 57.2' 52° 18.9'
+d and corrections +40.0' +11.6' -59.7' -50.7' -52.0' -8.5' +4.6' +3,3'
+He 32° 50.4' 36° 51.6' 34° 50.6' 52° 15.0'
+Ho 32° 53.4! 37° 05.6' 34° 49.4' 52° 11.7'
+a 3.0'T 14.0'T 1.2'A 3.3'A
+Zand Zn S104.6°E 075.4° $172.7°E 007.3° S138.6°W 318.6° S53.2°W 233.2°
+Table 2010b. Example Solution for stars Spica, Regulus, Procyon, and Canopus.
+7 | EL4/L/OT Pasiney : Zp6t ‘Aine “pa sid >oOV
+40° s | 40°
+127° E 128° E
+| Is
+Ed
+os
+gE
+1 ze
+| 02
+ZI
+eee a1v>
+e |
+>»
+OS wm MN
+MS
+© SE | N
+: oO
+|
+! 1742 R. Fix re 1730-1749
+| L 40°47'S Regulus
+} 4 128°3'E
+i
+I x*
+Q “ Ny
+» ek ~<a ; : 2 “ i : 41° Ss ol VW
+T T Trey tre Tee 1 AP, aa AP. AP, 7 a4 DAA MARA BAAD Ne
+1742
+Figure 2010. Plot of a celestial 4-star fix.

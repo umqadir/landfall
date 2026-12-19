@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Procyon</name>
+  <!-- Q130045 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 269ms [269] -->
+    <oid>988145</oid>
+    <oname>* alf CMi</oname>
+    <otype>SB*</otype>
+    <jpos>07:39:18.11 +05:13:29.9</jpos>
+    <jradeg>114.825497908</jradeg>
+    <jdedeg>5.224987557</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>18.05</errRAmas><errDEmas>10.08</errDEmas>
+    <pm>
+      <v>1259.20</v><e>2.36</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>214.6</pa>
+      <pmRA>-714.59</pmRA><epmRA>1.15</epmRA>
+      <pmDE>-1036.80</pmDE><epmDE>2.06</epmDE>
+    </pm>
+    <plx><v>284.56</v><e>1.26</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-4.505280</v><e>0.020786</e><q>A</q><r>2020AJ....160..120J</r></Vel>
+    <spType>F5IV-V+DQZ</spType><spNum>0.00015E00.002C.0000000000100000</spNum>
+    <alias>* 10 CMi</alias>
+    <alias>1AXG J073918+0514</alias>
+    <alias>1C 12.01</alias>
+    <alias>1ES 0736+05.3</alias>
+    <alias>1RXS J073918.3+051332</alias>
+    <alias>2E 0736.6+0520</alias>
+    <alias>2E 1849</alias>
+    <alias>2EUVE J0739+05.2</alias>
+    <alias>2MASS J07391805+0513298</alias>
+    <alias>2RE J0739+051</alias>
+    <alias>2RE J073918+051351</alias>
+    <alias>8pc 285.93A</alias>
+    <alias>AG+05 1072</alias>
+    <alias>AKARI-FIS-V1 J0739178+051322</alias>
+    <alias>* alf CMi</alias>
+    <alias>* alf CMi A</alias>
+    <alias>AP J07391805+0513298</alias>
+    <alias>ASCC 1030621</alias>
+    <alias>BD+05 1739</alias>
+    <alias>CCDM J07393+0514A</alias>
+    <alias>Ci 20 432</alias>
+    <alias>CNS5 1895</alias>
+    <alias>CSI+05 1739 1</alias>
+    <alias>CSI+05 1739 5</alias>
+    <alias>CSV 100884</alias>
+    <alias>EUVE J0739+05.2</alias>
+    <alias>FAUST 1387</alias>
+    <alias>FK5 291</alias>
+    <alias>GALAH 141101003801339</alias>
+    <alias>GC 10277</alias>
+    <alias>GCRV 5099</alias>
+    <alias>GEN# +1.00061421</alias>
+    <alias>GES J07391749+0513163</alias>
+    <alias>GJ 280</alias>
+    <alias>GJ 280.0</alias>
+    <alias>GJ 280 A</alias>
+    <alias>HD 61421</alias>
+    <alias>[HFE83] 530</alias>
+    <alias>HIC 37279</alias>
+    <alias>HIP 37279</alias>
+    <alias>HR 2943</alias>
+    <alias>IDS 07341+0529 A</alias>
+    <alias>IRAS 07366+0520</alias>
+    <alias>IRC +10170</alias>
+    <alias>JP11 1576</alias>
+    <alias>LFT 541</alias>
+    <alias>LHS 233</alias>
+    <alias>LSPM J0739+0513</alias>
+    <alias>LTT 12053</alias>
+    <alias>N30 1726</alias>
+    <alias>NAME Procyon</alias>
+    <alias>NAME Procyon A</alias>
+    <alias>NLTT 18229</alias>
+    <alias>NSV 3672</alias>
+    <alias>PLX 1805</alias>
+    <alias>PM 07367+0521</alias>
+    <alias>PMC 90-93 212</alias>
+    <alias>PPM 153068</alias>
+    <alias>RAFGL 1161</alias>
+    <alias>RE J0739+051</alias>
+    <alias>RE J073917+051339</alias>
+    <alias>ROT 1234</alias>
+    <alias>RX J0739.3+0513</alias>
+    <alias>SAO 115756</alias>
+    <alias>SBC7 317</alias>
+    <alias>SBC9 467</alias>
+    <alias>** SHB 1A</alias>
+    <alias>SKY# 14100</alias>
+    <alias>SPOCS 352</alias>
+    <alias>SV* ZI 646</alias>
+    <alias>TD1 10647</alias>
+    <alias>TIC 280310048</alias>
+    <alias>TIC 471011543</alias>
+    <alias>[TSA98] J073919.85+051356.36</alias>
+    <alias>TYC 187-2184-1</alias>
+    <alias>UBV 7352</alias>
+    <alias>USNO 825</alias>
+    <alias>USNO-B1.0 0952-00146563</alias>
+    <alias>uvby98 100061421</alias>
+    <alias>WDS J07393+0514A</alias>
+    <alias>WEB 7381</alias>
+    <alias>Zkh 106</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:35:57z)==== -->

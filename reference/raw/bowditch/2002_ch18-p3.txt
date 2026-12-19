@@ -1,0 +1,74 @@
+                                                              TIME                                                     277
+
+within one second of TAI by the introduction of leap                    1. Multiply the hours by 15 to obtain degrees of arc.
+seconds. It differs from TAI by an integral number of                   2. Divide the minutes of time by four to obtain
+seconds, but is always kept within 0.9 seconds of TAI.                     degrees.
+     Dynamical time has replaced ephemeris time in                      3. Multiply the remainder of step 2 by 15 to obtain
+theoretical usage, and is based on the orbital motions of the              minutes of arc.
+Earth, Moon, and planets.                                               4. Divide the seconds of time by four to obtain
+     Terrestrial time (TT), also known as Terrestrial                      minutes of arc
+Dynamical Time (TDT), is defined as 86,400 seconds on                   5. Multiply the remainder by 15 to obtain seconds of arc.
+the geoid.                                                              6. Add the resulting degrees, minutes, and seconds.
+     Sidereal time is the hour angle of the vernal equinox,
+and has a unit of duration related to the period of the Earth’s   Example 1: Convert 14h21m39s to arc.
+rotation with respect to the stars.
+     Delta T is the difference between UT1 and TDT.               Solution:
+     Dissemination of time is an inherent part of various
+                                                                  (1)    14h × 15         = 210° 00' 00"
+electronic navigation systems. The U.S. Naval Observatory
+Master Clock is used to coordinate Loran signals, and GPS
+                                                                  (2)    21m ÷ 4          = 005° 00' 00" (remainder 1)
+signals have a time reference encoded in the data message.        (3)    1 × 15           = 000° 15' 00"
+GPS time is normally within 15 nanoseconds with SA off,           (4)    39s ÷ 4          = 000° 09' 00" (remainder 3)
+about 70 nanoseconds with SA on. One nanosecond (one              (5)    3 × 15           = 000° 00' 45"
+one-billionth of a second) of time is roughly equivalent to
+one foot on the Earth for the GPS system.                         (6)    14h21m39s        = 215° 24' 45"
+
+                                                                        To convert arc to time:
+1803. Time and Arc
+                                                                        1. Divide the degrees by 15 to obtain hours.
+     One day represents one complete rotation of the Earth.
+                                                                        2. Multiply the remainder from step 1 by four to
+Each day is divided into 24 hours of 60 minutes; each
+                                                                           obtain minutes of time.
+minute has 60 seconds.
+                                                                        3. Divide the minutes of arc by 15 to obtain minutes
+     Time of day is an indication of the phase of rotation of
+                                                                           of time.
+the Earth. That is, it indicates how much of a day has
+                                                                        4. Multiply the remainder from step 3 by four to
+elapsed, or what part of a rotation has been completed.
+                                                                           obtain seconds of time.
+Thus, at zero hours the day begins. One hour later, the Earth
+                                                                        5. Divide the seconds of arc by 15 to obtain seconds
+has turned through 1/24 of a day, or 1/24 of 360°, or 360° ÷
+                                                                           of time.
+24 = 15°
+                                                                        6. Add the resulting hours, minutes, and seconds.
+     Smaller intervals can also be stated in angular units;
+since 1 hour or 60 minutes is equivalent to 15° of arc, 1
+                                                                  Example 2: Convert 215° 24' 45" to time units.
+minute of time is equivalent to 15° ÷ 60 = 0.25° = 15' of arc,
+and 1 second of time is equivalent to 15' ÷ 60 = 0.25' = 15"
+                                                                  Solution:
+of arc.
+                                                                  (1)    215° ÷ 15        = 14h00m00s        remainder 5
+    Summarizing in table form:                                    (2)    5×4              = 00h20m00s
+                                                                  (3)    24' ÷ 15         = 00h01m00s        remainder 9
+                                                                  (4)    9×4              = 00h00m36s
+          1d         =24h          =360°
+                                                                  (5)    45" ÷ 15         = 00h00m03s
+          60m        =1h           =15°
+          4m        = 1°           =60'                           (6)    215° 24' 45"     = 14h21m39s
+          60s       = 1m           = 15'
+          4s        = 1'           = 60"
+                                                                       Solutions can also be made using arc to time conversion
+          1s        = 15"          = 0.25'                        tables in the almanacs. In the Nautical Almanac, the table
+                                                                  given near the back of the volume is in two parts, permitting
+     Therefore any time interval can be expressed as an           separate entries with degrees, minutes, and quarter minutes
+equivalent amount of rotation, and vice versa. Intercon-          of arc. This table is arranged in this manner because the
+version of these units can be made by the relationships           navigator converts arc to time more often than the reverse.
+indicated above.
+                                                                  Example 3: Convert 334°18'22" to time units, using the
+    To convert time to arc:                                       Nautical Almanac arc to time conversion table.
+

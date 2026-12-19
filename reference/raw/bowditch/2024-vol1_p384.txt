@@ -1,0 +1,65 @@
+372                                                        SIGHT REDUCTION
+
+
+2016. Azimuth by Tables                                                    3. The tables are reentered with the same latitude and
+                                                                              local hour angle arguments but with the declination
+     One of the more frequent applications of sight reduc-                    argument 1° greater than the base declination argu-
+tion tables is their use in computing the azimuth of a                        ment. The difference between the respondent azi-
+celestial body for comparison with an observed azimuth in                     muth angle and the base azimuth angle establishes
+order to determine the error of the compass. In computing                     the azimuth angle difference (Z Diff.) for the incre-
+the azimuth of a celestial body, for the time and place of ob-                ment of declination.
+servation, it is normally necessary to interpolate the tabular             4. The tables are reentered with the same latitude and
+azimuth angle as extracted from the tables for the differenc-                 local hour angle arguments but with the declination
+es between the table arguments and the actual values of                       argument 1° greater than the base declination argu-
+declination, latitude, and local hour angle. The required tri-                ment. The difference between the respondent azi-
+ple interpolation of the azimuth angle using Pub No. 229,                     muth angle and the base azimuth angle establishes
+Sight Reduction Tables for Marine Navigation, is effected                     the azimuth angle difference (Z Diff.) for the incre-
+as follows:                                                                   ment of declination.
+                                                                           5. The correction to the base azimuth angle for each
+      1. Refer to Figure 2016a. The main tables are entered                                               Inc.
+                                                                              increment is Z Diff. × -------- .
+         with the whole degree value of declination, latitude                                             60′
+         and local hour angle. For these arguments, a base
+         azimuth angle (Z) is extracted.                             Example 1: In DR Lat. 33°24.0’N, the azimuth of the Sun is
+                                                                     observed as 096.5° pgc. At the time of the observation, the
+      2. The tables are reentered with the same latitude and
+                                                                     declination of the Sun is 20°13.8’N; the local hour angle of
+         local hour angle arguments but with the declination
+                                                                     the Sun is 316°41.2’.
+         argument 1° greater than the base declination argu-
+                                                                     Required: The gyro error.
+         ment. The difference between the respondent azi-
+         muth angle and the base azimuth angle establishes           Solution: By Pub 229. The error of the gyrocompass is
+         the azimuth angle difference (Z Diff.) for the incre-       found as shown in Table 2016a.
+         ment of declination.
+
+                     Actual      Base             Base Z        Tab* Z       Z Diff.       Increments            Correction
+                                 Arguments                                                                        ( Z Diff × Inc. ÷ 60 )
+ Dec.              20° 13.8’ N        20°            97.1°         95.7°        -1.4°           13.8’                         -0.3°
+ DR Lat.           33°24.0’ N     33° (Same)         97.1°         98.2°        +1.1°           24.0’                         +0.4°
+ LHA              316° 41.2’         316°            97.1°         97.8°        +0.7°           41.2’                         +0.5°
+ Base Z               97.1°                                                                Total Correction                   +0.6°
+ Corr.               (+) 0.6°                                                              * Respondent for two base arguments and1°
+ Z                  N 97.7° E                                                              change from third base argument, in vertical
+                                                                                           order of Dec., DR Lat., and LHA.
+ Zn                  097.7°
+ Zn pgc              096.5°
+ Gyro Error             1.2° E
+                                                  Table 2016a. Azimuth by Pub 229.
+
+
+                                    Base                                                                         Correction
+                     Actual                          Base Z       Tab* Z       Z Diff.       Increments
+                                  Arguments                                                                           ( Z Diff × Inc. ÷ 60 )
+ Dec.              20° 13.8’ N        20°            135.1°       135.8°        +0.7°           13.8’                         +0.2°
+ DR Lat.           33°24.0’ S    33° (Contrary)      135.1°       135.4°        +0.3°           24.0’                         +0.1°
+ LHA              316° 41.2’          316°           135.1°       135.9°        +0.8°           41.2’                         +0.5°
+ Base Z               135.1°                                                               Total Correction                   +0.8°
+ Corr.               (+) 0.8°
+ Z                  N 135.9° E                                                               * Respondent for two base arguments and1°
+ Zn                   044.1°                                                                 change from third base argument, in vertical
+                                                                                                  order of Dec., DR Lat., and LHA.
+ Zn pgc               042.5°
+ Gyro Error             1.6° E
+                                                  Table 2016b. Azimuth by Pub 229.
+

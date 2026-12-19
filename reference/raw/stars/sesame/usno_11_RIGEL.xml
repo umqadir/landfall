@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Rigel</name>
+  <!-- Q130016 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 340ms [340] -->
+    <oid>771345</oid>
+    <oname>* bet Ori</oname>
+    <otype>s*b</otype>
+    <jpos>05:14:32.27 -08:12:05.8</jpos>
+    <jradeg>78.634467067</jradeg>
+    <jdedeg>-8.201638365</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>3.51</errRAmas><errDEmas>2.64</errDEmas>
+    <pm>
+      <v>1.40</v><e>0.50</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>69</pa>
+      <pmRA>1.31</pmRA><epmRA>0.30</epmRA>
+      <pmDE>0.50</pmDE><epmDE>0.40</epmDE>
+    </pm>
+    <plx><v>3.78</v><e>0.34</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>17.80</v><e>0.4</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>B8Ia</spType><spNum>0.0000B400.0008.0000000000000000</spNum>
+    <alias>* 19 Ori</alias>
+    <alias>1RXS J051431.5-081112</alias>
+    <alias>2E 0512.1-0814</alias>
+    <alias>2E 1238</alias>
+    <alias>2MASS J05143226-0812060</alias>
+    <alias>AAVSO 0509-08</alias>
+    <alias>ADS 3823 A</alias>
+    <alias>ALS 14772</alias>
+    <alias>BD-08 1063</alias>
+    <alias>* bet Ori</alias>
+    <alias>* bet Ori A</alias>
+    <alias>CCDM J05145-0812A</alias>
+    <alias>CEL 579</alias>
+    <alias>CSI-08 1063 1</alias>
+    <alias>CSV 100463</alias>
+    <alias>EM* MWC 487</alias>
+    <alias>EUVE J0514-08.1</alias>
+    <alias>FK5 194</alias>
+    <alias>GC 6410</alias>
+    <alias>GCRV 3110</alias>
+    <alias>GN 05.04.0</alias>
+    <alias>GSC 05331-01752</alias>
+    <alias>HD 34085</alias>
+    <alias>HGAM 376</alias>
+    <alias>HIC 24436</alias>
+    <alias>HIP 24436</alias>
+    <alias>HR 1713</alias>
+    <alias>IDS 05097-0819 A</alias>
+    <alias>IRAS 05121-0815</alias>
+    <alias>IRC -10085</alias>
+    <alias>JP11 1014</alias>
+    <alias>MCW 291</alias>
+    <alias>N30 1120</alias>
+    <alias>NAME Rigel</alias>
+    <alias>NSV 1882</alias>
+    <alias>PLX 1191</alias>
+    <alias>PLX 1191.00</alias>
+    <alias>PMC 90-93 140</alias>
+    <alias>PMSC 05097-0819A</alias>
+    <alias>PPM 187839</alias>
+    <alias>RAFGL 710</alias>
+    <alias>ROT 749</alias>
+    <alias>SACS 113</alias>
+    <alias>SAO 131907</alias>
+    <alias>[SC93b] 101</alias>
+    <alias>SKY# 8263</alias>
+    <alias>SV* ZI 362</alias>
+    <alias>TD1 4253</alias>
+    <alias>TIC 231308237</alias>
+    <alias>TYC 5331-1752-1</alias>
+    <alias>UBV 5016</alias>
+    <alias>UBV M 10750</alias>
+    <alias>uvby98 100034085</alias>
+    <alias>V* bet Ori</alias>
+    <alias>VDB 36</alias>
+    <alias>WDS J05145-0812A</alias>
+    <alias>WEB 4731</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:35:00z)==== -->

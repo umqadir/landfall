@@ -1,0 +1,74 @@
+                                                           TIME                                                          317
+
+negative in east longitude. This number and its sign,          75°W, leaving a remainder of less than ±7.5 °(-1.513°).
+called the zone description (ZD), is the number of             ZD = 75°W / 15 = 5. Since longitude is west, ZD is (+5).
+whole hours that are added to or subtracted from the           (3) The nearest 15° increment to 107°15.7'w is 105°W,
+zone time to obtain GMT. Note that the zone descrip-           leaving a remainder of less than ±7.5 °(-1.262°).
+tion does not change when Daylight Savings Time is in          ZD = 105°W / 15 = 7. Since longitude is west, ZD is (+7).
+effect. The mean fictitious sun is the celestial reference            ZT    21h 12m 53s May 14
+point for zone time.                                               (1)ZD -(+5)
+     When converting ZT to GMT, a positive ZT is added
+                                                                    GMT       26h 12m 53s May 14
+and a negative one subtracted. Converting GMT to ZT, a
+positive ZD is subtracted, and a negative one added.                        -24h       (+1 day)
+                                                                  (2)GMT     2h 12m 53s May 15
+Example 1: For an observer at long. 141°18.4'W the ZT is
+                                                                    (3)ZD -(+7)
+6h18m24s, what is GMT?
+                                                                    GMT      -5h 12m 53s May 15
+Required: (1) ZD at long. 141°18.4'W , (2) GMT
+                                                                           +24h       (-1 day)
+Solutions: The nearest meridian exactly divisible by 15° is
+                                                                  (2)ZT     19h 12m 53s May 14
+135°W, into which 15° will go nine (9) times. Since longi-
+tude is west, ZD is (+9).                                           The second part of this problem might have been
+        ZT        6h 18m 24s                                   solved by using the difference in zone description. Since the
+    (1)ZD +(+9)                                                second place is two zones farther west, its time is two hours
+                                                               earlier. Problems involving zone times at various places
+    (2)GMT      15h 18m 24s
+                                                               generally involve nothing more than addition or subtraction
+                                                               of one small number, so solutions can generally be made
+Example 2: The GMT is 15h27m09s, what is Zone Time at
+                                                               mentally. However, when this forms part of a larger prob-
+long. 156°24.4' W?
+                                                               lem, or when a record of the solution is desired, the full
+Required: (1) ZD at long. 156°24.4' W, (2) ZT
+                                                               solution should be recorded, including labels.
+Solutions: The nearest 15° increment is 150°W, leaving a
+                                                               Example 5: On November 30 the 1430 DR long. of a ship
+remainder of less than ±7.5° (+6.407°).
+                                                               is 51°32.4'W. Ten hours later the DR long. is 53°07.2'W.
+ZD = 150°W / 15 = 10. Since longitude is west, ZD is (+10).
+                                                               Required: ZT and date of arrival at the second longitude.
+      GMT       15h 27m 09s
+    (1)ZD - (+10)                                              Solution:
+    (2)ZT         h
+                5 27m 09s                                             ZT 1430 Nov 30
+                                                                      ZD +(+3)
+                                                                    GMT 1730 Nov 30
+Example 3: The GMT is 15h27m09s, what is Zone Time at
+                                                                Interval +10
+long. 39°04.8' E?
+                                                                   GMT 0330 Dec 1
+Required: (1) ZD at long. 039°04.8' E, (2) ZT
+                                                                      ZD -(+4)
+Solutions: The nearest 15° increment is 45°E, leaving a            (1)ZT 2330 Nov 30
+remainder of less than ±7.5 °(-5.92°).
+ZD = 45°E / 15 = 3. Since longitude is east, ZD is (-3).            If a time zone boundary had not been crossed, there
+      GMT       15h 27m 09s                                    would have been no need to find GMT. It is particularly
+    (1)ZD - (-3)                                               helpful to retain this step when the date line is crossed. This
+    (2)ZT       18h 27m 09s                                    line is the center of a time zone, the western (east longitude)
+                                                               half being designated -12, and the eastern (west longitude)
+     When time at one place is converted to that at another,   half +12.
+the date should be watched carefully. If a sum exceeds 24      Example 6: On December 31 the 0800 DR long. of a ship
+hours, subtract this amount and add one day. If 24 hours are   is 177°23.9'E. Forty hours later the DR long. is
+added before a subtraction is made, the date at the place is   171°53.9'W.
+one day earlier.                                               Required: ZT and date of arrival at the second longitude.
+                                                               Solution:                     Alternative Solution:
+Example 4: At long. 73°29.2'W the ZT is 21h12m53s on May
+14, what is the time of GMT? What is zone time at long.               ZT 0800 Dec 31              ZT 31d08h00m
+107°15.7'W?                                                           ZD +(-12)                  ZD +(-12)
+Required: (1) ZD at long. 73°29.2'W, (2) GMT, (3) ZD at              GMT 2000 Dec 30             GMT 30d20h00m
+long. 107°15.7'W, (4) ZT at long. 107°15.7'W.                     Interval +40               Interval + 1d16h
+Solutions: The nearest 15° increment to 73°29.2'W is               GMT      1200 Jan 1          GMT      1d12h00m
+

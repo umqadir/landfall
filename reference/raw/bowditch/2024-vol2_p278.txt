@@ -1,0 +1,18 @@
+264                                     CALCULATIONS OF CELESTIAL NAVIGATION
+
+
+
+
+                                    Figure 705c. Diagram on the plane of the celestial meridian.
+
+angle is 39°54.7'W. (Case II)                                             (1) h = 24°59.0'
+Required: Altitude of the body.                                               For logarithmic solution by tables 1 and 3, the follow-
+                                                                         ing modification is used:
+Solution: (1) By natural (table 2) and (2) logarithmic func-                  A = sin L sin d     B = cos L cos d cos t
+tions (tables 1,3)                                                                       sin h = A ~ B
+sin h = sin L sin d + cos L cos d cos t                          (2b)     log A = l sin 30°25.0' + l sin 22°06.2'
+= sin 30°25.0' sin -22°06.2' + cos 30°25.0' cos -22°06.2' cos 39°54.7'    log A = 9.70439 + 9.57551
+  = (0.50628)(-0.37628) + (0.86237)(0.92651)(0.76703)                           = 9.27990
+  = -0.19050 + 0.61285                                                        A = 0.19050 (Table 1)
+  = 0.42235                                                               log B = l cos 30°25.0' + l cos 22°06.2' + l cos 39°54.7'
+

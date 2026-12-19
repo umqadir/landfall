@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Lambda Velorum</name>
+  <!-- Q130058 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 497ms [497] -->
+    <oid>3004244</oid>
+    <oname>* lam Vel</oname>
+    <otype>s*r</otype>
+    <jpos>09:07:59.75 -43:25:57.3</jpos>
+    <jradeg>136.998991138</jradeg>
+    <jdedeg>-43.432590909</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>0.81</errRAmas><errDEmas>0.86</errDEmas>
+    <pm>
+      <v>27.55</v><e>0.13</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>299.4</pa>
+      <pmRA>-24.01</pmRA><epmRA>0.09</epmRA>
+      <pmDE>13.52</pmDE><epmDE>0.10</epmDE>
+    </pm>
+    <plx><v>5.99</v><e>0.11</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>17.60</v><e>0.3</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>K4Ib</spType><spNum>0.00021C00.0010.0000000000000000</spNum>
+    <alias>2MASS J09075977-4325571</alias>
+    <alias>CCDM J09080-4326A</alias>
+    <alias>CD-42 4990</alias>
+    <alias>CPC 0 7024</alias>
+    <alias>CPD-42 3366</alias>
+    <alias>[CS62] E4 76</alias>
+    <alias>CSI-42 4990 21</alias>
+    <alias>CSV 6689</alias>
+    <alias>FK5 345</alias>
+    <alias>GC 12623</alias>
+    <alias>GCRV 5989</alias>
+    <alias>GEN# +1.00078647</alias>
+    <alias>GSC 07689-02617</alias>
+    <alias>HD 78647</alias>
+    <alias>HIC 44816</alias>
+    <alias>HIP 44816</alias>
+    <alias>HR 3634</alias>
+    <alias>IDS 09043-4302 A</alias>
+    <alias>IRAS R09061-4313</alias>
+    <alias>JP11 1770</alias>
+    <alias>* lam Vel</alias>
+    <alias>N30 2164</alias>
+    <alias>NAME Suhail</alias>
+    <alias>PLX 2187</alias>
+    <alias>PLX 2187.00</alias>
+    <alias>PPM 313999</alias>
+    <alias>SACS 200</alias>
+    <alias>SAO 220878</alias>
+    <alias>SKY# 17613</alias>
+    <alias>TD1 13594</alias>
+    <alias>TIC 31975064</alias>
+    <alias>TYC 7689-2617-1</alias>
+    <alias>UBV 8792</alias>
+    <alias>uvby98 100078647</alias>
+    <alias>V* lam Vel</alias>
+    <alias>WDS J09080-4326A</alias>
+    <alias>WEB 8567</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:36:24z)==== -->

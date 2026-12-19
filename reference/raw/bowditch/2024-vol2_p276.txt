@@ -1,0 +1,61 @@
+262                                       CALCULATIONS OF CELESTIAL NAVIGATION
+
+
+tion is given for each double page of the Nautical Almanac.                      UT 3h24m33s June 2
+The finding of GHA           is similar to finding GHA of the
+                                                                                   3h 296° 04.7'
+Sun, Moon, and planets.
+      In the Nautical Almanac, enter the daily-page table                     24 33s
+                                                                               m
+                                                                                          6° 09.3'
+with the whole hour of the given UT (GMT) immediately                           SHA 263° 53.1'
+preceding the given UT (03 for 3h24m33s), unless this time                     GHA 206° 07.1'
+is itself a whole hour, and extract the tabulated GHA       ,                    Dec. 52° 42.6'S
+the tabulated SHA and declination of the star from the list-                     The SHA and declination of 173 stars, including Polar-
+ing on the left-hand daily page. Next, enter the Increments                 is and the 57 listed on the daily pages, are given for the
+and Corrections table for the minutes of UT, and on the line                middle of each month, on almanac pages 268-273. For a
+for the seconds of UT take the GHA correction from the                      star not listed on the daily pages this is the only almanac
+Aries column. Add this correction and the SHA of the star                   source of this information. Interpolation in this table is not
+to the GHA          of the daily page to find the GHA of the                necessary for ordinary purposes of navigation, but is some-
+star at the given time. No adjustment of declination is need-               times needed for precise results. Thus, if the SHA and
+ed.                                                                         declination of ß Crucis (Mimosa) are desired for March 1,
+                                                                            2024, they are found by simple eye interpolation to be SHA
+Example: Find the GHA and declination of Canopus at UT                      167°42.5' and Dec. 59°49.2'S.
+3h24m33s on June 2, 2024.                                                       If GHA        is desired, it is found as indicated in the
+Solution:                                                                   example, but omitting the addition of SHA of a star. In the
+             Canopus                                                        example GHA         is 296°04.7' + 6°09.3' = 302°14.0'.
+
+                                  THE UNDIVIDED ASTRONOMICAL TRIANGLE
+
+705. Solving for Altitude
+
+     The law of cosines for sides is a fundamental formula
+for solving a spherical triangle. As applied to the spherical
+triangle of Figure 705a, the law is stated as:
+
+      cos a = cos b cos c + sin b sin c cos A                      (1a)
+      cos b = cos c cos a + sin c sin a cos B                      (1b)
+      cos c = cos a cos b + sin a sin b cos C                      (1c)
+
+
+
+
+                                                                                   Figure 705b. Undivided astronomical triangle.
+
+                                                                            in which h is the altitude of the celestial body above the ce-
+                                                                            lestial horizon; L is the latitude of the observer or the as-
+                                                                            sumed position of the observer, d is the declination of the
+                                                                            body, and LHA is the local hour angle of the body. Meridian
+                                                                            angle, t, can be substituted for LHA in the equation; i.e.,
+                                                                                sin h = sin L sin d + cos L cos d cos t               (2b)
+                                                                                 The sign convention used in the calculations of both
+                                                                            formulas is that declination is treated as a negative quantity
+                                                                            when latitude and declination are of contrary name. No spe-
+               Figure 705a. Spherical Triangle.                             cial sign convention is required for local hour angle or for
+                                                                            whether the meridian angle is measured eastward or west-
+    A applied to the undivided astronomical triangle of                     ward from the meridian.
+Figure 705b, equation (1a) is stated as:                                         If the altitude as calculated is negative, the body is
+                                                                            below the celestial horizon.
+cos (90°-h) = cos (90°-L) cos (90°-d) + sin (90°-L) sin(90°-d) cos (LHA)          Particularly when using a table of trigonometric func-
+      sin h = sin L sin d + cos L cos d cos LHA                      (2a)   tions, the rules for the following cases may be helpful in
+

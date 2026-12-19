@@ -1,0 +1,50 @@
+                                                    SIGHT REDUCTION                                                        365
+
+ter, and the zenith distance as the radius. Hence, no sight      UTC 15h15m15s, and hs is 88°01.1'. The second observa-
+reduction tables are needed. The same body can be used for       tion is made at UTC 15h24m13s and hs is 87°34.7'.
+obtaining a fix from two observations separated by several
+minutes. In celestial navigation, as in piloting, a circle of    Solution: The solution of this problem is shown in Table
+position is advanced or retired by moving its center.            2011, and the plot is shown in Figure 2011. No significant
+                                                                 error would be introduced by assuming the same declina-
+Example: On May 31, 2024, the 1224 DR position of a ship         tion and sextant altitude correction for both observations,
+is lat. 20°17.4'N, long. 50°07.4'W. The ship is on course        and a change of GHA equal to the arc equivalent of the time
+                                                                 difference between observations. In east longitude the GP
+127°, speed 18 knots. Using a marine sextant having no IC,
+                                                                 longitude would be 360° - GHA.
+the navigator observes the lower limb of the sun twice, from
+a height of eye of 65 feet. The first observation is made at     Answer: 1224 fix: Lat 20° 25.6'N, Long. 50° 21.1'W.
+
+                                     LATITUDE BY MERIDIAN TRANSIT
+
+2012. Meridian Altitudes                                         Figure 2012a the zenith distance of M is 30° and its dec-
+                                                                 lination is 20°N. If the body is on the meridian, the GP
+     The latitude of a place on the surface of the Earth, be-    is also on the meridian. Since Pn, Z, and M are all on the
+ing its angular distance from the equator, is measured by an
+                                                                 celestial meridian, the navigational triangle flattens out
+arc of the meridian between the zenith and the equator, and
+hence is equal to the declination of the zenith; therefore, if   to a line. The observer is 30° north of the GP (L 50°N) if
+the zenith distance of any heavenly body when on the me-         the body is seen to bear south, or 30° south of the GP (L'
+ridian be known, together with the declination of the body,      10°S) if the body is seen to bear north. The navigator
+the latitude can be found.                                       knows whether the GP is north or south, because it is the
+                                                                 same as the direction he faces when making his
+                                                                 observation.
+                                                                      In the diagram on the plane of the celestial meridian
+                                                                 shown in Figure 2012b, M is the position of a celestial body
+                                                                 north of the equator but south of the zenith; QM is the dec-
+                                                                 lination of the body; SM is the altitude (h); and MZ is the
+                                                                 zenith distance (z).
+
+
+
+
+        Figure 2012a. Body on celestial meridian.
+
+     Figure 2012a shows the celestial sphere surrounding
+the Earth: Pn,MPs, is the upper branch of a celestial me-
+ridian and LL' a portion of the corresponding geographic
+meridian. The declination of a body at M (arc QM) is nu-
+merically equal to the latitude of its geographical
+position at GP. The zenith distance of a body is equiva-
+lent to the distance on Earth between the geographical               Figure 2012b. Diagram on the plane of the celestial
+position of the body and the position of the observer. In                               meridian.
+

@@ -1,0 +1,69 @@
+                                                        SIGHT REDUCTION                                                         361
+
+increment. But for most practical applications, interpola-
+tion by inspection usually suffices. In this example of for-
+mal interpolation, using an azimuth angle difference of -
+0.7° and a Dec. Inc. of 45.5', the correction as extracted
+from the Units and Decimals subtable to the right of the
+Dec. Inc. is -0.5°. Therefore, the azimuth angle as interpo-
+lated for declination increment is 108.1° (108.6°-0.5°).
+
+2009. Pub. No. 229 Interpolation When Second Differ-
+ences are Required
+
+      The accuracy of linear interpolation usually decreases as the
+altitude increases. At altitudes above 60° it may be necessary to
+include the effect of second differences in the interpolation.
+When the altitude difference, d, is printed in italic type followed
+by a small dot, the second-difference correction may exceed
+0.25', and should normally be applied. The need for a second-dif-
+ference correction is illustrated by the graph of Table 2009 data
+in Figure 2009a
+     LHA 38°, Lat. 45° (Same Name as Declination)
+ Dec. ht (Tab. Hc) First Difference Second Difference
+ 50°    64° 08.2'
+                          +2.8'
+ 51°    64° 11.0'                         -2.3'
+                          +0.5'                                            Figure 2009a. Nonlinear interpolation by graph.
+ 52°    64° 11.5'                         -2.1'
+                                                                         The respondents for the entering arguments (Lat. 45°
+                          -1.6'
+                                                                      Same Name as Declination, LHA 38°, and Dec. 51°) are:
+ 53°    64° 09.9'
+                                                                          Tabular altitude,    ht (Tab. Hc)      64°11.0'
+    Table 2009. First and second differences of tabular                   Altitude difference, d                  (+)0.5'
+                        altitudes.                                        Azimuth angle,       Z                    62.8°
+      Other than graphically, the required correction for the             The linear interpolation correction to the tabular alti-
+effects of second differences is obtained from the appropriate        tude for Dec. Inc. 30'0 is +0.3'.
+subtable of the Interpolation Table. However, before the Interpo-
+                                                                           Hc = ht + linear correction = 64°11.0' + 0.3' = 64°11.3'
+lation Table can be used for this purpose, what is known as the
+double-second difference must be formed. The double-second                 However, by inspection of Figure 2009a, illustrating
+difference (DSD) is the sum of two successive second differ-          this solution graphically, the computed altitude should be
+ences. Although second differences are not tabulated, the DSD         64° 11.6'. The actual change in altitude with an increase in
+can be formed readily by subtracting, algebraically, the tabular      declination is nonlinear. The altitude value lies on the curve
+                                                                      between the points for declination 51° and declination 52°
+altitude difference immediately above the respondent altitude
+                                                                      instead of the straight line connecting these points.
+difference from the tabular altitude difference immediately
+below. The result will always be a negative value.                         The DSD is formed by subtracting, algebraically, the
+                                                                      tabular altitude difference immediately above the respon-
+      As shown in Figure 2009b, that compartment of the
+                                                                      dent altitude difference from the tabular altitude difference
+DSD table opposite the block in which the Dec. Inc. is
+                                                                      immediately below. Thus, the DSD is formed by algebra-
+found is entered with the DSD to obtain the DSD correction
+                                                                      ically subtracting +2.8' from -1.6'; the result is -4.4'.
+to the altitude. The correction is always plus. Therefore, the
+                                                                           As shown in Figure 2009b, that compartment of the
+sign of the DSD need not be recorded. When the DSD entry
+                                                                      DSD table opposite the block in which the Dec. Inc. (30.0)
+corresponds to an exact tabular value, always use the upper
+                                                                      is found is entered with the DSD (4.4') to obtain the DSD
+of the two possible corrections.
+                                                                      correction to the altitude. The correction is 0.3'. The correc-
+      As an example of the use of the double-second differ-           tion is always plus.
+ence, the computed altitude and true azimuth are deter-
+mined for Lat. 45°N, LHA 38°, and Dec. 51°30.0'N. Data                    Hc = ht + linear correction + DSD correction
+are exhibited in Figure 2009b.                                            Hc = 64°11.0' + 0.3' +0.3' = 64°11.6'
+

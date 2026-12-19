@@ -1,0 +1,67 @@
+304                                        SEXTANT ALTITUDE CORRECTIONS
+
+
+     Dip. Dip table on inside front cover and repeated on               A convenient work form is helpful in the solution.
+loose bookmark, and on the page facing the inside back             Once the form is prepared, the corrections can be entered in
+cover.                                                             any order desired. The labels L (lower limb) and U (upper
+     Refraction. Mean refraction from “Stars and Planets”          limb) are used for the corrections from the Sun table on the
+table on inside front cover and repeated on loose bookmark,        inside front cover of the Nautical Almanac. If additional
+and on the facing page.                                            corrections are used, they are included in the same manner
+     Semidiameter. For the Sun, the semidiameter for the           as those shown. Observations by artificial horizon and by
+middle day of each page opening of this daily page section         artificial-horizon sextant, and low-altitude observations
+is given at the bottom of the Sun GHA column. For the              and back sights, are discussed elsewhere in this chapter.
+Moon, semidiameter for each day is given at the bottom of
+the Moon data columns. The values given are for GMT                1619. Correcting Altitudes of the Moon
+1200 on the dates indicated.
+     Parallax. For the Sun, parallax in altitude can be con-            Moon observations by marine sextant with the visible
+sidered 0.1' for altitudes 0° to 70°07', and 0.0' for higher al-   horizon as reference are normally corrected as shown in the
+titudes, with negligible error. This is based upon the mean        following examples:
+value of 8.8". For the Moon, horizontal parallax (HP) each
+                                                                   Example 1: At about GMT 1100 on June 2, 2024, the lower
+hour is tabulated on the daily pages. Parallax in altitude is
+                                                                   limb of the Moon is observed with a marine sextant having
+this value multiplied by the cosine of the altitude.
+                                                                   an index error of 3.2' off the arc, from a height of eye of 32
+     If artificial-horizon sextant altitudes of the Sun or
+                                                                   feet. The hs is 18°04.6'.
+Moon are corrected by Nautical Almanac, the upper and
+                                                                   Required: Ho
+lower limb corrections can be found and the average com-
+puted.                                                             Solution: At 1100 GMT HP is 59.6
+                                                                                     M(L)
+1618. Correcting Altitudes of the Sun                                            hs 18° 04.6'
+                                                                                 IC    +3.2'
+    In the normal practice of navigation, Sun observations
+                                                                                  D      -5.5'
+obtained by marine sextant with the visible horizon as ref-
+erence are corrected as shown in the following examples:                         ha 18° 02.3'
+                                                                                 M    +62.5'
+Example 1: On June 2, 2024, the lower limb of the Sun is                          L     +7.4'
+observed with a marine sextant having an index error of                         Ho 19° 12.2'
+2.0' on the arc, from a height of eye of 38 feet. The hs is
+51°28.4'.                                                          Example 2: At about GMT 0900 on June 2, 2024, the upper
+Required: Ho                                                       limb of the Moon is observed with a marine sextant having
+                                                                   an index error of 1.6' on the arc, from a height of eye of 70
+Solution:                                                          feet. The hs is 66°47.3'.
+                   S(L)                                            Required: Ho
+             hs 51° 28.4'
+             IC      -2.0'                                         Solution: At 0900 GMT HP is 59.6
+              D      -6.0'                                                           M(U)
+             ha 51° 20.4'                                                        hs 66° 47.3'
+              L   +15.2'                                                         IC     -1.6'
+             Ho 51° 35.6'                                                         D     -8.1'
+Example 2: On June 2, 2024, the upper limb of the Sun is                         ha 66° 37.6'
+observed with a marine sextant having an index error of                          M    +33.1'
+1.0' off the arc, from a height of eye of 45 feet. The hs is                     U     +3.8'
+32°47.9'.                                                                    add’l     -30.0'
+Required: Ho                                                                   Ho 66° 44.5'
+
+Solution:                                                               The typical work forms shown are useful in problems
+                    S(U)                                           of this type. The label M is used for the correction from the
+               hs 32° 47.9'                                        upper part of the Moon correction table on the inside back
+              IC     +1.0'                                         cover, and facing page, of the Nautical Almanac. The labels
+               D      -6.5'                                        L and U are used for the corrections from the lower part of
+              ha 32° 42.4'                                         this table (HP is found on the corresponding date and time
+               U     -17.3'                                        table). Observations by artificial horizon, and by artificial-
+              Ho 32° 25.1'                                         horizon sextant, and low-altitude observations and back
+

@@ -1,0 +1,107 @@
+# DIP table, page A2 (inside front cover), The Nautical Almanac 2019. Corrections in arcminutes, exactly as printed.
+# Source: The Nautical Almanac 2019, https://archive.org/details/nautical-almanac_2019 ; page image nautical-almanac_2019_jp2.zip/nautical-almanac_2019_0002.jp2 (PDF page 2)
+# Critical table: each correction applies to the open/closed interval between the two printed boundary arguments.
+# Almanac Explanation sec. 14 (p. 259): at a critical entry the upper of the two possible corrections applies.
+# i.e. an argument exactly equal to a printed boundary takes the correction printed ABOVE it (the row whose *_upper equals that boundary).
+# Example given by the Almanac: dip -4.1' applies to all heights of eye from 5.3 to 5.5 m (17.5 to 18.3 ft) inclusive.
+# kind=critical: the main critical table; metres and feet boundaries are printed side by side on the same rows and share the correction.
+# kind=point_m / point_ft: the separate non-critical side table (heights 1.0-3.0 m, 20-48 m, 2-10 ft, 70-155 ft), one correction per printed height.
+# Almanac formula (Explanation sec. 16, p. 259): Correction for dip = -1.76' sqrt(height of eye in metres) = -0.97' sqrt(height of eye in feet).
+# kind	height_m_lower	height_m_upper	height_ft_lower	height_ft_upper	corr_arcmin
+critical	2.4	2.6	8.0	8.6	-2.8
+critical	2.6	2.8	8.6	9.2	-2.9
+critical	2.8	3.0	9.2	9.8	-3.0
+critical	3.0	3.2	9.8	10.5	-3.1
+critical	3.2	3.4	10.5	11.2	-3.2
+critical	3.4	3.6	11.2	11.9	-3.3
+critical	3.6	3.8	11.9	12.6	-3.4
+critical	3.8	4.0	12.6	13.3	-3.5
+critical	4.0	4.3	13.3	14.1	-3.6
+critical	4.3	4.5	14.1	14.9	-3.7
+critical	4.5	4.7	14.9	15.7	-3.8
+critical	4.7	5.0	15.7	16.5	-3.9
+critical	5.0	5.2	16.5	17.4	-4.0
+critical	5.2	5.5	17.4	18.3	-4.1
+critical	5.5	5.8	18.3	19.1	-4.2
+critical	5.8	6.1	19.1	20.1	-4.3
+critical	6.1	6.3	20.1	21.0	-4.4
+critical	6.3	6.6	21.0	22.0	-4.5
+critical	6.6	6.9	22.0	22.9	-4.6
+critical	6.9	7.2	22.9	23.9	-4.7
+critical	7.2	7.5	23.9	24.9	-4.8
+critical	7.5	7.9	24.9	26.0	-4.9
+critical	7.9	8.2	26.0	27.1	-5.0
+critical	8.2	8.5	27.1	28.1	-5.1
+critical	8.5	8.8	28.1	29.2	-5.2
+critical	8.8	9.2	29.2	30.4	-5.3
+critical	9.2	9.5	30.4	31.5	-5.4
+critical	9.5	9.9	31.5	32.7	-5.5
+critical	9.9	10.3	32.7	33.9	-5.6
+critical	10.3	10.6	33.9	35.1	-5.7
+critical	10.6	11.0	35.1	36.3	-5.8
+critical	11.0	11.4	36.3	37.6	-5.9
+critical	11.4	11.8	37.6	38.9	-6.0
+critical	11.8	12.2	38.9	40.1	-6.1
+critical	12.2	12.6	40.1	41.5	-6.2
+critical	12.6	13.0	41.5	42.8	-6.3
+critical	13.0	13.4	42.8	44.2	-6.4
+critical	13.4	13.8	44.2	45.5	-6.5
+critical	13.8	14.2	45.5	46.9	-6.6
+critical	14.2	14.7	46.9	48.4	-6.7
+critical	14.7	15.1	48.4	49.8	-6.8
+critical	15.1	15.5	49.8	51.3	-6.9
+critical	15.5	16.0	51.3	52.8	-7.0
+critical	16.0	16.5	52.8	54.3	-7.1
+critical	16.5	16.9	54.3	55.8	-7.2
+critical	16.9	17.4	55.8	57.4	-7.3
+critical	17.4	17.9	57.4	58.9	-7.4
+critical	17.9	18.4	58.9	60.5	-7.5
+critical	18.4	18.8	60.5	62.1	-7.6
+critical	18.8	19.3	62.1	63.8	-7.7
+critical	19.3	19.8	63.8	65.4	-7.8
+critical	19.8	20.4	65.4	67.1	-7.9
+critical	20.4	20.9	67.1	68.8	-8.0
+critical	20.9	21.4	68.8	70.5	-8.1
+point_m	1.0	1.0			-1.8
+point_m	1.5	1.5			-2.2
+point_m	2.0	2.0			-2.5
+point_m	2.5	2.5			-2.8
+point_m	3.0	3.0			-3.0
+point_m	20	20			-7.9
+point_m	22	22			-8.3
+point_m	24	24			-8.6
+point_m	26	26			-9.0
+point_m	28	28			-9.3
+point_m	30	30			-9.6
+point_m	32	32			-10.0
+point_m	34	34			-10.3
+point_m	36	36			-10.6
+point_m	38	38			-10.8
+point_m	40	40			-11.1
+point_m	42	42			-11.4
+point_m	44	44			-11.7
+point_m	46	46			-11.9
+point_m	48	48			-12.2
+point_ft			2	2	-1.4
+point_ft			4	4	-1.9
+point_ft			6	6	-2.4
+point_ft			8	8	-2.7
+point_ft			10	10	-3.1
+point_ft			70	70	-8.1
+point_ft			75	75	-8.4
+point_ft			80	80	-8.7
+point_ft			85	85	-8.9
+point_ft			90	90	-9.2
+point_ft			95	95	-9.5
+point_ft			100	100	-9.7
+point_ft			105	105	-9.9
+point_ft			110	110	-10.2
+point_ft			115	115	-10.4
+point_ft			120	120	-10.6
+point_ft			125	125	-10.8
+point_ft			130	130	-11.1
+point_ft			135	135	-11.3
+point_ft			140	140	-11.5
+point_ft			145	145	-11.7
+point_ft			150	150	-11.9
+point_ft			155	155	-12.1

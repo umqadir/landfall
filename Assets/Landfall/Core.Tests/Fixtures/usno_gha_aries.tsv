@@ -1,0 +1,8 @@
+# GHA Aries (degrees) from the USNO Celestial Navigation Data API (aa.usno.navy.mil/api/celnav), object ARIES, field almanac_data.gha.
+# utc_iso	gha_aries_deg	raw_file
+2020-03-15T06:30:00Z	270.8223448233393	reference/raw/usno_celnav_aries/2020-03-15T063000.json
+2021-07-04T18:45:30Z	204.36927902516314	reference/raw/usno_celnav_aries/2021-07-04T184530.json
+2023-01-01T00:00:00Z	100.3886325535287	reference/raw/usno_celnav_aries/2023-01-01T000000.json
+2025-09-22T12:15:45Z	185.5524463427123	reference/raw/usno_celnav_aries/2025-09-22T121545.json
+2028-02-29T21:07:12Z	116.00789658658606	reference/raw/usno_celnav_aries/2028-02-29T210712.json
+2030-12-31T23:59:00Z	100.20638910398657	reference/raw/usno_celnav_aries/2030-12-31T235900.json

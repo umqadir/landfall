@@ -1,0 +1,64 @@
+                                    CALCULATIONS OF CELESTIAL NAVIGATION                                                   261
+
+
+l8h24m37s on June 1, 2024.                                       between the minimum rate and the actual rate during the
+                                                                 hour following the tabulated time. The d value is the
+Solution:                                                        amount that the declination changes during the hour follow-
+               Sun                     Sun                       ing the tabulated time.
+    UT l8h24m37s June 1 UT l8h24m37s June 1
+                                                                 703. Finding GHA and Declination of the Planets
+    l8h 90° 30.5'        l8h 22° 11.4'N d (+) 0.3'
+ 24m37s 6° 09.3'     24m37s (+)0.1'                                    In the Nautical Almanac, enter the daily-page table
+   GHA 96° 39.8'        Dec. 22° 11.5'N                          with the whole hour of the given UT (GMT) immediately
+                                                                 preceding the given UT (05 for 5h24m07s), unless this time
+     The correction table for GHA of the Sun is based upon       is itself a whole hour, and extract the tabulated GHA and
+a rate of change of 15° per hour, the average rate during a      declination. Also record the v value given at the bottom of
+year. At most times the rate differs slightly from this. The     each of these columns. Next, enter the Increments and Cor-
+slight error thus introduced is minimized by adjustment of       rections table for the minutes of UT, and on the line for the
+the tabular values.                                              seconds of UT take the GHA correction from the Sun-plan-
+     The d value is the amount that the declination changes      ets column. Next, enter the correction table with the v value
+between 1200 and 1300 on the middle day of the three             and extract the correction, giving it the sign of the v value.
+shown.                                                           Add the first correction to the GHA from the daily page,
+                                                                 and apply the second correction in accordance with its sign,
+702. Finding GHA and Declination of the Moon                     to obtain the GHA at the given time. Then, enter the correc-
+                                                                 tion table for the same minute with the d value, and extract
+      In the Nautical Almanac, enter the daily-page table        the correction. Give this correction the sign of the d value,
+with the whole hour of the given UT (GMT) immediately            and apply it to the declination from the daily page to find
+preceding the given UT (21 for 21h25m44s), unless this time      the declination at the given time.
+is itself a whole hour, and extract the tabulated GHA and
+declination. Also record the corresponding v and d values,       Example: Find the GHA and declination of Venus at UT
+tabulated on the same line, and determine the sign of the d      5h24m07s on June 2, 2024.
+value. The v value of the Moon is always positive (+), and
+is not marked in the almanac. Next, enter the Increments         Solution:
+and Corrections table for the minutes of UT, and on the line                     Venus                         Venus
+for the seconds of UT take the GHA correction from the                       h    m
+                                                                      UT 5 24 07 June 2  s
+                                                                                                    UT 5 24m07sJune 2
+                                                                                                           h
+Moon column. Then, enter the correction table for the same               h
+minute with the v value, and extract the correction. Add               5 256° 10.6' v(-)0.8'         5h 22° 00.4'N d(+)0.5'
+both of these corrections to the GHA from the daily page to       24m07s 6° 01.8' v(-)0.4'      d corr. (+)0.2'
+obtain the GHA at the given time. Then, enter the same cor-       v corr.  (-)0.3'                 Dec. 22° 00.6'N
+rection table with the d value, and extract the correction.         GHA 262° 12.1'
+Give this correction the sign of the d value, and apply it to
+the declination from the daily page to find the declination at        The correction table for GHA of planets is based upon
+the given time.                                                  the mean rate of the Sun, 15° per hour. The v value is the
+                                                                 difference between 15° and the change of GHA of the plan-
+Example: Find the GHA and declination of the Moon at UT          et between 1200 and 1300 on the middle day of the three
+21h25m44s on June 1, 2024.                                       shown. The d value is the amount that the declination
+                                                                 changes between 1200 and 1300 on the middle day.
+Solution:                                                             Venus is the only body listed which ever has a negative
+              Moon                        Moon                   v value.
+     UT     21h25m44s June 1    UT 21h25m44s June 1
+                                                                 704. Finding GHA and Declination of a Star
+     21h 196° 08.4' v(+)11.8' 21h 3° 49.2'N d(+)17.0'
+    m s
+ 25 44     6° 08.4'         d corr. (+)7.2'                           If the GHA and declination of each navigational star
+ v corr.   (+)5.0'            Dec. 3° 56.4'N                     were tabulated separately, the almanacs would be several
+   GHA 202° 21.8'                                                times their present size. But since the sidereal hour angle of
+                                                                 star and the declination are nearly constant over several
+     The correction table for GHA of the Moon is based           days (to the nearest 0.1') or months (to the nearest l'), sepa-
+upon the minimum rate at which the Moon's GHA increas-           rate tabulations are not needed. Instead, the GHA of the first
+es, 14°19.0' per hour. The v correction makes the adjust-        point of Aries, from which SHA is measured, is tabulated
+ment for the actual rate. The v value itself is the difference   on the daily pages, and a single listing of SHA and declina-
+

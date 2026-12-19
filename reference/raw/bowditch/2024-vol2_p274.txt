@@ -1,0 +1,65 @@
+Chapter 7 - Calculations of Celestial Navigation
+
+
+
+
+                                                                                                     CHAPTER 7
+
+                                                             CALCULATIONS OF CELESTIAL NAVIGATION
+
+                                                                                        FINDING GHA AND DECLINATION
+
+                                                   700. Use of the Almanacs                                                   GHA Star = GHA Aries + SHA Star
+                                                                                                                        The SHA and declination of the stars change slowly
+                                                        The time used as an entering argument in the almanacs      and may be regarded as constant over periods of several
+                                                   is 12h + Greenwich hour angle of the mean Sun and is de-        days or even months, if lesser accuracy is required. The
+                                                   noted by UT. This scale may differ from the broadcast time      GHA Aries or Greenwich hour angle of the first point of
+                                                   signals by an amount which, if ignored, will introduce an       Aries (the vernal equinox), is tabulated for each hour of UT
+                                                   error of up to 0.2' in longitude determined from astronomi-     in the Nautical Almanac. Permanent tables give the appro-
+                                                   cal observations. The difference arises because the time ar-    priate increments to the tabulated values of GHA and dec-
+                                                   gument depends on the variable rate of rotation of the Earth    lination for the minutes and seconds of UT.
+                                                   while the broadcast time signals are now based on an atom-           In the Nautical Almanac, the permanent table for incre-
+                                                   ic time-scale. Step adjustments of exactly one second are       ments also includes corrections for v, the difference be-
+                                                   made to the time signals as required (primarily at 24h on       tween the actual change of GHA in one hour and a constant
+                                                   December 31 and June 30) so that the difference between         value used in the interpolation tables and d, the change in
+                                                   the time signals and UT, as used in the almanacs, may not       declination in one hour.
+                                                   exceed 0.9s. Those who require to reduce observations to a           In the Nautical Almanac, v is always positive unless a
+                                                   precision of better than 1s must therefore obtain the correc-   negative sign (-) is given. This can occur only in the case of
+                                                   tion to the time signals from coding in the signal, or from     Venus. For the Sun, the tabulated values of GHA have been
+                                                   other sources. The correction may be applied to each of the     adjusted to reduce to a minimum the error caused by treat-
+                                                   times of observation. Alternatively, the longitude, when de-    ing v as negligible; there is no v tabulated for the Sun.
+                                                   termined from astronomical observations, may be corrected            No sign is given for tabulated values of d, which is pos-
+                                                   by the corresponding amount shown in the following table:       itive if declination is increasing, and negative if it is de-
+                                                                                                                   creasing. The sign of a v or d value is given also to the re-
+                                                    Correction to time signals      Correction to longitude        lated correction.
+                                                         -0.7s to -0.9s                   0.2' to east
+                                                                                                                   701. Finding GHA and declination of the Sun
+                                                         -0.6s to -0.3s                   0.1' to east
+                                                                                                                         In the Nautical Almanac, enter the daily-page table
+                                                         -0.2s to +0.2s                    no correction
+                                                                                                                   with the whole hour of the given UT (GMT) immediately
+                                                         +0.3s to +0.6s                   0.1' to west
+                                                                                                                   preceding the given UT (18 for 18h24m37s), unless this time
+                                                         +0.7s to +0.9s                   0.2' to west
+                                                                                                                   is itself a whole hour, and extract the tabulated GHA and
+                                                                                                                   declination. Also record the d value given at the bottom of
+                                                        The main contents of the almanacs consist of data from     the declination column. The sign of d is determined by what
+                                                   which the Greenwich hour angle (GHA) and the declination        the declination is doing over the three-day period displayed.
+                                                   (Dec.) of all the bodies used for navigation can be obtained    Next, enter the Increments and Corrections table for the
+                                                   for any instant of Universal Time (UT). The local hour          number of minutes of UT. If there are seconds, use the next
+                                                   angle (LHA) can then be obtained by means of the formula:       earlier whole minute. On the line corresponding to the sec-
+                                                                               - west                              onds of UT take the value from the Sun-planets column.
+                                                                LHA = GHA              longitude                   Add this to the value of GHA from the daily page to find
+                                                                               + east                              GHA at the given time. Next, enter the correction table for
+                                                                                                                   the same minute with the d value, and take out the correc-
+                                                        For the Sun, Moon, and the four navigational planets,
+                                                                                                                   tion. Give this the sign of the d value, and apply it to the
+                                                   the GHA and declination are tabulated directly in the Nau-
+                                                                                                                   declination from the daily page. The result is the declination
+                                                   tical Almanac for each hour of UT throughout the year. For
+                                                                                                                   at the given time.
+                                                   the stars the sidereal hour angle (SHA) is given, and the
+                                                   GHA is obtained from:                                           Example: Find the GHA and declination of the Sun at UT
+
+                                                   260
+

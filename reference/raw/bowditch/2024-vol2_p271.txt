@@ -1,0 +1,70 @@
+                                         SEXTANT ALTITUDE CORRECTIONS                                                      257
+
+      corrections for temperature (T) and atmospheric pres-          Moon correction (M), from inside back cover, and fac-
+      sure (B) from Tables 27 and 28, respectively, can be             ing page, of Nautical Almanac;
+      used in place of the combined correction).                     lower or upper limb correction (L or U), from inside
+                                                                       back cover, and facing page, of Nautical Almanac (HP
+Example 1: On June 2, 2024, the lower limb of the Sun is               is found on the corresponding date and time table);
+observed with a marine sextant having an index error of              additional correction (add’l, (-)30', for upper limb obser-
+1.8' off the arc, from a height of eye of 45 feet. The hs is           vation only);
+1°24.4', air temperature 88°F, and atmospheric pressure              combiner temperature (T) and atmospheric pressure
+29.78 inches.                                                          (B) from Tables 27 and 28, respectively, can be used
+Required: Ho using (1) Nautical Almanac (2) Tables 27                  in place of the combined correction).
+and 28.
+Solution:                                                        Example 3: At GMT 17h14m27s on June 2, 2024, the upper
+              (1) S(L)          (2) S(L)                         limb of the Moon is observed with a marine sextant having
+              hs 1° 24.4'       hs 1° 24.4'                      no index error, from a height of eye of 33 feet. The hs is
+              IC   +1.8'        IC   +1.8'                       2°35.4', air temperature 63° F, and atmospheric pressure
+               D    -6.5'        D    -6.5'                      29.81 inches.
+             ha 1° 19.7'        ha 1° 19.7'                      Required: Ho using (1) Nautical Almanac and (2) Tables
+             A3     -5.8'       A3     -5.8'                     27 and 28.
+             A4    +2.1'         T    +1.5'
+             Ho 1° 16.0'         B      0.0'                     Solution: At 1700 GMT HP is 59.6
+                                Ho 1° 15.4'                                  (1) M(U)          (2) M(U)
+                                                                             hs 2° 35.4'       hs 2° 35.4'
+    If the moment at which either limb is tangent to the                     IC      —         IC      —
+horizon is noted, an observation of 0° altitude has been                      D     -5.6'       D     -5.6'
+made without a sextant.                                                      ha 2° 29.8'      ha 2° 29.8'
+                                                                             M +52.2'         M     +52.2'
+Example 2: On June 2, 2024, the Sun is observed at sunset
+                                                                             U     +5.0'      U      +5.0'
+as the upper limb drops below the horizon, from a height of
+                                                                            A4     +0.4'       T     +0.4'
+eye of 38 feet. The air temperature is -10° F, and atmo-
+                                                                          add’l    -30.0'      B       0.0'
+spheric pressure 30.06 inches. Double extrapolation would
+                                                                            Ho 2° 57.4'   add’l      -30.0'
+be needed to solve this problem by the Nautical Almanac. A
+                                                                                               Ho 2° 57.4'
+better solution is provided by means of Tables 27 and 28.
+Required: Ho using Tables 27 and 28.
+                                                                     A lower limb solution would be the same, except that
+                                                                 an L correction would have been used from the Nautical Al-
+Solution:
+                                                                 manac and there would be no “add’l” correction. The
+                  S(U)
+                                                                 Moon correction table on the inside back cover, and facing
+             hs 0° 00.0'
+                                                                 page, of the Nautical Almanac extends to a minimum alti-
+             IC       —
+                                                                 tude of 0°. The corrections for negative altitudes can be
+              D      -6.0'
+                                                                 found by extrapolation.
+            ha (-)0° 06.0'
+            A3      -50.8'                                            To correct low altitudes of the planets Venus and Mars,
+             T       -4.8'                                       apply index correction and dip to sextant altitude to find ap-
+             B       -0.3'                                       parent altitude. Using this altitude as an entering value, find
+            Ho (-)1° 01.9'                                       the following corrections and apply them to apparent alti-
+                                                                 tude:
+Note:A3 of -50.8' is found by extrapolating to (-)0°06.0' as          star-planet correction (St-P), from page A3 of the Nau-
+follows: 0°06.0': -48.4', 0°00.0': -49.6 = 1.2' difference.             tical Almanac;
+Therefore (-)0°06.0' = -49.6 + -1.2' = -50.8'.                        additional correction (add’l), from page A2 of the Nau-
+     Corrections are applied algebraically. Therefore, for              tical Almanac;
+negative altitudes a negative correction is numerically add-          combined temperature-atmospheric pressure correction
+ed, and a positive correction is numerically subtracted.                (TB), from page A4 of the Nautical Almanac (separate
+                                                                        corrections for temperature (T) and atmospheric pres-
+     To correct low altitudes of the Moon, apply index cor-             sure (B) from Tables 27 and 28, respectively, can be
+rection and dip to sextant altitude to find apparent altitude.          used in place of the combined correction).
+Using this altitude as an entering value, find the following
+corrections and apply them to apparent altitudes:                Example 4: On November 28, 2024, Mars is observed with
+

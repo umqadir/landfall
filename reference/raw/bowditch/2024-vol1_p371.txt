@@ -1,0 +1,59 @@
+                                                     SIGHT REDUCTION                                                          359
+
+azimuth angle is the actual azimuth angle of 45.6°.               declination in minutes and tenths of minutes of arc is
+     Inspection of Figure 2006a, Figure 2006b, and Figure         referred to as the declination increment and is abbreviated
+2006c reveal that if the left-hand page of an opening of the      Dec. Inc.
+tables is entered with latitude of contrary name and one of            Using the data of Table 2007 the computed altitude
+the LHA's tabulated at the bottom of the facing page, the         when the LHA is 60°, the latitude (Same Name) is 45°, and
+tabular altitudes are negative; the tabular azimuth angles are    the declination is 5°45'5 is determined as follows:
+the supplements of the actual azimuth angles.
+                                                                      Correction = Altitude difference x (Dec. Inc. / 60')
+2007. Pub. No. 229 Interpolation by Formulae or Graph                            = +44.3' x (45.5'/60') = 33.6'
+                                                                      Hc = ht + correction = 24° 26.8' + 33.6' = 25° 00.4'
+     In the normal use of the tables with the intercept
+method, it is only necessary to interpolate the tabular alti-
+tude and azimuth angle for the excess of the actual declina-
+tion of the celestial body over the integral declination argu-
+ment. When the tabular altitude is less than 60°, the
+required interpolation can always be effected through the
+use of the tabulated altitude differences. When the tabular
+altitude is in excess of 60°, it may be necessary to include
+the effects of second differences. When the tabular altitude
+difference is printed in italic type followed by a small dot,
+the effects of the second differences should be included in
+the interpolation. Although the effects of second differ-
+ences may not be required, these effects can always be
+included in the interpolation whenever it is desired to obtain
+greater accuracy.
+     If the sight reduction is from a position such that inter-
+polation for latitude and local hour angle increments is nec-
+essary, the required additional interpolation of the altitude
+can be effected by graphical means.
+     The data in the column for latitude 45° (Same Name as
+Declination) as contained in Figure 2006a is rearranged in
+Table 2007 to illustrate the first and second differences.
+     Table 2007 illustrates that the first differences are the
+differences between successive altitudes in a latitude col-
+umn; the second differences are the differences between
+successive first differences.
+                                                                          Figure 2007. Linear interpolation by graph.
+     LHA 60°, Lat. 45° (Same Name as Declination)
+ Dec. ht (Tab. Hc) First Difference Second Difference             2008. Pub. No. 229 Interpolation by Table
+  4°    23° 42.3'
+                         +44.5'                                       The main part of the four-page Interpolation Table is
+  5°    24° 26.8'                         -0.2'                   basically a multiplication table providing tabulations of:
+                         +44.3'                                        Altitude Difference x (Declination Increment/60').
+  6°    25° 11.1'                         -0.3'                        The design of the Interpolation Table is such that the
+                         +44.0'                                   desired product must be derived from component parts of
+  7°    25° 55.1'                                                 the altitude difference (d). The first part is a multiple of 10'
+                                                                  (10', 20', 30', 40', or 50') of the altitude difference; the sec-
+   Table 2007. First and second differences of tabular            ond part is the remainder in the range 0.0' to 9.9'. For
+                       altitudes.                                 example, the component parts of altitude difference 44.3'
+                                                                  are 40' and 4.3'.
+     The usual case is that the change of altitude with 60'            In the use of the first part of the altitude difference, the
+increase in declination is nearly linear as illustrated in Fig-   Interpolation Table arguments are Dec. Inc. and the integral
+ure 2007. In this case, the required interpolation can be         multiple of 10' in the altitude difference, d. As shown in
+effected by multiplying the altitude difference (a first dif-     Figure 2008a, the respondent is:
+ference) by the excess of the actual declination over the
+integral declination argument divided by 60'. This excess of          Tens x (Dec. Inc./60').
+

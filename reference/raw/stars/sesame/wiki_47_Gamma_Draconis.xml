@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Gamma Draconis</name>
+  <!-- Q130155 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 286ms [286] -->
+    <oid>323363</oid>
+    <oname>* gam Dra</oname>
+    <otype>*</otype>
+    <jpos>17:56:36.36 +51:29:20.0</jpos>
+    <jradeg>269.151541179</jradeg>
+    <jdedeg>51.488895618</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>0.97</errRAmas><errDEmas>0.88</errDEmas>
+    <pm>
+      <v>24.32</v><e>0.15</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>200.4</pa>
+      <pmRA>-8.48</pmRA><epmRA>0.10</epmRA>
+      <pmDE>-22.79</pmDE><epmDE>0.11</epmDE>
+    </pm>
+    <plx><v>21.14</v><e>0.10</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-27.91</v><e>0.19</e><q>A</q><r>2005A&amp;A...430..165F</r></Vel>
+    <spType>K5III</spType><spNum>0.00022600.0020.0000000000000000</spNum>
+    <alias>2MASS J17563637+5129197</alias>
+    <alias>* 33 Dra</alias>
+    <alias>ADS 10923 A</alias>
+    <alias>AG+51 1174</alias>
+    <alias>BD+51 2282</alias>
+    <alias>CCDM J17566+5129A</alias>
+    <alias>CSI+51 2282 1</alias>
+    <alias>FK5 676</alias>
+    <alias>* gam Dra</alias>
+    <alias>GC 24432</alias>
+    <alias>GCRV 10394</alias>
+    <alias>GEN# +1.00164058</alias>
+    <alias>HD 164058</alias>
+    <alias>HIC 87833</alias>
+    <alias>HIP 87833</alias>
+    <alias>HR 6705</alias>
+    <alias>IRAS 17554+5129</alias>
+    <alias>IRC +50274</alias>
+    <alias>JP11 2911</alias>
+    <alias>N30 3992</alias>
+    <alias>NAME Eltanin</alias>
+    <alias>PLX 4107</alias>
+    <alias>PLX 4107.00</alias>
+    <alias>PMC 90-93 482</alias>
+    <alias>PPM 36267</alias>
+    <alias>RAFGL 2039</alias>
+    <alias>ROT 2516</alias>
+    <alias>SAO 30653</alias>
+    <alias>SKY# 32519</alias>
+    <alias>TD1 21351</alias>
+    <alias>TIC 329269366</alias>
+    <alias>TYC 3523-1684-1</alias>
+    <alias>UBV 15288</alias>
+    <alias>UBV M 22521</alias>
+    <alias>USNO 875</alias>
+    <alias>uvby98 100164058</alias>
+    <alias>WDS J17566+5129A</alias>
+    <alias>WEB 14827</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:38:55z)==== -->

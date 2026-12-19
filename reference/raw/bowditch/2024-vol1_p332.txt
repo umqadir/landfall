@@ -1,0 +1,64 @@
+320                                                           TIME
+
+
+significance. When such a watch is used for determining           ting, and twilight tables. The problem is usually one of con-
+GMT, however, as for entering an almanac, the 12-hour             verting the LMT taken from the table to ZT. At sea, the dif-
+ambiguity is important. Unless a watch is graduated to 24         ference between the times is normally not more than 30m,
+hours, its time is designated AM before noon and PM after         and the conversion is made directly, without finding GMT
+noon.                                                             as an intermediate step. This is done by applying a correc-
+                                                                  tion equal to the difference of longitude (dλ). If the
+Example 3: On January 3 the DR long. is 94°14.7'E. An             observer is west of the time meridian, the correction is
+observation of the Sun is made when the watch reads               added, and if east of it, the correction is subtracted. If
+12h16m23s PM. The watch is 22s fast on zone time.                 Greenwich time is desired, it is found from ZT.
+Required: GMT and date.
+                                                                  Example 2: At long. 63°24.4'E the LMT is 0525 on January
+Solutions:
+                                                                  2.
+         WT 12h16m23s PM Jan 3
+                                                                  Required: (1) ZT and date. (2) GMT and date.
+         WE (F)     22s
+         ZT 12 16 01s
+               h  m                                               Solutions:
+         ZD +(-6)                                                         LMT   0525 Jan 2
+       GMT    6h16m01s Jan 3                                                 dλ  - 15
+                                                                      (1) ZT 0510 Jan 2
+     Note that between 1200 and 1300 watch designations                    ZD +(-4)
+are PM and between 0000 and 0100 they are AM.                         (2) GMT 0110 Jan 2
+     Even though a watch is set approximately to the zone
+time, its error to UTC can be determined and used for tim-             Where there is an irregular zone boundary, the longi-
+ing observations. In this case the 12 hour ambiguity to UTC       tude may differ by more than 7.5° (30m) from the time
+should be resolved, and a time diagram used to avoid mis-         meridian.
+calculation. This method requires additional work, and                 If LMT is to be corrected to daylight saving time, the
+presents a greater probability of error, and gains no greater     difference in longitude between the local and time meridian
+advantage provided through WE compensation.                       can be used, or the ZT can first be found and then increased
+     If a stopwatch is used for timing observations, it should    by one hour.
+be started at some convenient UTC, such as a whole 5m or               Conversion of ZT (including GMT) to LMT is the
+10m. The time of each observation is then the UTC plus the        same as conversion in the opposite direction, except that the
+watch time. Digital stopwatches and wristwatches are ideal        sign of difference of longitude is reversed. This problem is
+for this purpose, as they can be set from a convenient UTC        not normally encountered in navigation.
+and read immediately after the observation is taken.
+                                                                  1713. Sidereal Time
+1712. Local Mean Time
+                                                                       Sidereal time uses the celestial datum of the vernal
+     Local mean time (LMT), like zone time, uses the              equinox (first point of Aries) as the celestial reference point
+mean Sun as the celestial reference point. It differs from        instead of the apparent procession of Sun. Since the Earth
+zone time in that the local meridian is used as the terrestrial   revolves around the Sun, and since the direction of the
+reference, rather than a zone meridian. Thus, the local mean      Earth's rotation and revolution are the same, it completes a
+time at each meridian differs from every other meridian, the      rotation with respect to the stars in less time (about 3m 56.6s
+difference being equal to the difference of longitude             of mean solar units) than with respect to the Sun, and during
+expressed in time units. At each zone meridian, including         one revolution about the Sun (1 year) it makes one complete
+0°, LMT and ZT are identical.                                     rotation more with respect to the stars than with the Sun.
+                                                                  This accounts for the daily shift of the stars nearly 1° west-
+Example 1: At long. 127°37.2'W the LMT is 17h24m18s on            ward each night. Hence, sidereal days are shorter than solar
+March 21.                                                         days, and its hours, minutes, and seconds are correspond-
+Required: (1) GMT and date. (2) ZT and date at the place.         ingly shorter. Because of nutation, sidereal time is not quite
+                                                                  constant in rate. Time based upon the average rate is called
+Solutions:
+                                                                  mean sidereal time, when it is to be distinguished from the
+        LMT 17h24m18s Mar 21                                      slightly irregular sidereal time. The ratio of mean solar time
+           λ    8h18m29s W                                        units to mean sidereal time units is 1:1.00273791.
+    (1) GMT     1h42m47s Mar 22                                        The sidereal day begins when the first point of Aries
+          ZD -(+8)                                                is over the upper branch of the meridian, and extends
+    (2) ZT 17h42m47s Mar 21                                       through 24 hours of sidereal time. The Sun is at the first
+    In navigation the principal use of LMT is in rising, set-     point of Aries at the time of the vernal equinox, about
+

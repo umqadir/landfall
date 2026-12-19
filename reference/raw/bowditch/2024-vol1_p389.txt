@@ -1,0 +1,24 @@
+                                                   SIGHT REDUCTION                                                       377
+
+
+
+
+                                   Figure 2019b. Extracts from Table 22 for Example 2.
+
+
+
+
+                                   Figure 2019c. Extracts from Table 23 for Example 2.
+
+Example 1: The DR latitude of a ship is 51°24 '.6N, at a          T 23        1.1°S (away from elevated pole, see Figure
+time when the declination of the Sun is 19°40'.4N.                   2019a.)
+Required: (1) The amplitude (A) when the center of the set-      (2) A W33.7°N
+ting Sun is on the celestial horizon. (2) The amplitude when     (3) Zn 303.7°
+the center of the setting Sun is on the visible horizon. (3)
+The azimuth when the center of the setting Sun is on the vis-
+                                                                Example 2: The DR latitude of a ship is 33°24.6' S, at a time
+ible horizon.
+                                                                when the declination of the Moon 18° 24' S. An amplitude
+Solutions:                                                      of the Moon is observed with the center of the Moon is on
+ (1) A W32.6°N (Table 22, see Figure 2018.)                     the visible horizon bearing 108.0° psc. The variation is 2° E.
+

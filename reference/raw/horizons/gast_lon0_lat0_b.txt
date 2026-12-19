@@ -1,0 +1,177 @@
+API VERSION: 1.2
+API SOURCE: NASA/JPL Horizons API
+
+
+
+*******************************************************************************
+Ephemeris / API_USER Mon Nov 23 15:51:42 2026 Pasadena, USA      / Horizons    
+*******************************************************************************
+Target body name: Sun (10)                        {source: DE441}
+Center body name: Earth (399)                     {source: DE441}
+Center-site name: (user defined site below)
+*******************************************************************************
+Start time      : A.D. 2026-Oct-11 22:52:04.0000 UT      
+Stop  time      : A.D. 2050-Oct-25 03:52:23.0000 UT      
+Step-size       : DISCRETE TIME-LIST
+*******************************************************************************
+Target pole/equ : IAU_SUN                         {East-longitude positive}
+Target radii    : 695700.0, 695700.0, 695700.0 km {Equator_a, b, pole_c}       
+Center geodetic : 0.0, 0.0, 0.0                   {E-lon(deg),Lat(deg),Alt(km)}
+Center cylindric: 0.0, 6378.137, 0.0              {E-lon(deg),Dxy(km),Dz(km)}
+Center pole/equ : ITRF93                          {East-longitude positive}
+Center radii    : 6378.137, 6378.137, 6356.752 km {Equator_a, b, pole_c}       
+Target primary  : Sun
+Vis. interferer : MOON (R_eq= 1737.400) km        {source: DE441}
+Rel. light bend : Sun                             {source: DE441}
+Rel. lght bnd GM: 1.3271E+11 km^3/s^2                                          
+Atmos refraction: NO (AIRLESS)
+RA format       : DEG
+Time format     : BOTH
+Calendar mode   : Mixed Julian/Gregorian
+EOP file        : eop.261123.p270219                                           
+EOP coverage    : DATA-BASED 1962-JAN-20 TO 2026-NOV-23. PREDICTS-> 2027-FEB-18
+Units conversion: 1 au= 149597870.700 km, c= 299792.458 km/s, 1 day= 86400.0 s 
+Table cut-offs 1: Elevation (-90.0deg=NO ),Airmass (>38.000=NO), Daylight (NO )
+Table cut-offs 2: Solar elongation (  0.0,180.0=NO ),Local Hour Angle( 0.0=NO )
+Table cut-offs 3: RA/DEC angular rate (     0.0=NO )                           
+Table format    : Comma Separated Values (spreadsheet)
+******************************************************************************************
+ Date__(UT)__HR:MN:SC.fff, Date_________JDUT, , , L_Ap_Sid_Time,        TDB-UT,   UT1-UTC,
+******************************************************************************************
+$$SOE
+ 2026-Oct-11 22:52:04.000, 2461325.452824074, , ,  0.2371164614,     69.182379,  -0.03447,
+ 2026-Nov-28 23:59:35.000, 2461373.499710648, ,m,  4.5195495678,     69.183040,  -0.08803,
+ 2027-Aug-11 21:59:41.000, 2461629.416446759, ,m, 19.3375232193,     69.183024,  -0.16128,
+ 2027-Dec-20 21:07:14.000, 2461760.380023148, , ,  3.0689497364,     69.183601,  -0.16128,
+ 2028-Jan-03 18:08:47.000, 2461774.256099537,C,m,  1.0065899877,     69.183999,  -0.16128,
+ 2028-Jan-22 15:07:36.000, 2461793.130277778,*, , 23.2271022672,     69.184529,  -0.16128,
+ 2028-Oct-22 03:50:50.000, 2462066.660300926, , ,  5.9212585890,     69.182425,  -0.16128,
+ 2029-Jan-05 20:42:16.000, 2462142.362685185, , ,  3.7529100597,     69.184083,  -0.16128,
+ 2029-Jul-20 15:16:37.000, 2462338.136539352,*,m, 11.1896868267,     69.183551,  -0.16128,
+ 2029-Jul-26 09:28:23.000, 2462343.894710648,*, ,  5.7641765175,     69.183396,  -0.16128,
+ 2029-Aug-15 10:06:06.000, 2462363.920902778,*, ,  7.7086970829,     69.182916,  -0.16128,
+ 2029-Sep-25 05:19:29.000, 2462404.721863426,N,m,  5.6127534542,     69.182358,  -0.16128,
+ 2030-Mar-04 17:32:15.000, 2462565.230729167,*,m,  4.3725623383,     69.185439,  -0.16128,
+ 2030-Mar-09 12:36:56.000, 2462570.025648148,*,m, 23.7656825318,     69.185504,  -0.16128,
+ 2030-Jun-09 23:28:47.000, 2462662.478321759, ,m, 16.7048768187,     69.184684,  -0.16128,
+ 2030-Jun-13 02:13:22.000, 2462665.592615741, ,m, 19.6525712964,     69.184603,  -0.16128,
+ 2030-Nov-02 10:20:49.000, 2462807.931122685,*, , 13.1297559003,     69.182518,  -0.16128,
+ 2030-Dec-29 21:07:51.000, 2462865.380451389, ,m,  3.6886526225,     69.183852,  -0.16128,
+ 2032-Aug-13 06:44:00.000, 2463457.780555556,*, ,  4.2175658645,     69.182970,  -0.16128,
+ 2034-Nov-18 14:54:19.000, 2464285.121053241,*,m, 18.7536550731,     69.182791,  -0.16128,
+ 2041-Dec-11 20:04:02.000, 2466865.336134259, , ,  1.4609889366,     69.183367,  -0.16128,
+ 2043-Aug-02 03:16:30.000, 2467463.636458333, , , 23.9831497446,     69.183241,  -0.16128,
+ 2044-May-21 15:22:13.000, 2467757.140428241,*, ,  7.3645607277,     69.185143,  -0.16128,
+ 2044-Oct-04 09:59:04.000, 2467892.916018519,*, , 10.9005591603,     69.182321,  -0.16128,
+ 2044-Dec-10 05:25:22.000, 2467959.725949074,N,m, 10.7289832063,     69.183292,  -0.16128,
+ 2045-Apr-05 15:28:44.000, 2468076.144953704,*, ,  4.4349874660,     69.185671,  -0.16128,
+ 2048-Jun-05 23:21:56.000, 2469233.473564815, , , 16.3696631954,     69.184791,  -0.16128,
+ 2048-Aug-24 06:26:37.000, 2469312.768483796,*, ,  4.6582036489,     69.182778,  -0.16128,
+ 2049-Apr-14 14:34:53.000, 2469546.107557870,*, ,  4.1286055757,     69.185614,  -0.16128,
+ 2050-Oct-25 03:52:23.000, 2470104.661377315, , ,  6.1226602125,     69.182457,  -0.16128,
+$$EOE
+******************************************************************************************
+Column meaning:
+ 
+TIME
+
+  Times PRIOR to 1962 are UT1, a mean-solar time closely related to the
+prior but now-deprecated GMT. Times AFTER 1962 are in UTC, the current
+civil or "wall-clock" time-scale. UTC is kept within 0.9 seconds of UT1
+using integer leap-seconds for 1972 and later years.
+
+  Conversion from the internal Barycentric Dynamical Time (TDB) of solar
+system dynamics to the non-uniform civil UT time-scale requested for output
+has not been determined for UTC times after the next July or January 1st.
+Therefore, the last known leap-second is used as a constant over future
+intervals.
+
+  Time tags refer to the UT time-scale conversion from TDB on Earth
+regardless of observer location within the solar system, although clock
+rates may differ due to the local gravity field and no analog to "UT"
+may be defined for that location.
+
+  Any 'b' symbol in the 1st-column denotes a B.C. date. First-column blank
+(" ") denotes an A.D. date.
+ 
+CALENDAR SYSTEM
+
+  Mixed calendar mode was active such that calendar dates after AD 1582-Oct-15
+(if any) are in the modern Gregorian system. Dates prior to 1582-Oct-5 (if any)
+are in the Julian calendar system, which is automatically extended for dates
+prior to its adoption on 45-Jan-1 BC.  The Julian calendar is useful for
+matching historical dates. The Gregorian calendar more accurately corresponds
+to the Earth's orbital motion and seasons. A "Gregorian-only" calendar mode is
+available if such physical events are the primary interest.
+
+  NOTE: "n.a." in output means quantity "not available" at the print-time.
+ 
+SOLAR PRESENCE (OBSERVING SITE)
+  Time tag is followed by a blank, then a solar-presence symbol:
+
+       '*'  Daylight (refracted solar upper-limb on or above apparent horizon)
+       'C'  Civil twilight/dawn
+       'N'  Nautical twilight/dawn
+       'A'  Astronomical twilight/dawn
+       ' '  Night OR geocentric ephemeris
+
+LUNAR PRESENCE (OBSERVING SITE)
+  The solar-presence symbol is immediately followed by a lunar-presence symbol:
+
+       'm'  Refracted upper-limb of Moon on or above apparent horizon
+       ' '  Refracted upper-limb of Moon below apparent horizon OR geocentric
+            ephemeris
+ 
+ 'L_Ap_Sid_Time,' =
+   Local Apparent Sidereal Time. The angle measured westward in the body
+true-equator of-date plane from the meridian containing the body-fixed
+observer to the meridian containing the true Earth equinox (defined by
+intersection of the true Earth equator of date with the ecliptic of date).
+TOPOCENTRIC ONLY. Units: HH.fffffffffff  (decimal hours)
+ 
+ 'TDB-UT,' =
+   Difference between the uniform Barycentric Dynamical time-scale and the
+Earth-rotation dependent Universal Time. Prior to 1962, the difference is with
+respect to UT1 (TDB-UT1) and the 0.002 second maximum amplitude distinction
+between TT and TDB is not maintained. For 1962 and later, the difference is
+with respect to UTC (TDB-UTC) and periodic terms less than 1.e-6 second are
+ignored. Values beyond the next July or January 1st may change if a leap-second
+is later required by the IERS. Values from the present date forward through
+the next ~78 days are predictions. Beyond that prediction interval, the last
+prediction is taken as a constant for all future dates. Units: SECONDS
+ 
+ 'UT1-UTC,' =
+   Difference between the UT1 and UTC timescales ("DUT1"). UT1 is the
+Earth-rotation dependent mean solar time on the Greenwich meridian sometimes
+referred to as GMT. UTC is a discontinuous timescale derived from the atomic
+TAI timescale, adjusted by leap seconds to provide a civil timescale
+maintained within 0.9 seconds of UT1. Therefore, the difference UT1-UTC will
+have discontinuities where leap-seconds are inserted in UTC. UTC is not
+well-defined prior to 1962, so "n.a." will be returned for earlier dates.
+The UT1 here is a JPL fit to measurements of the Earth rotation which can
+change rapidly and unpredictably at the 10^-4 second level due to tides and
+other factors affecting Earth rotation. Values for the 14 days prior to the
+present date are considered provisional and may change at up to the 0.002
+second level as data accumulates, corresponding to about 1-meter (3-sigma)
+for an Earth equatorial site. Values from the present date forward through
+the next ~78 days are predictions. Beyond that prediction interval, the last
+prediction is taken as a constant for all future dates.  Units: SECONDS
+
+Computations by ...
+
+    Solar System Dynamics Group, Horizons On-Line Ephemeris System
+    4800 Oak Grove Drive, Jet Propulsion Laboratory
+    Pasadena, CA  91109   USA
+
+    General site: https://ssd.jpl.nasa.gov/
+    Mailing list: https://ssd.jpl.nasa.gov/email_list.html
+    System news : https://ssd.jpl.nasa.gov/horizons/news.html
+    User Guide  : https://ssd.jpl.nasa.gov/horizons/manual.html
+    Connect     : browser        https://ssd.jpl.nasa.gov/horizons/app.html#/x
+                  API            https://ssd-api.jpl.nasa.gov/doc/horizons.html
+                  command-line   telnet ssd.jpl.nasa.gov 6775
+                  e-mail/batch   https://ssd.jpl.nasa.gov/ftp/ssd/horizons_batch.txt
+                  scripts        https://ssd.jpl.nasa.gov/ftp/ssd/SCRIPTS
+    Inquiries   : Jon.D.Giorgini@jpl.nasa.gov
+
+******************************************************************************************

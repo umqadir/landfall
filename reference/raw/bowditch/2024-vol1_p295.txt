@@ -1,0 +1,18 @@
+                                            NAVIGATIONAL ASTRONOMY                                                      283
+
+Example: At the time and place of example 3 an unidenti-        Solution: (Figure 1442) Enter HO229 with: Latitude: 34°
+fied celestial body is observed through a break in the          N, Observed Z as LHA: 152° (210° becomes N 150° W), and
+clouds. Its altitude is 34°34.8', and its azimuth is 208°.      Ho as Declination: 34°.
+Reguired: Identify the celestial body.                                                      .
+
+
+
+
+ Figure 1442. The Ghost of Cassiopeia. Image Credits: NASA, ESA and STScl; Acknowledgment: H. Arab (University of
+Strasbourg). Powerful gushers of energy from seething stars can sculpt eerie-looking figures with long, flowing veils of gas
+and dust. One striking example is "the Ghost of Cassiopeia" officially known as IC 63, located 550 light-years away in the
+constellation Cassiopeia the Queen.The constellation Cassiopeia is visible every clear night from mid-northern and higher
+ latitudes. Its distinctive "W" asterism, which forms the queen's throne, is best seen high in the sky on autumn and winter
+evenings. Gamma Cassiopeiae, the middle star in the W, is visible to the unaided eye, but a large telescope is needed to see
+                                      IC 63. Hubble photographed IC 63 in August 2016.
+

@@ -1,0 +1,59 @@
+                                                     THE ALMANACS                                                          337
+
+1811. Moonrise and Moonset                                       an approximation, the Nautical Almanac or computation
+                                                                 should be used if accuracy is a consideration. Apply the
+     Finding the time of moonrise and moonset is similar to      correction to the LMT of moonrise or moonset at the Green-
+finding the time of sunrise and sunset, with one important       wich meridian on the given date to find the LMT at the posi-
+difference. Because of the Moon’s rapid change of declina-       tion of the observer. The correction is positive (+) for west
+tion, and its fast eastward motion relative to the Sun, the      longitude, and negative (-) for east longitude, unless the
+time of moonrise and moonset varies considerably from day        “Diff.” on the daily page is preceded by the negative sign (-
+to day. These changes of position on the celestial sphere are    ), when the correction is negative (-) for west longitude, and
+continuous and complex. For precise results, it would be         positive (+) for east longitude. If the time is near midnight,
+necessary to compute the time of the phenomena at any            record the date at each step, as in the Nautical Almanac
+given place by lengthy complex calculation. For ordinary         solution.
+purposes of navigation, however, it is sufficiently accurate           As with the Sun, there are times in high latitudes when
+to interpolate between consecutive moonrises or moonsets         interpolation is inaccurate or impossible. At such periods,
+at the Greenwich meridian. Since apparent motion of the          the times of the phenomena themselves are uncertain, but
+Moon is westward, relative to an observer on the Earth,          an approximate answer can be obtained by the Moonlight
+interpolation in west longitude is between the phenomenon        graph in the almanacs. With the Moon, this condition
+on the given date and the following one. In east longitude it    occurs when the Moon rises or sets at one latitude, but not
+is between the phenomenon on the given date and the pre-         at the next higher tabulated latitude. It also occurs when the
+ceding one.                                                      Moon rises or sets on one day, but not on the preceding or
+     To find the time of moonrise or moonset in the Nauti-       following day. This latter condition is indicated in the Air
+cal Almanac, enter the daily pages table with latitude and       Almanac by the symbol * in the “Diff.” column.
+extract the LMT for the tabulated latitude next smaller than           Because of the eastward revolution of the Moon
+the observer’s latitude (unless this is an exact tabulated       around the Earth, there is one day each synodical month
+value). Apply a correction from Table I of almanac page          (291/2 days) when the Moon does not rise, and one day
+xxxii to interpolate for latitude, determining the sign of the   when it does not set. These occur near last quarter and first
+correction by inspection. Repeat this procedure for the day      quarter, respectively. This day is not the same at all lati-
+following the given date, if in west longitude; or for the day   tudes or at all longitudes, thus the time of moonrise or
+preceding, if in east longitude. Using the difference            moonset found from the almanac may occasionally be the
+between these two times, and the longitude, enter table II of    preceding or succeeding one to that desired (indicated by a
+the almanac on the same page and take out the correction.        time greater than 23h 59m). When interpolating near mid-
+Apply this correction to the LMT of moonrise or moonset          night, caution will prevent an error.
+at the Greenwich meridian on the given date to find the                The effect of the revolution of the moon around the
+LMT at the position of the observer. The sign to be given        earth is to cause the moon to rise or set later from day to
+the correction is such as to make the corrected time fall        day. The daily retardation due to this effect does not differ
+between the times for the two dates between which interpo-       greatly from 50m. The change in declination of the moon
+lation is being made. This is nearly always positive (+) in      may increase or decrease this effect. The effect due to
+west longitude and negative (-) in east longitude. Convert       change of declination increases with latitude, and in
+the corrected LMT to ZT.                                         extreme conditions it may be greater than the effect due to
+     To find the time of moonrise or moonset by the Air          revolution of the moon. Hence, the interval between succes-
+Almanac for the given date, determine LMT for the                sive moonrises or moonsets is more erratic in high latitudes
+observer’s latitude at the Greenwich meridian in the same        than in low latitudes. When the two effects act in the same
+manner as with the Nautical Almanac, except that linear          direction, daily differences can be quite large. Thus, at lati-
+interpolation is made directly from the main tables, since no    tude 72°N the moon is always above the horizon on July 8,
+interpolation table is provided. Extract, also, the value from   and then rises at 0427 on July 9, and at 0709 on July 10 (see
+the “Diff.” column to the right of the moonrise and moonset      Figure 1811a). When they act in opposite directions, they
+column, interpolating if necessary. This “Diff.” is the half-    are small, and when the effect due to change in declination
+daily difference. The error introduced by this approxima-        is larger than that due to revolution, the moon sets earlier on
+tion is generally not more than a few minutes, although it       succeeding days. Thus, at latitude 72°N the Moon sets at
+increases with latitude. Using this difference, and the longi-   0139 on June 13, and at 0102 on June 14 (37m versus 50m)
+tude, enter the “Interpolation of moonrise, moonset” table       (Figure 1811b). This condition is reflected in the Air Alma-
+on flap F4 of the Air Almanac and extract the correction.        nac by a negative “Diff.” If this happens near last quarter or
+The Air Almanac recommends taking the correction from            first quarter, two moonrises or moonsets might occur on the
+this table without interpolation. The results thus obtained      same day, one a few minutes after the day begins, and the
+are sufficiently accurate for ordinary purposes of naviga-       other a few minutes before it ends. On June 3, 2024, for
+tion. If greater accuracy is desired, the correction can be      instance, at latitude 72°N, the Moon rises at 0020, sets at
+taken by interpolation. However, since the “Diff.” itself is     1938, and rises again at 2302 the same day (Figure 1811c).
+

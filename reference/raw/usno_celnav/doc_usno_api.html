@@ -1,0 +1,2356 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Programming Interface Documentation</title>
+    <meta name="description" content="This page describes how to query the api server for USNO data services data.">
+    <meta name="keywords" content="API, application programming interface, astronomy, astronomical calculators, USNO data services">
+
+    <link rel="stylesheet" href="/uswds/css/uswds.min.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/aa.css">
+    <link rel="shortcut icon" href="/img/favicon.ico">
+    <script src="/uswds/js/uswds-init.min.js"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>   
+</head>
+
+<body>
+    
+
+<a class="usa-skipnav" href="#main-content">Skip to main content</a>
+
+
+
+<div class="site-banner usa-banner">
+    <div class="usa-accordion">
+        <header class="usa-banner__header">
+            <div class="usa-banner__inner">
+                <div class="grid-col-auto">
+                    <img class="usa-banner__header-flag" src="/uswds/img/us_flag_small.png" alt="U.S. flag">
+                </div>
+                <div class="grid-col-fill tablet:grid-col-auto">
+                    <p class="usa-banner__header-text">An official website of the United States government</p>
+                    <p class="usa-banner__header-action" aria-hidden="true">Here’s how you know</p>
+                </div>
+                <button class="usa-accordion__button usa-banner__button" aria-expanded="false" aria-controls="gov-banner">
+            <span class="usa-banner__button-text">Here’s how you know</span>
+            </button>
+            </div>
+        </header>
+        <div class="usa-banner__content usa-accordion__content" id="gov-banner">
+            <div class="grid-row grid-gap-lg">
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                    <img class="usa-banner__icon usa-media-block__img" src="/uswds/img/icon-dot-gov.svg" alt="Dot gov">
+                    <div class="usa-media-block__body">
+                        <p>
+                            <strong>The .gov means it’s official.</strong>
+                            <br> Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site.
+                        </p>
+                    </div>
+                </div>
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                    <img class="usa-banner__icon usa-media-block__img" src="/uswds/img/icon-https.svg" alt="Https">
+                    <div class="usa-media-block__body">
+                        <p>
+                            <strong>The site is secure.</strong>
+                            <br> The <strong>https://</strong> ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="usa-overlay"></div>
+<header class="usa-header site-header site-header-dark" role="banner">
+    <div class="usa-navbar site-header-navbar">
+        <div class="usa-logo site-logo" id="logo">
+            <em class="usa-logo__text">
+                <a class="margin-right-05" href="/" title="Home" aria-label="USNO Astronomical Applications Home">
+                <span aria-hidden="true" class="site-title-short">AA Dept</span>
+                <span class="site-title">Astronomical Applications Department</span>
+                </a>
+            </em>
+        </div>
+        <div class="urania-logo-container">
+            <a href="https://www.cnmoc.usff.navy.mil/usno/">
+                <img class="urania-logo" src="/graphics/urania_logo_circle.png" alt="Urania Logo">
+            </a>
+        </div>
+        <button class="usa-menu-btn">Menu</button>
+    </div>
+
+</header>
+<nav class="site-nav-secondary sticky">
+    <ul>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/index"><span>Main</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item is-current" >
+        <a class="usa-current" href="/data/index"><span>Data Services</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/faq/index"><span>Information Center</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/publications/index"><span>Publications</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/software/index"><span>Software</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/about/index"><span>About Us</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/sitemap/"><span>Site Map</span></a>
+        </li>
+        
+    </ul>
+</nav>
+    
+
+<nav role="navigation" aria-label="Mobile Navigation" class="usa-nav site-nav sidenav-mobile">
+    <div class="usa-nav__inner"><button class="usa-nav__close"><img src="/uswds/img/close.svg" role="img" alt="close"></button>
+    <ul class="usa-nav__primary">
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/index"><span>Main</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item is-current" >
+        <a class="usa-current" href="/data/index"><span>Data Services</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/faq/index"><span>Information Center</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/publications/index"><span>Publications</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/software/index"><span>Software</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/about/index"><span>About Us</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/sitemap/"><span>Site Map</span></a>
+        </li>
+        
+    </ul>
+</nav>
+
+
+<main class="usa-layout-docs usa-section" id="main-content">
+    <div class="grid-container">
+        <div class="grid-row grid-gap">
+            <aside class="usa-layout-docs__sidenav desktop:grid-col-3">
+                <nav aria-label="Secondary navigation">
+                    <ul class="usa-sidenav"> 
+                         
+
+
+
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/index">
+            <span><strong>Data Services</strong></span></a>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Rise/Set/Transit/Twilight Data</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/RS_OneDay">
+            <span>Complete Sun and Moon Data for One Day</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/RS_OneYear">
+            <span>Table of Sunrise/Sunset, Moonrise/Moonset, or Twilight Times for an Entire Year</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/mrst">
+            <span>Rise/Set/Transit Times for Major Solar System Objects and Bright Stars</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Dur_OneYear">
+            <span>Duration of Daylight and Darkness Table for One Year</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Phases of the Moon</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/MoonPhases">
+            <span>Dates of Primary Phases of the Moon</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/MoonFraction">
+            <span>Fraction of the Moon Illuminated</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Eclipses and Transits</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a href="http://astro.ukho.gov.uk/eclbin/query_usno.cgi"><span>Eclipses Online Portal</span></a>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/UpcomingEclipses">
+            <span>Eclipses of the Sun and Moon</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Eclipse2017">
+            <span>2017 August 21 Total Solar Eclipse</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Eclipse2023">
+            <span>2023 October 14 Annular Solar Eclipse</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Eclipse2024">
+            <span>2024 April 8 Total Solar Eclipse</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/SolarEclipses">
+            <span>Solar Eclipse Computer</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/LunarEclipse">
+            <span>Lunar Eclipse Computer</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/UpcomingTransits">
+            <span>Transits of Mercury and Venus</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Transit">
+            <span>Transit Computer</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Positions of Selected Celestial Objects</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/AltAz">
+            <span>Altitude and Azimuth of the Sun or Moon During One Day</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/ssconf">
+            <span>Topocentric Configuration of Major Solar System Bodies</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/geocentric">
+            <span>Geocentric Positions of Major Solar System Objects and Bright Stars</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/topocentric">
+            <span>Topocentric Positions of Major Solar System Objects and Bright Stars</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Dates and Times</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Earth_Seasons">
+            <span>Earth&#39;s Seasons - Equinoxes, Solstices, Perihelion, and Aphelion</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/JulianDate">
+            <span>Julian Date Converter</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/siderealtime">
+            <span>Sidereal Time</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/daylight_time">
+            <span>Daylight Saving Time</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Celestial Navigation</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/celnav">
+            <span>Celestial Navigation Data for Assumed Position and Time</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+
+ 
+    
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Nav_Star_Chart">
+            <span>Navigational Star Chart</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Documentation</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="usa-current" 
+            href="/data/api">
+            <span>API Documentation</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/help">
+            <span>Printing and Exporting Data</span></a>
+        
+        
+    </li>
+    
+
+
+
+
+
+     
+                     </ul>
+                </nav>
+            </aside>
+            <div class="usa-layout-docs__main desktop:grid-col-9 usa-prose">
+                <div>
+                
+    <div class="usa-layout-docs__main desktop:grid-col-9 usa-prose">
+        <a name="top"></a>
+        <h1>Astronomical Applications API v4.0.1</h1>
+
+        <p>
+            All Astronomical Applications Department web-based data services have a standard
+            form which collects user input. Some of these services work within an application
+            programming interface (API), allowing users to query the calculators and receive
+            results which can be embedded within a web page or mobile application.
+        </p>
+    
+        <p>
+            This page describes how to use a URL to query the Astronomical Applications
+            Department's API for data from our data services. Detailed information
+            about how to create URL requests for the services that are currently accessible
+            through the API is available below.
+        </p>
+    
+        <p>
+            The API is occasionally updated as more services are added. Please see the
+            <a href="/data/api_changelog">changelog</a>
+            for a list of modifications.
+        </p>
+    
+        <p>
+            Each data service supporting this API format is discussed separately with both
+            instructions and examples. Template URLs and example URLs are indicated using text
+            over a gray background. Parameter variables to be set by the user in the URL
+            templates, and the parameters themselves in the example URLs are indicated using
+            bold text colored red. For instructions on a specific parameter, or an example of
+            a particular service, consult the table of contents below.
+        </p>
+    
+        <!--ul style="list-style: none"-->
+        <ul>
+            <li>API Parameter Formats</li>
+            <!--ul style="list-style: none; margin-left: 0.75em; padding-left: 0.75em"-->
+            <ul class="apiparams">
+                <li>
+                    <a href="/data/api#id">ID</a>
+                </li>
+                <li>
+                    <a href="/data/api#date">Date</a>
+                </li>
+                <li>
+                    <a href="/data/api#year">Year</a>
+                </li>
+                <li>
+                    <a href="/data/api#time">Time</a>
+                </li>
+                <li>
+                    <a href="/data/api#tz">
+                        Time Zone
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#dst">
+                        Daylight Saving Time
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#body">Body</a>
+                </li>
+                <li>
+                    <a href="/data/api#coords">
+                        Location
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#intervals">
+                        Time Interval
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#height">
+                        Height
+                    </a>
+                </li>
+            </ul>
+            <li>Application-Specific Instructions</li>
+            <!--ul style="list-style: none; margin-left: 0.75em; padding-left: 0.75em"-->
+            <ul class="apiparams">
+                <li>
+                    <a href="/data/api#phase">
+                        Phases of the Moon
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#rstt">
+                        Complete Sun and Moon Data for One Day
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#sidtime">
+                        Sidereal Time
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#soleclipse">
+                        Solar Eclipse Computer
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#easter">
+                        Selected Christian Observances
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#passover">
+                        Selected Jewish Observances
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#islamiccal">
+                        Selected Islamic Observances
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#jdconv">
+                        Julian Date Converter
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#seasons">
+                        Earth's Seasons and Apsides
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#dst_api">
+                        Daylight Saving Time
+                    </a>
+                </li>
+                <li>
+                    <a href="/data/api#celnav_api">
+                        Celestial Navigation Data for Assumed Position and Time
+                    </a>
+                </li>
+            </ul>
+        </ul>
+        
+        <!--########################################-->
+        <!--     Application Parameter Formats      -->
+        <!--########################################-->
+        
+        <h2>Application Parameter Formats</h2>
+        
+        <p>
+            The Astronomical Applications Department's data services use a variety of 
+            parameters to specify the output requested. Many parameters are used in multiple
+            services, such as "date" and "time," which are found in nearly all of our services.
+        </p>
+        
+        <p>
+            Please note: URL examples below may wrap over multiple lines due to screen width.
+            Do not enter line breaks into URLs.
+        </p>
+        
+        <p>In general, an API request takes the form:</p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/&lt;data_service&gt;?&lt;parameters&gt;
+        </div>
+        
+        <p>
+            where &lt;data_service&gt; is the particular data service being queried, and
+            &lt;parameters&gt; is a list of parameters separated by the "&amp;" character.
+            Each parameter is presented as a "parameter-name"/"value" pair in the form:
+        </p>
+        
+        <div class="code">
+            "parameter_name"="value"
+        </div>
+        
+        <p>
+            The format of any single parameter is the same in every service that uses it. 
+            Those used in multiple services are discussed in the next section. Parameters
+            that are unique to a single service will have their formats presented in the 
+            section devoted to that particular service.
+        </p>
+
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+            
+        <!-------------------------->
+        <!--       ID Format      -->
+        <!-------------------------->
+        
+        <a name="id"></a>
+        <h3>"ID" Format</h3>
+        <p>
+            If you plan to write your own form or script to access the APIs, we encourage you
+            to use the ID parameter in your API call. Using this parameter is optional. 
+            However, the use of user IDs allows us to keep track of how many unique users we
+            have, and helps us justify our work on the web.
+        </p>
+        <p>
+            The ID you choose can be up to 8 characters. Please limit the ID to alphanumeric
+            characters. The ID "AA" is used internally; therefore we recommend against using
+            that for your ID. If you are setting up an ID for an institution, please e-mail us
+            (<a href="mailto:usno-ops-center@us.navy.mil">usno-ops-center@us.navy.mil</a>) and let us know what identifier
+            you are using and who you are.
+        </p>
+        <p>
+            Examples of correctly formatted ID parameters are:
+            <strong><ul style="list-style: none;">
+                <li>ID=MC123</li>
+                <li>ID=JohnDoe</li>
+            </ul></strong>
+        </p>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+            
+        <!-------------------------->
+        <!--     Date Format      -->
+        <!-------------------------->
+            
+        <a name="date"></a>
+        <h3>"Date" Format</h3>
+            
+        <p>
+            Our data services combine month, day, and year into a single "date" component, 
+            which will be represented by <strong class="red">DATE</strong> on this page. The standard
+            form of <strong class="red">DATE</strong> is YYYY-MM-DD (year, month, and day respectively)
+            for a specific day. The rules for entering a valid date are:
+            <ul>
+                <li>a dash ("-") must be used to separate the month, day, and year</li>
+                <li>month and day components do not require leading zeroes</li>
+                <li>
+                    the year component must be in the range specified by the data service
+                    documentation
+                </li>
+            </ul>
+        </p>
+            
+        <p>
+            Examples of correctly formatted date parameters are:
+            <strong><ul style="list-style: none;">
+                <li>date=1700-9-5</li>
+                <li>date=1801-09-25</li>
+                <li>date=1937-9-05</li>
+                <li>date=2049-09-05</li>
+            </ul></strong>
+        </p>
+            
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+        
+            
+        <!-------------------------->
+        <!--     Year Format      -->
+        <!-------------------------->
+            
+        <a name="year"></a>
+        <h3>"Year" Format</h3>
+            
+        <p>
+            Some of our data services require only the input of a year.
+        </p>
+            
+        <p>
+            Examples of correctly formatted year parameters are:
+            <strong><ul style="list-style: none;">
+                <li>year=1937</li>
+                <li>year=5</li>
+            </ul></strong>
+        </p>
+            
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+            
+        <!-------------------------->
+        <!--     Time Format      -->
+        <!-------------------------->
+            
+        <a name="time"></a>
+        <h3>"Time" Format</h3>
+            
+        <p>
+            Our data services combine the hour, minute, and seconds into a single "time"
+            component, which will be represented by <strong class="red">TIME</strong> on this page. The
+            standard form of <strong class="red">TIME</strong> is hh:mm:ss (hour, minute, and second,
+            respectively). The rules for entering a valid time are:
+            <ul>
+                <li>times must be entered in "24-hour time"</li>
+                <li>a colon (":") must be used to separate the hour, minute, and seconds</li>
+                <li>
+                    only the hour and minutes component is required for the input to be a 
+                    valid time string; the seconds component will default to zero
+                </li>
+                <li>
+                    the hour and minute components must be two digits each;
+                    a single digit hour/minute therefore requires a leading zero (see
+                    examples below)
+                </li>
+                <li>the seconds component may be an integer or floating point number</li>
+                <ul>
+                    <li>if the seconds component is an integer, it must be two digits</li>
+                    <li>if the seconds component is a floating point number, it must have
+                        two digits to the left of the decimal point and may have up to six
+                        digits to the right of the decimal point</li>
+                </ul>  
+            </ul>
+        </p>
+            
+        <p>
+            Examples of correctly formatted time parameters are:
+        <strong><ul style="list-style: none;">
+                <li>time=17:13:05.512</li>
+                <li>time=05:13:05</li>
+                <li>time=05:13</li>
+            </ul></strong>
+        </p>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+        
+            
+        <!------------------------------>
+        <!--     Time Zone Format     -->
+        <!------------------------------>
+            
+        <a name="tz"></a>
+        <h3>"Time Zone" Format</h3>
+            
+        <p>
+            Some of our data services require a time zone parameter. On this page the time zone
+            parameter will be represented by <strong class="red">TZ</strong>. The rules for entering a
+            valid time zone are:
+            <ul>
+                <li>time zones may be integer or a floating point numbers</li>
+                <li>
+                    time zone is defined to be "east-positive", i.e., <strong class="red">TZ</strong> =
+                    local time - UT1 (<strong class="red">TZ</strong> is positive for east longitudes 
+                    and negative for west longitudes)
+                </li>
+                <li>
+                    the allowed range is -12 (west) &le; <strong class="red">TZ</strong> &le; +14 (east)
+                </li>
+            </ul>
+        </p>
+            
+        <p>
+            Examples of correctly formatted time zone parameters are:
+            <strong><ul style="list-style: none;">
+                <li>tz=0</li>
+                <li>tz=-5.5</li>
+                <li>tz=-12</li>
+                <li>tz=14</li>
+            </ul></strong>
+        </p>
+
+        <p>
+            If you are attempting to obtain an image at a specific local time and are unsure
+            of how to convert your desired local time to 
+            <a href="/faq/UT">UT1 Time</a>, you can visit our
+            <a href="/faq/us_tzones">Time Zones</a> and
+            <a href="/faq/daylight_time">Daylight 
+            Saving Time</a> pages.
+        </p>
+            
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+
+        <!-------------------------->
+        <!--Daylight Saving Format-->
+        <!-------------------------->
+            
+        <a name="dst"></a>
+        <h3>"DST" Format</h3>
+            
+        <p>
+            Some of our data services have the option of including daylight saving time. The
+            daylight saving time parameter <strong class="red">DST</strong> is a boolean flag which
+            specifies whether or not to include U.S. daylight saving time in the calculations.
+            Daylight saving time can be accounted for only in the years 1967 and later, in
+            accordance with the Uniform Time Act of 1966 and subsequent legislation. If no
+            <strong class="red">DST</strong> flag is provided, false is assumed. 
+        </p>
+            
+        <p>
+            Correctly formatted dst parameters are:
+            <strong><ul style="list-style: none;">
+                <li>dst=true</li>
+                <li>dst=false</li>
+            </ul></strong>
+        </p>
+            
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+            
+        <!-------------------------->
+        <!--     Body Format      -->
+        <!-------------------------->
+            
+        <a name="body"></a>
+        <h3>"Body" Format</h3>
+            
+        <p>
+            Some data services allow the user to select a solar system object to be targeted,
+            observed, or measured. On this page, the body parameter will be represented by
+            <strong class="red">BODY</strong>.
+        </p>
+            
+        <p>
+            The current list of supported objects is:
+            <strong><ul style="list-style: none">
+                <li>body=mercury</li>
+                <li>body=venus</li>
+                <li>body=venus-radar</li>
+                <li>body=mars</li>
+                <li>body=jupiter</li>
+                <li>body=moon</li>
+                <li>body=io</li>
+                <li>body=europa</li>
+                <li>body=ganymede</li>
+                <li>body=callisto</li>
+            </ul></strong>
+        </p>
+            
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+            
+        <!-------------------------->
+        <!--   Location Format    -->
+        <!-------------------------->
+        
+        <a name="coords"></a>
+        <h3>"Coords" Format</h3>
+            
+        <p>
+            Our data services combine latitude and longitude into a single location component
+            which will be represented by <strong class="red">COORDS</strong> on this page. The
+            rules for entering valid coordinates are:
+            <ul>
+            <li>latitude followed by longitude in one string separated by a comma</li>
+            <li>coordinates are in decimal degrees</li>
+            <li>coordinates are defined as "east-positive" and "north-positive"</li>
+            <li>no sign is needed for positive values</li>
+            </ul>
+        </p>
+        
+        <p>
+            Some examples of valid coordinate strings are:    
+            <strong><ul style="list-style: none">
+            <li>coords=38.89, -77.03</li>
+            <li>coords=-38.89, 77.03</li>
+            </ul></strong>
+        </p>
+            
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+            
+        <!---------------------------->
+        <!--    Intervals Format    -->
+        <!---------------------------->
+            
+        <a name="intervals"></a>
+        <h3>"Time Interval" Format</h3>
+            
+        <p>
+            Some data services require a time interval during which to perform calculations.
+            Specifying the time interval requires the following three components:
+            <ul>
+                <li>reps &mdash; the number of iterations</li>
+                <li>
+                    intv_mag &mdash; the magnitude of the time interval between iterations
+                    (i.e. if an interval of 5 minutes is desired, set as "5")
+                </li>
+                <li>
+                    intv_unit &mdash; the units of the time interval between iterations
+                    (days, hours, minutes, seconds)
+                </li>
+            </ul>
+        </p>
+            
+        <p>
+            Interval units may be entered either as a word (day, hour, minute, second), or an
+            integer (1, 2, 3, or 4, respectively). The computation in all data services is
+            limited to no more than 9999 iterations. If the combination of iterations and
+            interval goes beyond the allowed date range, the output will be cut off at the
+            extent of the allowable date range.
+        </p>    
+        <p>
+            Some examples of valid interval strings are:    
+            <strong><ul style="list-style: none">
+                <li>&amp;reps=5&amp;intv_mag=5&amp;intv_unit=day</li>
+                <li>&amp;reps=500&amp;intv_mag=1&amp;intv_unit=4</li>
+            </ul></strong>
+        </p>
+
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+            
+        <!---------------------------->
+        <!--     Height Format      -->
+        <!---------------------------->
+            
+        <a name="height"></a>
+        <h3>"Height" Format</h3>
+            
+        <p>
+            Some data services accept a height input in units of meters. On this page, the
+            height parameter will be represented by <strong class="red">HEIGHT</strong>. Height
+            is measured relative to the ellipsoid, so a negative value indicates below the ellipsoid. The
+            rules for entering a valid height are:
+            <ul>
+                <li>height must be an integer</li>
+                <li>the allowed range is between -90 and 10999</li>
+            </ul>
+        </p> 
+
+        <p>
+            Examples of correctly formatted height parameters are:    
+            <strong><ul style="list-style: none">
+                <li>height=1234</li>
+                <li>height=-12</li>
+            </ul></strong>        
+        </p>
+
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+    
+        <hr>
+       
+        <!--###################################-->
+        <!--     Web Service API Examples      -->
+        <!--###################################-->
+            
+        <h2>Web Service API Examples</h2>
+        
+        <!---------------------------------->
+        <!--     Phases of the Moon       -->
+        <!---------------------------------->
+        
+        <a name="phase"></a>
+        <h3>Phases of the Moon</h3>
+        
+        <p>
+           This data service generates a list of primary moon phases with their dates and
+           times. The user may specify either the starting date for the list and the number of
+           phases to calculate, or a calendar year for all phases during that year. The data
+           can be produced for any year between 1700 and 2100 inclusive. The service returns
+           the data in JavaScript Object Notation (JSON) format, which can be decoded and 
+           reformatted. More information about this data service may be found
+           <a href="/data/MoonPhases">here</a>.
+        </p>
+        
+        <p>
+           The URL templates for querying this service are:
+        </p>
+        <p>
+           For date and number of phases:
+        </p>
+        <div class="code">
+            https://aa.usno.navy.mil/api/moon/phases/date?date=<strong class="red">DATE</strong>&amp;nump=<strong class="red">NUMP</strong>
+        </div>
+        <p>
+           For calendar year:
+        </p>
+        <div class="code">
+            https://aa.usno.navy.mil/api/moon/phases/year?year=<strong class="red">YEAR</strong>
+        </div>
+        
+        <p>
+           The
+           <a href="/data/api#date">date</a>
+           and 
+           <a href="/data/api#year">year</a>
+           parameters are described in the sections above. The parameter 
+           <strong class="red">NUMP</strong> specifies the number of primary phases that the
+           user wants, starting from the specified date. It is limited to a number between 1
+           and 99.
+        </p>
+        
+        <p>
+           <strong>Example:</strong> generate a list of 48 primary phases (12 lunar phase 
+           cycles) starting from 3 May 2009.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/moon/phases/date?date=<strong class="red">2009-5-3</strong>&amp;nump=<strong class="red">48</strong>
+        </div>
+
+        <p>
+            <strong>Example:</strong> generate a list of all primary phases in 1984.
+        </p>
+                 
+        <div class="code">
+            https://aa.usno.navy.mil/api/moon/phases/year?year=<strong class="red">1984</strong>
+        </div>
+        
+        <p>
+           JSON Notes:
+        </p>
+        
+        <ul>
+           <li>The first items in the JSON contain the following header information:</li>
+           <ul>
+               <li>"error" &mdash; only present if the computation didn't run correctly;
+                   no other data will be given</li>
+               <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+               <li>"year" &mdash; the starting year input</li>
+               <li>"month" &mdash; the starting month input</li>
+               <li>"day" &mdash; the starting day input</li>
+               <!--
+               <li>"tz" &mdash; the time zone for the data</li>
+               <li>"dstenabled" &mdash; flag notifying whether or not daylight saving time is used</li>
+               -->
+               <li>"numphases" &mdash; the number of phases requested</li>
+           </ul>
+           <li>A list of the phases in follows the header information in "phasedata." Each 
+               entry in "phasedata" contains three pieces of data</li>
+           <ol>
+               <li>"phase" &mdash; name of the phase</li>
+               <li>"year" &mdash; year of the phase</li>
+               <li>"month" &mdash; month of the phase</li>
+               <li>"day" &mdash; day of the phase</li>
+               <li>"time" &mdash; time of the phase (in Universal Time)
+                   <!--unless time zone specified)--></li>
+           </ol>
+        </ul>        
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+        
+        
+        <!------------------------------------------------------>
+        <!--     Complete Sun and Moon Data for One Day       -->
+        <!------------------------------------------------------>
+        
+        <a name="rstt"></a>
+        <h3>Complete Sun and Moon Data for One Day</h3>
+        
+        <p>
+           This data service produces rise, set, and transit times for the Sun and the Moon on
+           the requested date at the specified location. The data can be generated for any 
+           date in a year between 1700 and 2100 inclusive. For the Sun, it also computes the
+           times at which civil twilight begins and ends. For the Moon, it also computes the
+           current phase and fraction of the Moon illuminated at noon in the local time zone
+           on the date requested, along with the closest primary phase. In addition, it 
+           returns a note indicating that a particular body is continuously above or below
+           the horizon, as well as a note indicating that the Sun is continuously above or
+           below the twilight limit.  The program returns the data as GeoJSON, which can be
+           decoded and reformatted. More information about this data service may be found
+           <a href="/data/RS_OneDay">here</a>.
+        </p>
+        
+        <p>
+           The URL template for querying this service is:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/rstt/oneday?date=<strong class="red">DATE</strong>
+            &amp;coords=<strong class="red">COORDS</strong>&amp;tz=<strong class="red">TZ</strong>
+        </div>
+        
+        <p>
+           The
+           <a href="/data/api#date">date</a>
+           and <a href="/data/api#coords">coords</a>
+           parameters are described in the sections above.
+        </p>
+       
+        <p>
+           <strong>Example:</strong> generate complete Sun and Moon data for the location
+           41.89&deg; N, 12.48&deg; E on 1 December 2016 (in UT1).
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/rstt/oneday?date=<strong class="red">2016-12-1</strong>
+            &amp;coords=<strong class="red">41.89, 12.48</strong>
+        </div>
+
+        <p>
+            Optionally, 
+            <a href="/data/api#tz">time zone</a>
+            and 
+            <a href="/data/api#dst">daylight saving time</a>
+            information may be included. Both parameters are described in the sections above.
+        </p>
+            
+        <p>
+            <strong>Example:</strong> generate complete Sun and Moon data for Seattle, WA
+            (47.60&deg; N, 122.33&deg; W) on 20 September 2005 (8 hours west of Greenwich
+            during standard time) and include daylight saving time.
+        </p>
+             
+        <div class="code">
+            https://aa.usno.navy.mil/api/rstt/oneday?date=<strong class="red">2005-09-20</strong>
+            &amp;coords=<strong class="red">47.60, -122.33</strong>&amp;tz=<strong class="red">-8</strong>
+            &amp;dst=<strong class="red">true</strong>
+        </div>
+        
+        <p>
+           GeoJSON Notes:
+        </p>
+        
+        <ul>
+            <li>The first items in the GeoJSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly; no
+                    other data will be given
+                </li>
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+            </ul>
+            <li>A list of information about the location will be given in "geometry"</li>
+            <ul>                 
+                <li>
+                    "coordinates" &mdash; gives an array of the coordinates ([longitude,latitude])
+                </li>
+                <li>"type" &mdash; the type of geometry object</li>
+                <li>"height" &mdash; the height requested (zero if not provided)</li>
+            </ul>
+            <li>A list of body information will be given in "properties"</li>
+            <ul>
+                <li>A list of sun and moon specific information will be given in "data"</li>
+                <ul>
+                    <li>
+                        "closestphase," which contains information on the nearest primary phase to
+                        the date requested:
+                        <ol>                
+                            <li>"day" &mdash; the day of the primary phase</li>
+                            <li>"month" &mdash; the month of the primary phase</li>
+                            <li>"phase" &mdash; phase of the moon at the nearest primary phase to
+                                the date requested</li>
+                            <li>"time" &mdash; the time of the primary phase</li>
+                            <li>"year" &mdash; the year of the primary phase</li>                 
+                        </ol>
+                    </li>
+                    <li>"curphase," which is the phase of the Moon on the date requested</li>
+                    <li>"day" &mdash; the day requested</li>
+                    <li>"day_of_week &mdash; the day of week requested</li>
+                    <li>
+                        "fracillum," which is the fraction of the Moon's apparent surface which is
+                        lit
+                    </li>
+                    <li>
+                        "isdst" &mdash; whether or not the location observes daylight saving time
+                        on the date requested
+                    </li>
+                    <li>"month" &mdash; the month requested</li>
+                    <li>a list of lunar phenomena on the date requested in "moondata"</li>
+                    <li>a list of solar phenomena on the date requested in "sundata"</li>
+                    <li>
+                        Each entry in "moondata," "sundata," contains two pieces of data:
+                        <ol>
+                            <li>"phen" &mdash; phenomenon descriptor</li>
+                            <li>
+                                "time" &mdash; time of the phase in local time specified in
+                                header (see list below for special cases)
+                            </li>
+                        </ol>
+                    </li>
+                    <li>"tz" &mdash; time zone of location requested</li>
+                    <li>"year" &mdash; the year requested</li>    
+                
+                </ul>
+                <li>"type" &mdash; the GeoJSON object type</li>
+            </ul>    
+        </ul>        
+        
+        <p>
+           If the body remains above or below the horizon or twilight limit, the time will be
+           listed as "null"
+        </p>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+        
+        <!------------------------------------------------------>
+        <!--                  Sidereal Time                   -->
+        <!------------------------------------------------------>
+        
+        <a name="sidtime"></a>
+        <h3>Sidereal Time</h3>
+        
+        <p>
+            This data service provides the Greenwich mean and apparent sidereal time, local
+            mean and apparent sidereal time, and the Equation of the Equinoxes for date(s) and
+            time(s) specified in UT1.
+        </p>
+
+
+            <p>Data will be provided for the years 1800 through 2050. 
+            </p>
+        
+        <p>
+            This service requires a location, a date, and a time (in UT1). Time interval
+            information is optional, if none is provided, then a single iteration will be
+            returned. More information about this data service may be found
+            <a href="/data/siderealtime">here</a>.
+        </p>
+              
+        <p>
+           The URL template for querying this service is:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/siderealtime?date=<strong class="red">DATE</strong>
+            &amp;time=<strong class="red">TIME</strong>&amp;coords=<strong class="red">COORDS</strong>
+            &amp;reps=<strong class="red">REPS</strong>&amp;intv_mag=<strong class="red">INTV_MAG</strong>
+            &amp;intv_unit=<strong class="red">INTV_UNIT</strong>
+        </div>        
+        
+        <p>
+           The
+           <a href="/data/api#date">date</a>,
+           <a href="/data/api#time">time</a>,
+           <a href="/data/api#coords">coords</a>,
+           and
+           <a href="/data/api#intervals">
+               reps, intv_mag and intv_unit
+           </a> 
+           parameters are described above.
+        </p>
+           
+        <p>
+           <strong>Example:</strong> generate sidereal time data for the location 41.89&deg; N,
+           12.48&deg; E for 90 iterations, once every 5 minutes, starting on 4 March 2020 at
+           9 pm (UT1).
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/siderealtime?date=<strong class="red">2020-03-04</strong>
+            &amp;coords=<strong class="red">41.89, 12.48</strong>&amp;reps=<strong class="red">90</strong>
+            &amp;intv_mag=<strong class="red">5</strong>&amp;intv_unit=<strong class="red">minutes</strong>
+            &amp;time=<strong class="red">21:00:00</strong>
+        </div>
+        
+        <p>
+           GeoJSON Notes:
+        </p>
+        
+        <ul>
+           <li>The first items in the GeoJSON contain the following header information:</li>
+           <ul>
+               <li>
+                  "error" &mdash; only present if the computation didn't run correctly; no
+                  other data will be given
+               </li>
+               <li>"apiversion" &mdash; the API version used to generate the GeoJSON data</li>
+               <li>
+                   "truncated" &mdash; "true" if the output is to stay within bounds since the
+                   iterations would go beyond the next year
+                </li>
+            </ul>
+            <li>A list of information about the location will be given in "geometry"</li>
+            <ul>
+                <li>"type" &mdash; the type of geometry object</li>
+                <li>
+                    "coordinates" &mdash; gives an array of the coordinates ([longitude,latitude])
+                </li>
+                <li>"height" &mdash; the height requested (zero if not provided)</li>
+            </ul>
+            <li>A list of sidereal time specific information will be given in "properties"</li>
+            <ul>
+                <li>A list of dates, local times, and sidereal times will be given in "data"</li>
+                <ul>
+                    <li>"day" &mdash; the day requested, in UT1</li>
+                    <li>"month" &mdash; the month requested</li>
+                    <li>"year" &mdash; the year requested</li>
+                    <li>"ut1time" &mdash; time in UT1</li>
+                    <li>"gmst" &mdash; Greenwich mean sidereal time</li>
+                    <li>"gast" &mdash; Greenwich apparent sidereal time</li>
+                    <li>"lmst" &mdash; local mean sidereal time</li>
+                    <li>"last" &mdash; local apparent sidereal time</li>
+                    <li>"eqofeq" &mdash; equation of the equinoxes (seconds offset)</li>
+                </ul>
+            </ul>
+        </ul>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+        
+        <!------------------------------------------------------>
+        <!--             Solar Eclipse Calculator             -->
+        <!------------------------------------------------------>
+        
+        <a name="soleclipse"></a>
+        <h3>Solar Eclipse Calculator</h3>
+        
+        <p>
+            This data service provides local circumstances for solar eclipses, and also
+            provides a means for determining dates and types of eclipses in a given year.
+        </p>
+        
+        <p> 
+                For the local circumstances, data will be provided from 2017
+                through 2024. For dates outside of this range, see
+                <a href="/software/mica_info">MICA</a>.       
+        </p>
+        
+        <p>
+            This service requires a location and date, and may include height. More
+            information about this data service may be found 
+            <a href="/data/SolarEclipses">here</a>.
+        </p>
+        
+        <p>
+            For a list of eclipses in a selected year, data will be provided for 1800 through
+            2050.
+        </p>
+               
+        <p>
+            The URL template for querying local circumstances of a given eclipse is:
+        </p>
+        
+        <div class="code">
+           https://aa.usno.navy.mil/api/eclipses/solar/date?date=<strong class="red">DATE</strong>
+           &amp;coords=<strong class="red">COORDS</strong>
+           &amp;height=<strong class="red">HEIGHT</strong>
+        </div>
+        
+        <p>
+            The URL template for querying a list of eclipses in a given year is:
+        </p>
+        
+        <div class="code">
+           https://aa.usno.navy.mil/api/eclipses/solar/year?year=<strong class="red">YEAR</strong>
+        </div>
+        
+        <p>
+            The
+            <a href="/data/api#date">date</a>,
+            <a href="/data/api#coords">coords</a>,
+            and 
+            <a href="/data/api#height">height</a>
+            parameters are described in the sections above.
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate solar eclipse local circumstances for 21 August
+            2017 at a location of 45.52&deg; N, 122.65&deg; W, which is at a height of 15 meters.
+        </p>
+        
+        <div class="code">
+           https://aa.usno.navy.mil/api/eclipses/solar/date?date=<strong class="red">2017-8-21</strong>
+           &amp;coords=<strong class="red">46.67, -122.65</strong>
+           &amp;height=<strong class="red">15</strong>
+        </div>
+        
+        <p>
+            <strong>Example:</strong> generate a list of solar eclipses for the year 2024.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/eclipses/solar/year?year=<strong class="red">2024</strong>
+        </div>
+        
+        <p>
+            GeoJSON Notes:
+        </p>
+        
+        <p>
+           In the case of requesting local eclipse circumstances for a particular eclipse:
+        </p>
+        <ul>
+            <li>The first items in the GeoJSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly;
+                    no other data will be given
+                </li>
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+            </ul>
+            <li>A list of information about the location will be given in "geometry"</li>
+            <ul>
+                <li>
+                    "coordinates" &mdash; gives an array of the coordinates ([longitude,latitude])
+                </li>
+                <li>"height" &mdash; the height requested (zero if not provided)</li>
+                <li>"type" &mdash; the type of geometry object</li>
+            </ul>
+            <li>A list of eclipse information will be given in "properties"</li>
+            <ul>
+                <li>"deltaT" &mdash; the &Delta;T value used in the calculations</li>
+                <li>"description" &mdash; the description of the event at the given location</li>
+                <li>"duration" &mdash; the duration of the eclipse at this location</li>
+                <li>"event" &mdash; the date and type of eclipse</li>
+                <li>A list of eclipse phenomena will be listed in "local_data"</li>
+                <ul>
+                    <li>"altitude" &mdash; the altiude of the Sun during this event</li>
+                    <li>"azimuth" &mdash; the azimuth of the Sun during this event</li>
+                    <li>
+                        "day" &mdash; the day of the month (some eclipses occur over two days
+                        in UT1)
+                    </li>
+                    <li>"phenomenon" &mdash; the name of the eclipse event</li>
+                    <li>
+                        "position_angle" &mdash; the position angle of the event, not given
+                         for maximum eclipse or sunrise/sunset
+                        </li>               
+                    <li>"time" &mdash; time (given in UT1)</li>
+                    <li>
+                        "duration_of_totality" &mdash; the duration of eclipse totality at
+                        this location, for locations where total eclipse occurs only
+                    </li>                   
+                    <li>
+                        "vertex_angle" &mdash; the vertex angle of the event, not given for
+                        maximum eclipse or sunrise/sunset
+                    </li>
+                </ul>
+                <li>"magnitude" &mdash; the magnitude of the eclipse</li>
+                <li>
+                    "obscuration" &mdash; the percentage of obscuration of the Sun by the Moon
+                </li>
+            </ul>
+            <li>"type" &mdash; the GeoJSON object type</li>
+        </ul>
+        
+        <p>
+            In the case of requesting a list of eclipses for a year:
+        </p>
+        <ul>
+            <li>The first items in the JSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly;
+                    no other data will be given
+                </li>
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+                <li>"year" &mdash; the Gregorian year of the maximum of the eclipse</li>
+            </ul>
+            <li>A list of eclipse phenomena will be provided in "eclipses_in_year"</li>
+            <ul>
+                <li>"year" &mdash; year of the eclipse date</li>
+                <li>"month" &mdash; month of the eclipse date</li>
+                <li>
+                    "day" &mdash; the day of the month (some eclipses occur over two days
+                    in UT1)
+                </li>
+                <li>"event" &mdash; the date and type of eclipse</li>
+            </ul>
+        </ul>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+        
+        <!------------------------------------------------------>
+        <!--         Selected Christian Observances           -->
+        <!------------------------------------------------------>
+        
+        <a name="easter"></a>
+        <h3>Selected Christian Observances</h3>
+        
+        <p>
+            This data service provides the dates of Ash Wednesday, Palm Sunday, Good Friday,
+            Easter, Ascension Day, Whit Sunday, Trinity Sunday, and the First Sunday of Advent
+            in a given year. Data will be provided for the years 1583 through 9999. More
+            information about this data service may be found
+            <a href="/data/christian_observances">here</a>.
+        </p>
+        
+        <p>
+            The URL template for querying this service is:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/observances/christian?year=<strong class="red">YEAR</strong>
+        </div>
+        
+        <p>
+            The <a href="/data/api#year">year</a> parameter is described above.
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate the list of selected Christian observances for
+            the year 2016.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/observances/christian?year=<strong class="red">2016</strong>
+        </div>
+        
+        <p>
+            JSON Notes:
+        </p>
+        
+        <ul>
+            <li>The first items in the JSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly;
+                    no other data will be given
+                </li>    
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+                <li>"year" &mdash; the year requested</li>
+            </ul>
+            <li>The dates will be listed in "data"</li>
+            <ul>
+                <li>"observance" &mdash; the name of the observance (Ash Wednesday, Easter, etc.)</li>
+                <li>"year" &mdash; the Gregorian year</li>
+                <li>"month" &mdash; the calendar month</li>
+                <li>"day" &mdash; day of the month</li>
+            </ul>
+        </ul>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+        
+        <!------------------------------------------------------>
+        <!--           Selected Jewish Observances            -->
+        <!------------------------------------------------------>
+        
+        <a name="passover"></a>
+        <h3>Selected Jewish Observances</h3>
+        
+        <p>
+            This data service provides the dates for Rosh Hashanah (Jewish New Year), Yom
+            Kippur (Day of Atonement), first day of Succoth (Feast of Tabernacles), Hanukkah
+            (Festival of Lights), first day of Pesach (Passover), and Shavuot (Feast of Weeks)
+            in a given year. Data will be provided for the years 360
+            <span class="small">C.E.</span> (<span class="small">A.M.</span> 4120) through
+            9999 <span class="small">C.E.</span> (<span class="small">A.M.</span> 13761). More
+            information about this data service may be found
+            <a href="/data/jewish_observances">here</a>.
+        </p>
+        
+        <p>
+            The URL template for querying this service is:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/observances/jewish?year=<strong class="red">YEAR</strong>
+        </div>
+        
+        <p>
+            The
+            <a href="/data/api#year">year</a>
+            parameter is described above.
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate the list of selected Jewish observances for the
+            year 2018.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/observances/jewish?year=<strong class="red">2018</strong>
+        </div>
+        
+        <p>
+            JSON Notes:
+        </p>
+        
+        <ul>
+            <li>The first items in the JSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly;
+                    no other data will be given
+                </li>
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+                <li>"year" &mdash; the year requested</li>
+            </ul>
+            <li>The dates will be listed in "data"</li>
+            <ul>
+                <li>
+                    "observance" &mdash; the name of the observance (Rosh Hashanah, Yom Kippur, etc.)
+                </li>
+                <li>
+                    "year" &mdash; the Gregorian or Julian year (Julian calendar date returned
+                    for dates prior to 15 October 1582)
+                </li>
+                <li>"month" &mdash; the calendar month</li>
+                <li>"day" &mdash; day of the month</li>
+                <li>"jewishyear" &mdash; the Jewish calendar year of the observance</li>
+            </ul>
+        </ul>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+        
+        <!------------------------------------------------------>
+        <!--          Selected Islamic Observances            -->
+        <!------------------------------------------------------>
+        
+        <a name="islamiccal"></a>
+        <h3>Selected Islamic Observances</h3>
+        
+        <p>
+            This data service provides the dates for Islamic New Year, the first day of
+            Ramad&acirc;n, and the first day of Shaww&aacute;l in a given year. Data will be
+            provided for the years 622 <span class="small">C.E.</span> 
+            (<span class="small">A.H.</span> 1) through 9999 <span class="small">C.E.</span>
+            (<span class="small">A.H.</span> 9666). No observances will be provided prior to
+            <span class="small">A.H.</span> 1 in 622 <span class="small">C.E.</span>. More
+            information about this data service may be found
+            <a href="/data/islamic_observances">here</a>.
+        </p>
+        
+        <p>
+            The URL template for querying this service is:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/observances/islamic?year=<strong class="red">YEAR</strong>
+        </div>
+        
+        <p>
+            The
+            <a href="/data/api#year">year</a>
+            parameter is described above.
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate the list of selected Islamic observances in the
+            year 2020.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/observances/islamic?year=<strong class="red">2020</strong>
+        </div>             
+        
+        <p>
+            JSON Notes:
+        </p>
+        
+        <ul>
+            <li>The first items in the JSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly;
+                    no other data will be given
+                </li>
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+                <li>"year" &mdash; the year requested</li>
+            </ul>
+            <li>The dates will be listed in "data"</li>
+            <ul>
+                <li>
+                    "observance" &mdash; the name of the observance (Islamic New Year, First Day of
+                    Ramad&acirc;n, or Shaww&aacute;l)
+                </li>
+                <li>
+                    "year" &mdash; the Gregorian or Julian year (Julian calendar date returned
+                    for dates prior to 15 October 1582)
+                </li>
+                <li>"month" &mdash; the calendar month</li>
+                <li>"day" &mdash; day of the month</li>
+                <li>"islamicyear" &mdash; the Islamic calendar year of the observance</li>
+            </ul>
+        </ul>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+        
+        <!------------------------------------------------------>
+        <!--               Julian Date converter              -->
+        <!------------------------------------------------------>
+        
+        <a name="jdconv"></a>
+        <h3>Julian Date Converter</h3>
+        
+        <p>
+            This data service converts dates between the Julian/Gregorian calendar and Julian
+            date. Data will be provided for the years 4713 <span class="small">B.C.</span>
+            through <span class="small">A.D.</span> 9999, or Julian dates of 0 through
+            5373484.5. More information about this data service may be found
+            <a href="/data/JulianDate">here</a>.
+        </p>
+        
+        <p>
+            The URL templates for querying this service are:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/juliandate?date=<strong class="red">DATE</strong>
+            &amp;time=<strong class="red">TIME</strong>&amp;era=<strong class="red">ERA</strong>
+        </div>       
+        
+        <p>
+            The 
+            <a href="/data/api#date">date</a>
+            and <a href="/data/api#time">time</a>
+            parameters are described above. Time is assumed to be in UT1. The paramter
+            <strong class="red">ERA</strong> specifies the era of the year requested; it 
+            accepts values of "AD", "CE", "BC" or "BCE". If no era parameter is provided,
+            the era is assumed to be <span class="small">A.D.</span>
+        </p>
+        
+        <p>
+            Be aware that the year "<span class="small">A.D.</span> 0" or "0 
+            <span class="small">B.C.</span>" (or "<span class="small">C.E.</span>" or
+            "<span class="small">B.C.E.</span>") does not exist. If a date with a year 0 is
+            entered without an era parameter, the data service will convert it to 1
+            <span class="small">B.C.</span>
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate the Julian date corresponding to 3 August 2013
+            (<span class="small">A.D.</span>) at 10:15:23.5 pm UT1.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/juliandate?date=<strong class="red">2013-8-3</strong>
+            &amp;time=<strong class="red">22:15:23.5</strong>
+        </div>
+        
+        <p>
+            <strong>Example:</strong> generate the Julian date corresponding to March 26, 4
+            <span class="small">B.C.</span> at 2:03 am UT1.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/juliandate?date=<strong class="red">4-3-26</strong>
+            &amp;time=<strong class="red">2:03</strong>&amp;era=<strong class="red">BC</strong>
+        </div>
+        
+        <p>
+            To get the Gregorian or Julian calendar date corresponding to a given Julian date,
+            only the Julian date is a required parameter.
+        </p>
+        
+        <p>
+            The URL template for querying this service is:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/calendardate?jd=<strong class="red">JD</strong>
+        </div>
+        
+        <p>
+            The parameter <strong class="red">JD</strong> specifies the Julian date requested.
+            It is limited to a number between 0 and 5373484.5.
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate the Gregorian date and the time corresponding
+            to Julian date 2453124.1526.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/calendardate?jd=<strong class="red">2453124.1526</strong>
+        </div>              
+        
+        <p>
+            JSON Notes:
+        </p>
+        
+        <ul>
+            <li>The first items in the JSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly;
+                    no other data will be given
+                </li>
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+            </ul>
+            <li>The date information will be listed in "data"</li>
+            <ul>
+                <li>"month" &mdash; the month</li>
+                <li>"day" &mdash; the day of the month</li>
+                <li>"year" &mdash; the Gregorian or Julian year (Julian calendar date returned
+                    for dates prior to 15 October 1582)</li>
+                <li>
+                    "era" &mdash; the era of the year (output will only list AD or BC,
+                    not CE or BCE)
+                </li>
+                <li>"time" &mdash; the time of day (in UT1)</li>
+                <li>"tz" &mdash; the time zone (always 0 for this data service)</li>
+                <li>"jd" &mdash; the Julian date</li>
+                <li>
+                    "dayofweek" &mdash; the day of the week (only returned for Julian date to
+                    calendar date conversions)
+                </li>
+            </ul>
+        </ul>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+        
+        <!------------------------------------------------------>
+        <!--     Seasons and Apsides converter    -->
+        <!------------------------------------------------------>
+        
+        <a name="seasons"></a>
+        <h3>Earth's Seasons - Equinoxes, Solstices, Perihelion, and Aphelion</h3>
+        
+        <p>
+            This data service calculates the dates and times of Earth's seasons and apsides.
+            Data will be provided for the years 1700 through 2100 inclusive. More information
+            about this data service may be found 
+            <a href="/data/Earth_Seasons">here</a>.
+        </p>
+        
+        <p>
+            The URL template for querying this service is:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/seasons?year=<strong class="red">YEAR</strong>
+        </div>
+        
+        <p>
+            The <a href="/data/api#year">year</a>
+            parameter is described in the sections above.
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate the dates and times (UTC) of Earth's seasons
+            and apsides in 1899.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/seasons?year=<strong class="red">1899</strong>
+        </div>
+
+        <p>
+            Optionally, 
+            <a href="/data/api#tz">time zone</a>
+            and 
+            <a href="/data/api#dst">daylight saving time</a>
+            information may be included. Both parameters are described in the sections above.
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate the dates and times of Earth's seasons and
+            apsides in 2007 for Central Time (US), with times adjusted for daylight saving
+            when appropriate.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/seasons?year=<strong class="red">2007</strong>
+            &amp;tz=<strong class="red">-6</strong>&amp;dst=<strong class="red">true</strong>
+        </div>
+        
+        <p>
+            JSON Notes:
+        </p>
+        
+        <ul>
+            <li>The first items in the JSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly;
+                    no other data will be given
+                </li>
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+                <li>"tz" &mdash; the time zone</li>
+                <li>
+                    "dst" &mdash; boolean flag indicating whether or not daylight saving time
+                    conversion is enabled
+                </li>
+            </ul>
+            <li>The date information will be listed in "data"</li>
+            <ul>
+                <li>
+                    "phenom" &mdash; the name of the phenomenon (Perihelion, Aphelion, Solstice,
+                    or Equinox)
+                </li>
+                <li>"month" &mdash; the month</li>
+                <li>"day" &mdash; the day of the month</li>
+                <li>"year" &mdash; the year</li>
+                <li>
+                    "time" &mdash; the time of day (in the time zone listed in "tz" above); if
+                    dst is true, either "ST" or "DT" will be specified
+                </li>
+            </ul>
+        </ul>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+        
+        <!------------------------------------------------------>
+        <!--          Daylight Saving Time Calculator         -->
+        <!------------------------------------------------------>
+        
+        <a name="dst_api"></a>
+        <h3>Daylight Saving Time</h3>
+        
+        <p>
+            This data service calculates the start and end dates for U.S. Daylight Saving Time
+            for the years 1967 through 9999 (assuming future years maintain the same rules for
+            start and end dates). More information about this data service may be found
+            <a href="/data/daylight_time">here</a>.
+        </p>
+               
+        <p>
+            The URL template for querying this service is:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/daylightsaving?year=<strong class="red">YEAR</strong>
+        </div>
+        
+        <p>
+            The
+            <a href="/data/api#year">year</a>
+            parameter is described above.
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate the start and end dates for Daylight Saving
+            Time in 1990.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/daylightsaving?year=<strong class="red">1990</strong>
+        </div>
+        
+        <p>
+            JSON Notes:
+        </p>
+        
+        <ul>
+            <li>The first items in the JSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly;
+                    no other data will be given
+                </li>
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+            </ul>
+            <li>The date information will be listed in "data"</li>
+            <ul>
+                <li>"event" &mdash; the name of the event (Start or End of Daylight Saving Time)</li>
+                <li>"month" &mdash; the month</li>
+                <li>"day" &mdash; the day of the month</li>
+                <li>"year" &mdash; the year</li>
+            </ul>
+        </ul>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+
+        <!------------------------------------------------------>
+        <!--          Celestial Navigation for Assumed        -->
+        <!--          Position and Time Calculator            -->
+        <!------------------------------------------------------>
+        
+        <a name="celnav_api"></a>
+        <h3>Celestial Navigation Data for Assumed Position and Time</h3>
+        
+        <p>
+            This data service provides all the astronomical information necessary to plot 
+            navigational lines of position from observations of the altitudes of celestial bodies.
+            More information about this data service may be found
+            <a href="/data/celnav">here</a>.
+        </p>
+               
+        <p>
+            The URL template for querying this service is:
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/celnav?date=<strong class="red">DATE</strong>&time=<strong class="red">TIME</strong>&coords=<strong class="red">COORDS</strong>
+        </div>
+        
+        <p>
+            The
+            <a href="/data/api#date">date</a>,
+            <a href="/data/api#time">time</a>, 
+            and <a href="/data/api#coords">coords</a>
+            parameters are described above.
+        </p>
+        
+        <p>
+            <strong>Example:</strong> generate celestial navigation data for August 30, 2021 at 16:11 at 36.8508° N, 75.2859° W.
+        </p>
+        
+        <div class="code">
+            https://aa.usno.navy.mil/api/celnav?date=<strong class="red">2021-8-30</strong>&time=<strong class="red">16:11</strong>&coords=<strong class="red">36.8508, -75.2859</strong>
+        </div>
+        
+        <p>
+            GeoJSON Notes:
+        </p>
+        
+        <ul>
+            <li>The first items in the GeoJSON contain the following header information:</li>
+            <ul>
+                <li>
+                    "error" &mdash; only present if the computation didn't run correctly;
+                    no other data will be given
+                </li>
+                <li>"apiversion" &mdash; the API version used to generate the JSON data</li>
+            </ul>
+            <li>A list of information about the location will be given in "geometry"</li>
+            <ul>
+                <li>
+                    "coordinates" &mdash; gives an array of the coordinates ([longitude,latitude])
+                </li>
+                <li>"type" &mdash; the type of geometry object</li>
+            </ul>
+            <li>A list of information will be given in "properties"</li>
+            <ul>
+                <li>"year" &mdash; the year requested</li>
+                <li>"month" &mdash; the month requested</li>
+                <li>"day" &mdash; the day of the month requested</li>
+                <li>"time" &mdash; the time (given in UT1)</li>
+                <li>"tz" &mdash; the time zone (defaults to UT1)</li>
+                <li>"moon_phase" &mdash; the phase of the moon at the given date and time; if visible</li>
+                <li>"moon_illum" &mdash; the percentage illumination of the moon at the given date and time; if visible</li>
+                <li>A list of celestial objects and their observational parameters will be listed in "data"</li>
+                <ul>
+                    <li>"object" &mdash; the name of the celestial object</li>
+                    <li>"nav_star_number" &mdash; navigational star number of the object; if applicable</li>
+
+                    <li>"almanac_data"</li> <em>Note: the given precision may exceed the accuracy of the values displayed on the webpage.</em>
+                    <ul>
+                        <!-- note: while displayed on website as arcminutes, raw api output gives in decimal degrees -->
+                        <li>"dec" &mdash; the declination in decimal degrees</li>
+                        <li>"gha" &mdash; the Greenwich Hour Angle in decimal degrees</li>
+                        <li>"hc" &mdash; the computed geocentric altitude in decimal degrees</li>
+                        <li>"zn" &mdash; the computed azimuth in decimal degrees</li>
+                    </ul>
+                    <li>"altitude_corrections"</li> <em>Note: the given precision may exceed the accuracy of the values displayed on the webpage.</em>
+                    <ul>
+                        <!-- note: while displayed on website as arcminutes, raw api output gives in decimal degrees -->
+                        <li>"isCorrected" &mdash; boolean that indicates if altitude corrections are displayed</li>
+                        <li>"pa" &mdash; the parallax in altitude in decimal degrees</li>
+                        <li>"refr" &mdash; the atmospheric refraction in decimal degrees</li>
+                        <li>"sd" &mdash; the semidiameter in decimal degrees</li>
+                        <li>"sum" &mdash; the sum of the other three altitude corrections in decimal degrees</li>
+                    </ul>
+                </ul>
+            </ul>
+            <li>"type" &mdash; the GeoJSON object type</li>
+        </ul>
+        
+        
+<br><br><a href="#top">
+    <font size=2>Back to the top</font>
+</a><br><br>
+
+
+    </div>
+
+                </div>
+            </div>
+        </div> 
+    </div>
+</main>
+ 
+
+<footer class="usa-footer usa-footer--slim">
+    <div class="usa-footer">
+      <div class="usa-footer grid-row">
+        <div class="mobile-lg:grid-col-12 bg-gold padding-y-1 line-height-sans-3 font-lang-4">
+          <nav class="usa-footer__nav" aria-label="Footer navigation">
+            <ul class="grid-row grid-gap">
+              <li class="mobile-lg:grid-col-6 desktop:grid-col-3 usa-footer">
+                <p class="usa-footer">This is an official 
+
+<a href='https://www.navy.mil' target="_blank" rel="noreferrer">U.S. Navy</a>
+
+ Web site</p>
+              </li>
+              <li class="mobile-lg:grid-col-6 desktop:grid-col-7 usa-footer">
+                <p class="usa-footer">
+                  Hyperlinks do not constitute endorsement by the U.S. Navy of non-U.S.Government sites or the information, products, or services contained therein.
+                </p>
+              </li>
+              <li class="mobile-lg:grid-col-6 desktop:grid-col-2 usa-footer">
+                <p><a class="usa-footer" href="/about/PrivacyNotice">Privacy and Security Notice</a></p>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </footer> 
+
+
+
+<script src="/js/aa.js"></script>
+<script src="/uswds/js/uswds.min.js"></script>
+</body>
+
+</html>

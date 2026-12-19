@@ -1,0 +1,67 @@
+318                                                          TIME
+
+
+        ZD -(+11)                 ZD -(+11)                      recorded to the nearest 0.1 second/day.
+        ZT   0100 Jan 1           ZT      d   h
+                                        1 01 00   m                  Labeling of Chronometer Rate:
+                                                                     1. Chronometer Rate is labeled “losing” or “gaining”.
+     Use of time zones on land began in 1883, when rail-                It is either losing time or gaining time.
+roads adopted four standard zones for the continental                2. If the Chronometer is getting faster, then the rate is
+United States. The division of the United States into time              labeled “gaining”.
+zones was not officially adopted by Congress, however,               3. If the Chronometer is getting slower, then the rate is
+until March 19, 1918, when a fifth zone was established for             labeled “losing”.
+Alaska. The system of time zones is now used almost uni-             When the Chronometer is SLOW (behind GMT)
+versally throughout the world, although on land the zone             (i.e. GMT 08-00-00, C 07-59-34)
+boundaries are generally altered somewhat for conve-                 Date: Rate:
+nience. In a few places, half-hour zones are used, such as           1/1     26 seconds slow
+India (-5h30m).                                                      1/2     24 seconds slow
+     On land, normal zone time is usually called standard                     2 seconds GAINING
+time, often with an adjective to indicate the zone, as eastern       1/1     24 seconds slow
+standard time. In some areas timepieces are advanced one             1/2     26 seconds slow
+or more hours during the summer to provide greater use of                     2 seconds LOSING
+daylight. This “fast” time is called daylight saving time in
+the United States, and summer time elsewhere. When time              When the Chronometer is FAST (ahead of GMT)
+is one hour fast, the zone description is (algebraically) one        (i.e. GMT 08-00-00, C 08-00-26)
+less than normal. When daylight saving or summer time is             Date: Rate:
+specified, an advance of one hour is understood unless a             1/1     26 seconds fast
+greater number is indicated.                                         1/2     24 seconds fast
+                                                                              2 seconds LOSING
+Example 7: What is the standard time and date at Tokyo,              1/1     24 seconds fast
+long. 140° E, when the daylight saving time at Washington,           1/2     26 seconds fast
+long. 77°W, is 1600 on Oct. 5?                                                2 seconds GAINING
+Required: Standard ZT in Tokyo.
+Solutions:                                                       Example 1: At GMT 1200 on May 12 the chronometer
+       ZT 1600 Oct 5                                             reads 12h04m21s. At GMT 1600 on May 18 it reads
+                                                                 4h04m25s.
+       ZD +(+4)
+                                                                 Required:
+     GMT 2000 Oct 5
+                                                                     (1) Chronometer error at 1200 GMT May 12.
+       ZD -(-9)
+                                                                     (2) Chronometer error at 1600 GMT May 18.
+       ZT 0500 Oct 6
+                                                                     (3) Chronometer rate.
+                                                                     (4) Chronometer error at GMT 0530, May 27.
+1710. Chronometer Time
+                                                                 Solutions:
+     Chronometer time (C) is time indicated by a chro-                  GMT 12h00m00s May 12
+nometer. Since a chronometer is set approximately to GMT                    C 12h04m21s
+and not reset until it is overhauled and cleaned about every         (1) CE (F) 4m21s
+3 years, there is nearly always a chronometer error (CE),               GMT 16h00m00s May 18
+either fast (F) or slow (S). The change in chronometer error
+                                                                            C 04h04m25s
+in 24 hours is called chronometer rate, or daily rate, and
+designated gaining or losing.The chronometer is either                (2) CE (F) 4m25s
+gaining or losing time not error. A chronometer can be                   GMT 18d16h
+gaining time while either losing or gaining error. With a                GMT 12d12h
+consistent error in chronometer rate of +1s per day for three             diff. 06d04h = 6.2d
+years, the chronometer error would accumulate 18 minutes.            CE (F) 4m21s 1200 May 12
+Since chronometer error is subject to change, it should be           CE (F) 4m25s 1600 May 18
+determined from time to time, preferably daily at sea. Chro-
+                                                                         diff.    4s (fast)
+nometer error can be determined by comparison to a radio
+derived time signal, by comparison with another timekeep-            (3) daily rate = 0.6s/d (gain) (4s/6.2d)
+ing system of known error, or by applying chronometer rate              GMT 27d05h30m
+to previous readings of the same instrument. It is recorded             GMT 18d16h00m
+to the nearest whole or half second. Chronometer rate is                 diff. 08d13h30m (8.5d)
+

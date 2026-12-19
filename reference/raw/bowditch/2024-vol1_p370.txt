@@ -1,0 +1,19 @@
+358                                                    SIGHT REDUCTION
+
+
+
+
+                              Figure 2006c. Diagrams on the plane of the celestial meridian.
+
+The respondents are:                                             tabular azimuth angle is the supplement of the actual azi-
+                                                                 muth angle of 64.4°. Further inspection of the tabular data
+      Tabular altitude,    ht (Tab. Hc)    16°53.6'
+                                                                 and the diagram reveals that with the LHA and latitude
+      Altitude difference, d                (-)46.2'
+                                                                 (Same Name) remaining constant, the altitude of the body
+      Azimuth angle,       Z                 115.6°
+                                                                 increases as the declination increases numerically. Between
+     However, inspection of the diagram on the plane of the      values of declination of 26° and 27° the body crosses the
+celestial meridian at the lower right of figure 2007c reveals    celestial horizon. When the declination reaches 35°, the
+that the altitude is 16°53.6' below the celestial horizon; the   altitude is 6°39.6' above the celestial horizon; the tabular
+

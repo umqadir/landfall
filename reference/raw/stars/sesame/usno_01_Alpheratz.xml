@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpheratz</name>
+  <!-- Q129991 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>1502055</oid>
+    <oname>* alf And</oname>
+    <otype>a2*</otype>
+    <jpos>00:08:23.25 +29:05:25.5</jpos>
+    <jradeg>2.096916186</jradeg>
+    <jdedeg>29.090431118</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>3.34</errRAmas><errDEmas>1.85</errDEmas>
+    <pm>
+      <v>213.56</v><e>0.43</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>139.9</pa>
+      <pmRA>137.46</pmRA><epmRA>0.21</epmRA>
+      <pmDE>-163.44</pmDE><epmDE>0.38</epmDE>
+    </pm>
+    <plx><v>33.62</v><e>0.35</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-10.10</v><e>0.2</e><q>A</q><r>2004A&amp;A...424..727P</r></Vel>
+    <spType>B8IV-VHgMn</spType><spNum>0.0000B400.002C.0000000000000000</spNum>
+    <alias>* 21 And</alias>
+    <alias>2MASS J00082326+2905253</alias>
+    <alias>ADS 94 A</alias>
+    <alias>AG+28 11</alias>
+    <alias>AKARI-IRC-V1 J0008233+290524</alias>
+    <alias>* alf And</alias>
+    <alias>ALS 16723</alias>
+    <alias>ASCC 647497</alias>
+    <alias>BD+28 4</alias>
+    <alias>CCDM J00083+2905A</alias>
+    <alias>CSI+28 4 1</alias>
+    <alias>* del Peg</alias>
+    <alias>EUVE J0008+29.0</alias>
+    <alias>FK5 1</alias>
+    <alias>GC 127</alias>
+    <alias>GCRV 62</alias>
+    <alias>GEN# +1.00000358</alias>
+    <alias>GSC 01735-03180</alias>
+    <alias>** H 532A</alias>
+    <alias>HD 358</alias>
+    <alias>[HFE83] 4</alias>
+    <alias>HGAM 2</alias>
+    <alias>HIC 677</alias>
+    <alias>HIP 677</alias>
+    <alias>HR 15</alias>
+    <alias>IDS 00032+2832 A</alias>
+    <alias>IRAS 00057+2848</alias>
+    <alias>IRC +30004</alias>
+    <alias>** JNN 1A</alias>
+    <alias>JP11 345</alias>
+    <alias>LSPM J0008+2905</alias>
+    <alias>LTT 10039</alias>
+    <alias>** MKT 11</alias>
+    <alias>N30 16</alias>
+    <alias>NAME Alpheratz</alias>
+    <alias>NAME Sirrah</alias>
+    <alias>NLTT 346</alias>
+    <alias>PLX 12</alias>
+    <alias>PMC 90-93 1</alias>
+    <alias>PPM 89441</alias>
+    <alias>Renson 50</alias>
+    <alias>ROT 58</alias>
+    <alias>SAO 73765</alias>
+    <alias>SBC7 4</alias>
+    <alias>SBC9 4</alias>
+    <alias>SKY# 244</alias>
+    <alias>SRS 30001</alias>
+    <alias>TD1 31</alias>
+    <alias>TIC 427733653</alias>
+    <alias>TYC 1735-3180-1</alias>
+    <alias>UBV 52</alias>
+    <alias>UBV M 7157</alias>
+    <alias>UCAC3 239-808</alias>
+    <alias>USNO-B1.0 1190-00002295</alias>
+    <alias>uvby98 100000358</alias>
+    <alias>V* alf And</alias>
+    <alias>WDS J00084+2905A</alias>
+    <alias>WDS J00084+2905Aa,Ab</alias>
+    <alias>WEB 113</alias>
+    <alias>YPAC 1</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:33:57z)==== -->

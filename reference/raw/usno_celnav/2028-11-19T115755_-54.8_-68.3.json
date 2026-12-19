@@ -1,0 +1,653 @@
+{
+  "apiversion": "4.0.1", 
+  "geometry": {
+    "coordinates": [
+      -68.3, 
+      -54.8
+    ], 
+    "type": "Point"
+  }, 
+  "properties": {
+    "data": [
+      {
+        "almanac_data": {
+          "dec": -19.641844, 
+          "gha": 3.101689, 
+          "hc": 30.159304, 
+          "zn": 81.415079
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.002132, 
+          "refr": -0.028698, 
+          "sd": 0.269754, 
+          "sum": 0.243188
+        }, 
+        "object": "Sun"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -24.12765, 
+          "gha": 322.231256, 
+          "hc": 10.86018, 
+          "zn": 116.750653
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.942199, 
+          "refr": -0.091969, 
+          "sd": 0.261837, 
+          "sum": 1.112067
+        }, 
+        "object": "Moon"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -9.150819, 
+          "gha": 31.791536, 
+          "hc": 35.970985, 
+          "zn": 46.532278
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.00142, 
+          "refr": -0.02278, 
+          "sd": 0.0, 
+          "sum": -0.02136
+        }, 
+        "object": "Venus"
+      }, 
+      {
+        "almanac_data": {
+          "dec": 7.74514, 
+          "gha": 71.973681, 
+          "hc": 27.379104, 
+          "zn": 355.899945
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.00132, 
+          "refr": -0.031806, 
+          "sd": 0.0, 
+          "sum": -0.030486
+        }, 
+        "object": "Mars"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -6.102664, 
+          "gha": 41.223269, 
+          "hc": 36.670793, 
+          "zn": 34.352827
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.000316, 
+          "refr": -0.02221, 
+          "sd": 0.0, 
+          "sum": -0.021894
+        }, 
+        "object": "Jupiter"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -42.149553, 
+          "gha": 231.586686, 
+          "hc": 7.992826, 
+          "zn": 192.433389
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.109014, 
+          "sd": 0.0, 
+          "sum": -0.109014
+        }, 
+        "nav_star_number": 2, 
+        "object": "Ankaa"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -57.091162, 
+          "gha": 213.813517, 
+          "hc": 25.333261, 
+          "zn": 199.898543
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.034741, 
+          "sd": 0.0, 
+          "sum": -0.034741
+        }, 
+        "nav_star_number": 5, 
+        "object": "ACHERNAR"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -40.188603, 
+          "gha": 193.672506, 
+          "hc": 15.806755, 
+          "zn": 220.345012
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.057235, 
+          "sd": 0.0, 
+          "sum": -0.057235
+        }, 
+        "nav_star_number": 7, 
+        "object": "Acamar"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -8.168042, 
+          "gha": 159.531023, 
+          "hc": 5.960284, 
+          "zn": 264.27151
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.139753, 
+          "sd": 0.0, 
+          "sum": -0.139753
+        }, 
+        "nav_star_number": 11, 
+        "object": "RIGEL"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -1.183731, 
+          "gha": 154.092809, 
+          "hc": 3.391657, 
+          "zn": 272.757663
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.210872, 
+          "sd": 0.0, 
+          "sum": -0.210872
+        }, 
+        "nav_star_number": 15, 
+        "object": "Alnilam"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -52.708672, 
+          "gha": 142.364416, 
+          "hc": 48.243227, 
+          "zn": 241.020365
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.014789, 
+          "sd": 0.0, 
+          "sum": -0.014789
+        }, 
+        "nav_star_number": 17, 
+        "object": "CANOPUS"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -16.755377, 
+          "gha": 136.908848, 
+          "hc": 25.905579, 
+          "zn": 277.615561
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.033877, 
+          "sd": 0.0, 
+          "sum": -0.033877
+        }, 
+        "nav_star_number": 18, 
+        "object": "SIRIUS"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -29.009985, 
+          "gha": 133.574056, 
+          "hc": 37.383189, 
+          "zn": 271.396359
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.021643, 
+          "sd": 0.0, 
+          "sum": -0.021643
+        }, 
+        "nav_star_number": 19, 
+        "object": "Adhara"
+      }, 
+      {
+        "almanac_data": {
+          "dec": 5.149335, 
+          "gha": 123.311564, 
+          "hc": 14.824455, 
+          "zn": 302.429024
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.06103, 
+          "sd": 0.0, 
+          "sum": -0.06103
+        }, 
+        "nav_star_number": 20, 
+        "object": "PROCYON"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -59.598575, 
+          "gha": 112.740387, 
+          "hc": 65.931822, 
+          "zn": 240.321216
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.0074, 
+          "sd": 0.0, 
+          "sum": -0.0074
+        }, 
+        "nav_star_number": 22, 
+        "object": "Avior"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -43.546473, 
+          "gha": 101.252785, 
+          "hc": 66.001494, 
+          "zn": 284.213744
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.007376, 
+          "sd": 0.0, 
+          "sum": -0.007376
+        }, 
+        "nav_star_number": 23, 
+        "object": "Suhail"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -69.831702, 
+          "gha": 100.142783, 
+          "hc": 69.369425, 
+          "zn": 211.08216
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.006236, 
+          "sd": 0.0, 
+          "sum": -0.006236
+        }, 
+        "nav_star_number": 24, 
+        "object": "Miaplacidus"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -8.784069, 
+          "gha": 96.265843, 
+          "hc": 38.898029, 
+          "zn": 323.452803
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.020504, 
+          "sd": 0.0, 
+          "sum": -0.020504
+        }, 
+        "nav_star_number": 25, 
+        "object": "Alphard"
+      }, 
+      {
+        "almanac_data": {
+          "dec": 11.823726, 
+          "gha": 86.041233, 
+          "hc": 21.711655, 
+          "zn": 341.274907
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.041156, 
+          "sd": 0.0, 
+          "sum": -0.041156
+        }, 
+        "nav_star_number": 26, 
+        "object": "REGULUS"
+      }, 
+      {
+        "almanac_data": {
+          "dec": 14.408766, 
+          "gha": 60.887827, 
+          "hc": 20.505583, 
+          "zn": 7.666165
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.043748, 
+          "sd": 0.0, 
+          "sum": -0.043748
+        }, 
+        "nav_star_number": 28, 
+        "object": "Denebola"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -17.701281, 
+          "gha": 54.197566, 
+          "hc": 51.356558, 
+          "zn": 21.820894
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.013248, 
+          "sd": 0.0, 
+          "sum": -0.013248
+        }, 
+        "nav_star_number": 29, 
+        "object": "Gienah"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -63.256016, 
+          "gha": 51.46942, 
+          "hc": 77.964278, 
+          "zn": 141.328501
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.003523, 
+          "sd": 0.0, 
+          "sum": -0.003523
+        }, 
+        "nav_star_number": 30, 
+        "object": "ACRUX"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -57.271913, 
+          "gha": 50.328371, 
+          "hc": 79.693233, 
+          "zn": 111.194373
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.003002, 
+          "sd": 0.0, 
+          "sum": -0.003002
+        }, 
+        "nav_star_number": 31, 
+        "object": "Gacrux"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -11.31112, 
+          "gha": 36.84287, 
+          "hc": 39.973684, 
+          "zn": 41.893735
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.019738, 
+          "sd": 0.0, 
+          "sum": -0.019738
+        }, 
+        "nav_star_number": 33, 
+        "object": "SPICA"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -60.509553, 
+          "gha": 27.055187, 
+          "hc": 67.613637, 
+          "zn": 121.551804
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.006823, 
+          "sd": 0.0, 
+          "sum": -0.006823
+        }, 
+        "nav_star_number": 35, 
+        "object": "HADAR"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -36.509847, 
+          "gha": 26.425749, 
+          "hc": 56.217608, 
+          "zn": 74.767265
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.011087, 
+          "sd": 0.0, 
+          "sum": -0.011087
+        }, 
+        "nav_star_number": 36, 
+        "object": "Menkent"
+      }, 
+      {
+        "almanac_data": {
+          "dec": 19.031745, 
+          "gha": 24.278662, 
+          "hc": 7.202683, 
+          "zn": 41.465232
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.11933, 
+          "sd": 0.0, 
+          "sum": -0.11933
+        }, 
+        "nav_star_number": 37, 
+        "object": "ARCTURUS"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -60.952335, 
+          "gha": 18.130133, 
+          "hc": 63.332703, 
+          "zn": 123.819892
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.008323, 
+          "sd": 0.0, 
+          "sum": -0.008323
+        }, 
+        "nav_star_number": 38, 
+        "object": "RIGIL KENTAURUS"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -16.160121, 
+          "gha": 15.403045, 
+          "hc": 34.154279, 
+          "zn": 67.773279
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.024353, 
+          "sd": 0.0, 
+          "sum": -0.024353
+        }, 
+        "nav_star_number": 39, 
+        "object": "Zubenelgenubi"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -26.494006, 
+          "gha": 350.727765, 
+          "hc": 28.395623, 
+          "zn": 96.511629
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.030486, 
+          "sd": 0.0, 
+          "sum": -0.030486
+        }, 
+        "nav_star_number": 42, 
+        "object": "ANTARES"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -69.078001, 
+          "gha": 345.592372, 
+          "hc": 52.129149, 
+          "zn": 144.760488
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.012886, 
+          "sd": 0.0, 
+          "sum": -0.012886
+        }, 
+        "nav_star_number": 43, 
+        "object": "Atria"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -15.75838, 
+          "gha": 340.513982, 
+          "hc": 14.08451, 
+          "zn": 97.474064
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.064203, 
+          "sd": 0.0, 
+          "sum": -0.064203
+        }, 
+        "nav_star_number": 44, 
+        "object": "Sabik"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -37.123061, 
+          "gha": 334.630274, 
+          "hc": 27.629552, 
+          "zn": 116.087409
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.031471, 
+          "sd": 0.0, 
+          "sum": -0.031471
+        }, 
+        "nav_star_number": 45, 
+        "object": "Shaula"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -34.36934, 
+          "gha": 322.000381, 
+          "hc": 19.132988, 
+          "zn": 123.011446
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.047059, 
+          "sd": 0.0, 
+          "sum": -0.047059
+        }, 
+        "nav_star_number": 48, 
+        "object": "Kaus Australis"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -26.258989, 
+          "gha": 314.258155, 
+          "hc": 8.680421, 
+          "zn": 124.055658
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.101305, 
+          "sd": 0.0, 
+          "sum": -0.101305
+        }, 
+        "nav_star_number": 50, 
+        "object": "Nunki"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -56.642853, 
+          "gha": 291.541266, 
+          "hc": 26.848574, 
+          "zn": 155.026239
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.032526, 
+          "sd": 0.0, 
+          "sum": -0.032526
+        }, 
+        "nav_star_number": 52, 
+        "object": "Peacock"
+      }, 
+      {
+        "almanac_data": {
+          "dec": -46.821908, 
+          "gha": 266.006627, 
+          "hc": 12.717155, 
+          "zn": 167.681296
+        }, 
+        "altitude_corrections": {
+          "isCorrected": true, 
+          "pa": 0.0, 
+          "refr": -0.070935, 
+          "sd": 0.0, 
+          "sum": -0.070935
+        }, 
+        "nav_star_number": 55, 
+        "object": "Alnair"
+      }, 
+      {
+        "almanac_data": {
+          "gha": 238.52197289665827
+        }, 
+        "altitude_corrections": {}, 
+        "object": "ARIES"
+      }
+    ], 
+    "day": 19, 
+    "month": 11, 
+    "moon_illum": 11, 
+    "moon_phase": "Waxing Crescent", 
+    "time": "11:57:55", 
+    "tz": 0, 
+    "year": 2028
+  }, 
+  "type": "Feature"
+}

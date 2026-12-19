@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpha Arietis</name>
+  <!-- Q130002 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 272ms [272] -->
+    <oid>1495651</oid>
+    <oname>* alf Ari</oname>
+    <otype>PM*</otype>
+    <jpos>02:07:10.40 +23:27:44.7</jpos>
+    <jradeg>31.7933571</jradeg>
+    <jdedeg>23.46241755</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>2.72</errRAmas><errDEmas>1.67</errDEmas>
+    <pm>
+      <v>239.75</v><e>0.36</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>128.1</pa>
+      <pmRA>188.55</pmRA><epmRA>0.19</epmRA>
+      <pmDE>-148.08</pmDE><epmDE>0.31</epmDE>
+    </pm>
+    <plx><v>49.56</v><e>0.25</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-14.412</v><e>0.0005</e><q>A</q><r>2018A&amp;A...616A...7S</r></Vel>
+    <spType>K2-IIIbCa-1</spType><spNum>0.00020800.0022.0000000000000000</spNum>
+    <alias>* 13 Ari</alias>
+    <alias>2MASS J02071038+2327447</alias>
+    <alias>AG+23 175</alias>
+    <alias>* alf Ari</alias>
+    <alias>ASCC 744576</alias>
+    <alias>[B10] 447</alias>
+    <alias>BD+22 306</alias>
+    <alias>CNS5 534</alias>
+    <alias>CSV 100163</alias>
+    <alias>FK5 74</alias>
+    <alias>GC 2538</alias>
+    <alias>GCRV 1160</alias>
+    <alias>GEN# +1.00012929</alias>
+    <alias>GJ 84.3</alias>
+    <alias>GJ 9072</alias>
+    <alias>GSC 01758-02416</alias>
+    <alias>HD 12929</alias>
+    <alias>HIC 9884</alias>
+    <alias>HIP 9884</alias>
+    <alias>HR 617</alias>
+    <alias>IRAS 02043+2313</alias>
+    <alias>IRC +20038</alias>
+    <alias>JP11 587</alias>
+    <alias>LSPM J0207+2327</alias>
+    <alias>LTT 10711</alias>
+    <alias>N30 431</alias>
+    <alias>NAME Hamal</alias>
+    <alias>NLTT 7032</alias>
+    <alias>NSV 725</alias>
+    <alias>PLX 436</alias>
+    <alias>PLX 436.00</alias>
+    <alias>PMC 90-93 52</alias>
+    <alias>PPM 91373</alias>
+    <alias>RAFGL 5063</alias>
+    <alias>ROT 295</alias>
+    <alias>SAO 75151</alias>
+    <alias>SKY# 3115</alias>
+    <alias>SRS 30074</alias>
+    <alias>SV* ZI 111</alias>
+    <alias>TD1 1227</alias>
+    <alias>TIC 306349516</alias>
+    <alias>TYC 1758-2416-1</alias>
+    <alias>UBV 2137</alias>
+    <alias>UBV M 8692</alias>
+    <alias>USNO 800</alias>
+    <alias>USNO-B1.0 1134-00030670</alias>
+    <alias>uvby98 100012929</alias>
+    <alias>WEB 2075</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:34:32z)==== -->

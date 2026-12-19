@@ -1,0 +1,57 @@
+# tesseract OCR of pdftoppm -r 300 render of 2024_vol1.pdf page 388; values in fixtures verified by eye against the image
+376 SIGHT REDUCTION
+The latitude’s actual value (51.4°) is 0.4 of the way W 32.6°N = 302.6°T
+between the base value (51°) and the value used to deter- Gyro Error = 0.4° W.
+mine the tabulated amplitude (52°). The declination’s
+0) :
+actual value (19.67°) is 0.3 of the way between the base 2019. Amplitude of a Body Observed on the Visible
+value (19.5°) and the value used to determine the tabulated Horizon
+amplitude (20.0°). To determine the total correction to base
+amplitude, multiply these increments (0.4 and 0.3) by the . . . .
+Peg PY ( ) by In higher latitudes, amplitude observations should be
+respective difference between the base and tabulated values . - .
+. made when the body is on the visible horizon because the
+(+0.8 and +0.9, respectively) and sum the products. The 1 f th on is 1 h nif;
+total correction is +0.6°. Add the total correction (+0.6°) va ue o the correction is sarge enougn to cause signi ieant
+to the base amplitude (32.0°) to determine the final ampli- error if the observer misjudges the exact position of the
+tude (32.6°) which will be converted to a true bearing. celestial horizon. The observation will yield precise results
+Because of its northerly declination (in this case), the whenever the visible horizon is clearly defined.
+Sun was 32.6° north of west when it was on the celestial When observing a body on the visible horizon, a cor-
+horizon. Therefore its true bearing was 302.6° (270° + rection from Volume II, Table 23 - Correction of Amplitude
+32.6°) at this moment. Comparing this with the gyro bear- 4s Observed on the Visible Horizon must be applied. This
+ing of 303° gives an error of 0.4°W, which can be rounded __ correction accounts for the slight change in bearing as the
+to 1/2°W. body moves between the visible and celestial horizons. It
+reduces the bearing on the visible horizon to the celestial
+L = 51° 24.6'N = 51.4°N ne
+dec. = N 19° 40.4'=N 19.67° horizon, from which the table is computed.
+ee = — — 5 anne For the Sun, stars, and planets, apply this correction to
+19.5° 19.67" 20.0" the observed bearing in the direction away from the ele-
+fe}
+oI 32.0 32.3 32.9 vated pole. For the Moon, apply one half of the correction
+51.41° 32.6 toward the elevated pole. Note that the algebraic sign of the
+52° 32.8 33.1 33.7 correction does not depend upon the body’s declination, but
+pgc = 303.0° only on the observer’s latitude.
+TABLE 23
+Correction of Amplitude as Observed on the Visible Horizon
+eT
+Latitude Latitude
+pe fe fe fe | [ow [oe [oe [ae [Vor] [ar
+0 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |] 0.0 | 0.0 | 0.0 0
+14 91,1..0.1 1 4 “AAO. 1 | 04 CLO1!] 0.1) 01) O1 10
+42 0.6 |; Us te OTF ms = 0.7 pow. ~ ne 15
+44 0.7 | 0.7 | 0.7 | 0.6 | 0.6 | 0.7 | 0.7 | 0.7 | 0.8 | 0.8 | 0.8 | 0.8 eure at
+46 0.7 | 0.7 | 0.7 | 0.7 | 0.7 | 0.8 | 0.8 | 0.8 | 0.8 | 0.8 | 0.8 | 0.9 | 0.9 46
+48 0.8 | 0.8 | 08 | 0.8 | 08 | 0.8 | 0.8 | 0.8 | 0.9 | 0.9] 10] 1.0] 10 48
+50 0.8 | 0.8 | 0.8 | 0.8 | 0.9 | 0.9 | 0.9 | 0.9 | 0.9 | 1.0] 1.0] 1.1] 1.0 50
+51 0.8 | 0.8 | 0.8 | 0.8 | 0.9 |} 0.9 )09/)/0.9) 0.9) 1.0] 11] 11] 11 51
+52 0.9 | 0.9 | 09/09 )0.9/0.9) 1.0] 10] 1.0} 11] 11] 1.1] 1.8 52
+53 0.9 | 0.9 | 0.9 /}09)0.9/09)1.0/10)1.0]/ 11)]12/] 1.2] 1.38 53
+54 1.0/1.0 | 1.0); 1.0] 1.0 | 10) 11) 1.1 ] L121) 1.2) 1.2)] 1.3/1.8 54
+= Tn Par 7 = * 2 n 19 19 1.2 1.3 1.2 “A 55
+75.0 2.6 | 2.7 | 2.8 | 2.9 | 3.2 | 3.7 | 4.7 | 9.3 75.0
+75.5 2.7 | 2.8 | 2.8 | 3.0 | 3.3 | 3.9 | 5.38 75.5
+76.0 2.8 | 2.8 | 2.9 | 3.2 | 3.5 | 4.2 | 5.6 76.0
+76.5 2.9 | 3.0 | 3.1 | 3.3 | 3.7 | 4.5 | 7.3 76.5
+77.0 3.0 | 3.1 | 3.2 | 3.5 | 4.0 | 5.1 | 10.2 77.0
+pole. For the-moon apply half the correction toward the elevated pole.
+Figure 2019a. Extracts from Table 23 for Example 1.

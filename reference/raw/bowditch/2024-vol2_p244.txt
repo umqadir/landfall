@@ -1,0 +1,18 @@
+230                               TIME MEASUREMENTS AND CONVERSIONS
+
+
+Answer: (1) C-WT 8h16m48s, (2) UTC 14h28m20s Jan. 17.       Required: (1) Standard time and date, (2) LMT and date.
+                                                            Answer: (1) Standard time 20h29m45s Aug. 31, (2) LMT
+                                     h   m   s
+309a. At long. 138°09.3'E the LMT is 0 09 57 on April 23.     20h51m22s Aug. 31.
+Required: (1) UTC and date, (2) ZT and date at the place.
+Answer: (1) UTC 14h57m20s April 22, (2) ZT 23h57m20s        310a. Find the LAT and date at ZT 5h25m13s on June 12,
+  April 22.                                                   2024, for long. 9°28.1'E.
+                                                            Required: LAT and date.
+309b. At long. 157°18.4'W the LMT is 1931 on June 29.
+Required: (1) ZT and date, (2) UTC and date.                Answer: LAT 5h03m06s June 12.
+Answer: (1) ZT 2000 June 29, (2) UTC 0600 June 30.
+                                                            310b. At long. 77°15.5'W the LAT is 1500 on June 13, 2024.
+309c. At long. 99°35.7'W the daylight saving time is        Required: (1) ZT, (2) LMT.
+  21h29m45s on August 31.                                   Answer: (1) ZT 15h08m56s, (2) LMT 14h59m54s.
+

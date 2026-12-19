@@ -1,0 +1,54 @@
+274                                CALCULATIONS OF CELESTIAL NAVIGATION
+
+
+as shown in the following examples:
+Example 1: The navigator observes the Sun on the meridi-
+an, bearing south. The declination of the Sun is 10°00.0'N;
+the corrected sextant altitude (Ho) is 60°00.0'. (See Figure
+716c)
+Required: The latitude.
+
+Solution: L = z + d
+                 90° 00.0'
+            Ho 60° 00.0'
+              z 30° 00.0'
+              d 10° 00.0'N
+              L 40° 00.0'N
+
+                                                                        Figure 716d. Meridian altitude diagram.
+
+
+
+
+         Figure 716c. Meridian altitude diagram.
+                                                                        Figure 716e. Meridian altitude diagram.
+Example 2: The navigator observes the Sun on the meridi-
+an, bearing south. The declination of the Sun is 10°00.0'S;    Example 4: The navigator observes the Sun on the meridi-
+the corrected sextant altitude (Ho) is 65°00.0'. (See Figure   an, bearing north. The declination of the Sun is 23°00.0'N;
+716d)                                                          the corrected sextant altitude (Ho) is 72°00.0'. (See Figure
+Required: The latitude.                                        716f)
+                                                               Required: The latitude.
+Solution: L = z - d
+                  90° 00.0'                                    Solution: L = z - d
+            Ho 65° 00.0'                                                         90° 00.0'
+              z 25° 00.0'                                                  Ho 72° 00.0'
+              d 10° 00.0'S                                                   z 18° 00.0'
+                                                                             d 23° 00.0'N
+              L 15° 00.0'N
+                                                                             L 5° 00.0'N
+Example 3: The navigator observes the Sun on the meridi-
+                                                               Example 5: In the vicinity of the equator, the navigator ob-
+an, bearing north. The declination of the Sun is 20°00.0'S;
+                                                               serves the Sun on the meridian, bearing north. The
+the corrected sextant altitude (Ho) is 60°00.0'. (See Figure
+                                                               declination of the Sun is 22°05.0'N; the corrected sextant
+716e)
+                                                               altitude (Ho) is 67°45.0'. (See Figure 716g)
+Required: The latitude.                                        Required: The latitude.
+Solution: L = z + d                                            Solution: L = z - d
+                 90° 00.0'                                                       90° 00.0'
+            Ho 60° 00.0'                                                   Ho 67° 45.0'
+              z 30° 00.0'                                                    z 22° 15.0'
+              d 20° 00.0'S                                                   d 22° 05.0'N
+              L 50° 00.0'S                                                   L 0° 10.0'S
+

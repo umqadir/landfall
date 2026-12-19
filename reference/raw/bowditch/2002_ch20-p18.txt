@@ -1,0 +1,41 @@
+312                                                   SIGHT REDUCTION
+
+
+
+
+                                                   Figure 2011. Time of LAN.
+
+
+for the time of LAN. From the Nautical Almanac,                    recorded just before the Sun’s reaching its maximum
+determine the Sun’s GHA at that time; this is your                 altitude. Note the time when the Sun is again at that
+longitude in the western hemisphere. In the eastern                altitude. Average the two times. Repeat this procedure
+hemisphere, subtract the Sun’s GHA from 360° to                    with two other altitudes recorded before LAN, each time
+determine longitude. For a quicker but less exact time,            presetting the sextant to those altitudes and recording the
+simply drop a perpendicular from the apex of the curve
+                                                                   corresponding times that the Sun, now on its descent,
+and read the time along the time scale.
+     The second method of determining LAN is similar to            passes through those altitudes. Average these
+the first. Estimate the time of LAN as discussed above,            corresponding times. Take a final average among the
+Measure and record the Sun’s altitude as the Sun                   three averaged times; the result will be the time of
+approaches its maximum altitude. As the Sun begins to              meridian passage. Determine the vessel’s longitude by
+descend, set the sextant to correspond to the altitude             determining the Sun’s GHA at the exact time of LAN.
+
+                                               LATITUDE BY POLARIS
+
+2012. Latitude by Polaris                                          23.8' N, λ=37° 14.0' W, the observed altitude of Polaris (ho)
+                                                                   is 49° 31.6'. Find the vessel’s latitude.
+    Since Polaris is always within about 1° of the North                To solve this problem, use the equation:
+Pole, the altitude of Polaris, with a few minor corrections,
+equals the latitude of the observer. This relationship makes           Latitude = h o – 1° + A 0 + A 1 + A 2
+Polaris an extremely important navigational star in the
+northern hemisphere.                                               where ho is the sextant altitude (hs) corrected as in any other
+    The corrections are necessary because Polaris orbits in
+                                                                   star sight; 1° is a constant; and A0, A1, and A2 are
+a small circle around the pole. When Polaris is at the exact
+same altitude as the pole, the correction is zero. At two          correction factors from the Polaris tables found in the
+points in its orbit it is in a direct line with the observer and   Nautical Almanac. These three correction factors are
+the pole, either nearer than or beyond the pole. At these          always positive. One needs the following information to
+points the corrections are maximum. The following                  enter the tables: LHA of Aries, DR latitude, and the month
+example illustrates converting a Polaris sight to latitude.        of the year. Therefore:
+    At 23-18-56 GMT, on April 21, 1994, at DR Lat. 50°                  Enter the Polaris table with the calculated LHA of Aries
+

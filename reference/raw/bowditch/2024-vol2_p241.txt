@@ -1,0 +1,62 @@
+                                      TIME MEASUREMENTS AND CONVERSIONS                                                      227
+
+time (GAT). The LAT at one meridian differs from that at           angle to time units, and adding or subtracting 12 hours. If
+any other by the difference in longitude of the two places,        LAT is required, but not GAT, conversion of arc to time
+the place to the eastward having the later time, and conver-       should be made from LHA, rather than GHA, to avoid the
+sion is the same as converting LMT at one place to LMT at          need for conversion of longitude to time units. Equation of
+another.                                                           time can be found by subtracting mean time from apparent
+     Use of the apparent sun as a celestial reference point        time at the same meridian. This method of finding apparent
+for time results in time of nonconstant rate for at least three    time and equation of time is the only one available with the
+reasons. First, revolution of the Earth in its orbit is not con-   Air Almanac, which does not tabulate equation of time.
+stant. Second, motion of the apparent sun is along the                  The navigator has little or no use for apparent time, as
+ecliptic, which is tilted with respect to the celestial equator,   such. However, it can be used for finding the time of local
+along which time is measured. Third, rotation of the Earth         apparent noon (LAN), when the apparent sun is on the ce-
+on its axis is not constant. The effect due by this third cause    lestial meridian.
+is extremely small.                                                     The mean sun averages out the irregularities in time
+     For the various forms of mean time, the apparent sun is       due to the variations of the speed of revolution of the Earth
+replaced by a fictitious mean sun conceived as moving              in its orbit and the fact that the apparent sun moves in the
+eastward along the celestial equator, at a uniform speed           ecliptic while hour angle is measured along the celestial
+equal to the average speed of the apparent sun along the           equator. It does not eliminate the error due to slight varia-
+ecliptic, thus providing a nearly uniform measure of time          tions in the rotational speed of the Earth. When a correction
+equal to the approximate average apparent time. At any mo-         for the accumulated error from this source is applied to
+ment the accumulated difference between LAT and LMT is             mean time, ephemeris time results. This time is of interest
+indicated by the equation of time (Eq. T), which reaches a         to astronomers, but is not used directly by the navigator.
+maximum value of about 16.4m in November. This quantity
+is tabulated at 12-hour intervals at the bottom of the right-      311. Sidereal Time
+hand daily page of the Nautical Almanac. In the United
+States, the sign is considered positive (+) if the time of Sun's        The sidereal day begins when the first point of Aries
+Meridian Passage (Mer. Pas.) is earlier than 1200, and neg-        is over the upper branch of the meridian, and extends
+ative (-) if later than 1200. If the "Mer. Pass." is given as      through 24 hours of sidereal time. The Sun is at the first
+1200 (as on June 11-13, 2024), the sign is positive if the         point of Aries at the time of the vernal equinox, about
+GHA at UTC 1200 is between 0° and 1 °, and negative if it          March 21. However, since the solar day begins, when the
+is greater than 359°. The sign is correct for conversion of        Sun is over the lower branch of the meridian, apparent solar
+UTC to GAT. In Great Britain, this convention is reversed.         and sidereal times differ by 12 hours at the vernal equinox.
+A highlighted column is used to indicate a change of sign          Each month thereafter, sidereal time gains about two hours
+between consecutive entries, as shown between 00h and 12h          on solar time. By the time of the summer solstice, about
+on June 13, when the sign changes from positive to                 June 21, sidereal time is 18 hours ahead or six hours behind
+negative.                                                          solar time. By the time of the autumnal equinox, about Sep-
+                                                                   tember 23, the two times are together, and by the time of the
+Example 1: Find the LAT and date at ZT 15h10m40s on                winter solstice, about December 22, the sidereal time is six
+May 31, 2024, for long. 73°18.4'W.                                 hours ahead of solar time. There need be no confusion of
+Required: LAT and date.                                            the date, for there is no sidereal date.
+                                                                        A navigator very seldom uses sidereal time.
+Solution:
+         ZT 15h10m40s May 31                                       312. Time and Hour Angle
+         ZD +(+5)
+                                                                        As mentioned earlier, hour angle is a measure of how
+       GMT 20h10m40s May 31
+                                                                   far east or west of a meridian a celestial object appears. If
+       Eq. T +    2m14s                                            the local meridian is used, this measure is called a local
+        GAT 20 12m54s May 31
+                h
+                                                                   hour angle (LHA). If the Greenwich meridian is used,
+           λ - 4h53m14sW                                           then it is called a Greenwich hour angle (GHA). Hour an-
+        LAT 15h19m40s May 31                                       gles are often expressed in arc units, between 0° and 360°.
+                                                                   The hour angle is zero for an object crossing the meridian,
+     In conversion from apparent to mean time, a second            and increases as the object moves west of the meridian (set-
+solution may be needed if the equation of time is large and        ting). In other words, an object transiting the meridian has
+changing rapidly, using the GAT for entering the almanac           an hour angle of 0°. Shortly after transit, its hour angle
+for the first solution, and using the UTC from this solution       would be 1°, shortly before transit it would be 359°.
+as the almanac entry value for the second solution.                     Sidereal time is the hour angle of the vernal equinox,
+     Apparent time can also be found by converting hour            but it is usually expressed in time units. Solar time at a spe-
+

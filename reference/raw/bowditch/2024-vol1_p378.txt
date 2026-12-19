@@ -1,0 +1,54 @@
+366                                                 SIGHT REDUCTION
+
+
+      From the diagram:                                          Solution: L = z - d
+                                                                                   90° 00.0'
+               QZ = QM + MZ, or
+                                                                             Ho 65° 00.0'
+                L=d+z
+                                                                               z 25° 00.0'
+      With attention to the direction of the GP and the name                   d 10° 00.0'S
+of the declination, the above equation may be considered                       L 15° 00.0'N
+general for any position of the body at upper transit, as M,
+M', M".
+      When the body is below the pole, as at M''' —that is, at
+its lower transit— the same formula may be used by substi-
+tuting 180° - d for d. Another solution is given in this case
+by observing that:
+             NPn = PnM''' + NM''', or
+               L=p+h
+     By drawing that half of the diagram on the plane of the
+celestial meridian containing the zenith, the proper combi-
+nation of zenith distance and declination is made obvious,
+as shown in the following examples:
+Example 1: The navigator observes the Sun on the merid-
+ian, bearing south. The declination of the Sun is 10°00.0'N;
+the corrected sextant altitude (Ho) is 60°00.0'. (See Figure             Figure 2012d. Meridian altitude diagram.
+2012c)
+                                                                 Example 3: The navigator observes the Sun on the merid-
+Required: The latitude.
+                                                                 ian, bearing north. The declination of the Sun is 20°00.0'S;
+                                                                 the corrected sextant altitude (Ho) is 60°00.0'. (See Figure
+Solution: L = z + d
+                                                                 2012e)
+                 90° 00.0'
+                                                                 Required: The latitude.
+            Ho 60° 00.0'
+              z 30° 00.0'                                        Solution: L = z + d
+              d 10° 00.0'N                                                        90° 00.0'
+              L 40° 00.0'N                                                   Ho 60° 00.0'
+                                                                               z 30° 00.0'
+                                                                               d 20° 00.0'S
+                                                                               L 50° 00.0'S
+
+
+
+
+         Figure 2012c. Meridian altitude diagram.
+                                                                         Figure 2012e. Meridian altitude diagram.
+Example 2: The navigator observes the Sun on the merid-
+ian, bearing south. The declination of the Sun is 10°00.0'S;     Example 4: The navigator observes the Sun on the merid-
+the corrected sextant altitude (Ho) is 65°00.0'. (See Figure     ian, bearing north. The declination of the Sun is 23°00.0'N;
+2012d)                                                           the corrected sextant altitude (Ho) is 72°00.0'. (See Figure
+Required: The latitude.                                          2012f)
+

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpha Ophiuchi</name>
+  <!-- Q130152 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 397ms [397] -->
+    <oid>2715185</oid>
+    <oname>* alf Oph</oname>
+    <otype>**</otype>
+    <jpos>17:34:56.06 +12:33:36.1</jpos>
+    <jradeg>263.73362272</jradeg>
+    <jdedeg>12.560037392</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>7.66</errRAmas><errDEmas>7.04</errDEmas>
+    <pm>
+      <v>246.52</v><e>1.18</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>154.0</pa>
+      <pmRA>108.07</pmRA><epmRA>0.80</epmRA>
+      <pmDE>-221.57</pmDE><epmDE>0.87</epmDE>
+    </pm>
+    <plx><v>67.13</v><e>1.06</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>11.70</v><e>1</e><q>B</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A5IVnn</spType><spNum>0.0000FA00.0028.0000010100000000</spNum>
+    <alias>1E 1732.6+1200</alias>
+    <alias>1RXS J173456.3+123344</alias>
+    <alias>2E 1732.6+1235</alias>
+    <alias>2E 3921</alias>
+    <alias>2MASS J17345606+1233361</alias>
+    <alias>* 55 Oph</alias>
+    <alias>AG+12 1827</alias>
+    <alias>* alf Oph</alias>
+    <alias>* alf Oph A</alias>
+    <alias>* alf Oph B</alias>
+    <alias>ASCC 965558</alias>
+    <alias>BD+12 3252</alias>
+    <alias>CCDM J17349+1234A</alias>
+    <alias>CNS5 4331</alias>
+    <alias>CSV 101662</alias>
+    <alias>CSV 101982</alias>
+    <alias>FK5 656</alias>
+    <alias>Gaia DR3 4493746564376875520</alias>
+    <alias>GAT 1321</alias>
+    <alias>GC 23837</alias>
+    <alias>GCRV 10159</alias>
+    <alias>GEN# +1.00159561</alias>
+    <alias>GJ 681</alias>
+    <alias>[GS83] 83</alias>
+    <alias>HD 159561</alias>
+    <alias>HIC 86032</alias>
+    <alias>HIP 86032</alias>
+    <alias>HR 6556</alias>
+    <alias>IRAS 17326+1235</alias>
+    <alias>IRC +10331</alias>
+    <alias>JP11 2871</alias>
+    <alias>LSPM J1734+1233</alias>
+    <alias>LTT 15218</alias>
+    <alias>** MCY 4</alias>
+    <alias>N30 3915</alias>
+    <alias>NAME Rasalhague</alias>
+    <alias>NLTT 45084</alias>
+    <alias>NSV 9189</alias>
+    <alias>PLX 4000</alias>
+    <alias>PLX 4000.00</alias>
+    <alias>PMC 90-93 465</alias>
+    <alias>PPM 133563</alias>
+    <alias>ROT 2468</alias>
+    <alias>SAO 102932</alias>
+    <alias>SKY# 31749</alias>
+    <alias>SRS 30656</alias>
+    <alias>TD1 20664</alias>
+    <alias>TIC 289643770</alias>
+    <alias>TYC 1000-2508-1</alias>
+    <alias>UBV 14978</alias>
+    <alias>UBV M 22280</alias>
+    <alias>USNO-B1.0 1025-00347133</alias>
+    <alias>uvby98 100159561</alias>
+    <alias>WDS J17349+1234AB</alias>
+    <alias>WEB 14516</alias>
+    <alias>WISE J173456.17+123330.2</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:38:48z)==== -->

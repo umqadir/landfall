@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Beta Carinae</name>
+  <!-- Q130065 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 334ms [334] -->
+    <oid>3192543</oid>
+    <oname>* bet Car</oname>
+    <otype>PM*</otype>
+    <jpos>09:13:11.97 -69:43:01.9</jpos>
+    <jradeg>138.299906083</jradeg>
+    <jdedeg>-69.717207597</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.23</errRAmas><errDEmas>0.97</errDEmas>
+    <pm>
+      <v>190.66</v><e>0.18</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>304.85</pa>
+      <pmRA>-156.47</pmRA><epmRA>0.11</epmRA>
+      <pmDE>108.95</pmDE><epmDE>0.14</epmDE>
+    </pm>
+    <plx><v>28.82</v><e>0.11</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-5.10</v><e>2.3</e><q>C</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A1III-</spType><spNum>0.0000D200.0020.0000000000000000</spNum>
+    <alias>2MASS J09131197-6943017</alias>
+    <alias>* bet Car</alias>
+    <alias>CD-69 600</alias>
+    <alias>CEL 3237</alias>
+    <alias>CPC 21.1 1479</alias>
+    <alias>CPD-69 1023</alias>
+    <alias>FK5 348</alias>
+    <alias>GC 12764</alias>
+    <alias>GCRV 6042</alias>
+    <alias>GEN# +1.00080007</alias>
+    <alias>GJ 339.2</alias>
+    <alias>GJ 9292</alias>
+    <alias>HD 80007</alias>
+    <alias>HIC 45238</alias>
+    <alias>HIP 45238</alias>
+    <alias>HR 3685</alias>
+    <alias>IRAS 09126-6930</alias>
+    <alias>JP11 1790</alias>
+    <alias>N30 2196</alias>
+    <alias>NAME Miaplacidus</alias>
+    <alias>NLTT 21307</alias>
+    <alias>PLX 2213</alias>
+    <alias>PLX 2213.00</alias>
+    <alias>PPM 357200</alias>
+    <alias>ROT 1459</alias>
+    <alias>SAO 250495</alias>
+    <alias>SKY# 17778</alias>
+    <alias>TD1 13760</alias>
+    <alias>TIC 290374453</alias>
+    <alias>TYC 9200-2603-1</alias>
+    <alias>UBV 8872</alias>
+    <alias>UBV M 15259</alias>
+    <alias>uvby98 100080007</alias>
+    <alias>WEB 8622</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:36:30z)==== -->

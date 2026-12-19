@@ -1,0 +1,9 @@
+Astronomy Engine (C#), vendored unmodified.
+Upstream: https://github.com/cosinekitty/astronomy
+Commit:   865d3da7d8112bbc7911238052c6af4aaf877181 (master on 2026-11-23)
+Fetched:  2026-11-23 from https://raw.githubusercontent.com/cosinekitty/astronomy/master/source/csharp/astronomy.cs
+          (byte-identical to the same path at the commit above)
+License:  MIT, LICENSE.txt (upstream LICENSE at the same commit)
+
+sha256  07fcf7042afdf06a8d149ea8ab3d86daebae358448dc2dfe9d7c45e6ab55773a  astronomy.cs
+sha256  a76df666a7db8a06f599d08e07c3ff74c4b250b50b49c43353af2bd5bb34604e  LICENSE.txt

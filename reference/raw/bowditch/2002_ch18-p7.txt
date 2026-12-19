@@ -1,0 +1,64 @@
+                                                              TIME                                                    281
+
+revolves around the Sun, and since the direction of the           Time is customarily expressed in time units. Sidereal time is
+Earth’s rotation and revolution are the same, it completes a      measured from the upper branch of the celestial meridian, like
+rotation with respect to the stars in less time (about 3m56.6s    hour angle, but solar time is measured from the lower branch.
+of mean solar units) than with respect to the Sun, and during     Thus, LMT = LHA mean Sun plus or minus 180°, LAT =
+one revolution about the Sun (1 year) it makes one complete       LHA apparent Sun plus or minus 180°, and LST = LHA Aries.
+rotation more with respect to the stars than with the Sun.             As with time, local hour angle (LHA) at two places
+This accounts for the daily shift of the stars nearly 1°          differs by their difference in longitude, and LHA at
+westward each night. Hence, sidereal days are shorter than        longitude 0° is called Greenwich hour angle (GHA). In
+solar days, and its hours, minutes, and seconds are               addition, it is often convenient to express hour angle in
+correspondingly shorter. Because of nutation, sidereal time       terms of the shorter arc between the local meridian and the
+is not quite constant in rate. Time based upon the average        body. This is similar to measurement of longitude from the
+rate is called mean sidereal time, when it is to be distin-       Greenwich meridian. Local hour angle measured in this
+guished from the slightly irregular sidereal time. The ratio      way is called meridian angle (t), which is labeled east or
+of mean solar time units to mean sidereal time units is
+                                                                  west, like longitude, to indicate the direction of
+1:1.00273791.
+                                                                  measurement. A westerly meridian angle is numerically
+     A navigator very seldom uses sidereal time.
+                                                                  equal to LHA, while an easterly meridian angle is equal to
+Astronomers use it to regulate mean time because its
+                                                                  360° – LHA. LHA = t (W), and LHA = 360° – t (E).
+celestial reference point remains almost fixed in relation to
+                                                                  Meridian angle is used in the solution of the navigational
+the stars.
+                                                                  triangle.
+1811. Time And Hour Angle
+                                                                  Example: Find LHA and t of the Sun at GMT 3h24m16s on
+     Both time and hour angle are a measure of the phase of       June 1, 1975, for long. 118°48.2' W.
+rotation of the Earth, since both indicate the angular            Solution:
+distance of a celestial reference point west of a terrestrial     GMT                  3h24m16s      June 1
+reference meridian. Hour angle, however, applies to any           3h                   225°35.7'
+point on the celestial sphere. Time might be used in this         24m16s                 6°04.0'
+respect, but only the apparent Sun, mean Sun, the first point     GHA                  231°39.7'
+of Aries, and occasionally the Moon, are commonly used.           λ                 118°48.2' W
+     Hour angles are usually expressed in arc units, and are      LHA                  112°51.5'
+measured from the upper branch of the celestial meridian.         t                 112°51.5' W
+
+                               RADIO DISSEMINATION OF TIME SIGNALS
+
+1812. Dissemination Systems                                       as received are more than adequate for ordinary needs.
+                                                                  However, many systems exist for the more exacting
+     Of the many systems for time and frequency dissemi-          scientific requirements.
+nation, the majority employ some type of radio
+transmission, either in dedicated time and frequency              1813. Characteristic Elements of Dissemination
+emissions or established systems such as radionavigation          Systems
+systems. The most accurate means of time and frequency
+dissemination today is by the mutual exchange of time                  A number of common elements characterize most
+signals through communication (commonly called Two-               time and frequency dissemination systems. Among the
+Way) and by the mutual observation of navigation satellites       more important elements are accuracy, ambiguity, repeat-
+(commonly called Common View).                                    ability, coverage, availability of time signal, reliability,
+     Radio time signals can be used either to perform a           ease of use, cost to the user, and the number of users
+clock’s function or to set clocks. When using a radio wave        served. No single system incorporates all desired charac-
+instead of a clock, however, new considerations evolve.           teristics. The relative importance of these characteristics
+One is the delay time of approximately 3 microseconds per         will vary from one user to the next, and the solution for
+kilometer it takes the radio wave to propagate and arrive at      one user may not be satisfactory to another. These
+the reception point. Thus, a user 1,000 kilometers from a         common elements are discussed in the following
+transmitter receives the time signal about 3 milliseconds         examination of a hypothetical radio signal.
+later than the on-time transmitter signal. If time is needed to        Consider a very simple system consisting of an
+better than 3 milliseconds, a correction must be made for         unmodulated 10-kHz signal as shown in Figure 1813. This
+the time it takes the signal to pass through the receiver.        signal, leaving the transmitter at 0000 UTC, will reach the
+     In most cases standard time and frequency emissions          receiver at a later time equivalent to the propagation
+

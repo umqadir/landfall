@@ -1,0 +1,47 @@
+# tesseract OCR of pdftoppm -r 300 render of 2024_vol1.pdf page 376; values in fixtures verified by eye against the image
+364 SIGHT REDUCTION
+GP. " GP. |
+52°W @2 sit 50°W 12156: iad
+en 77. ~ SF ; 1 a j22°
+5
+) |
+30/-
+oa! RU gas
+Ro 0 ce Pammal® of Minype |
+ZA ww Bes 3a FO | ‘0 a Uy, Oey {
+ew # e “we olZ
+< | “2
+Se eZ. =
+§ 428 E
+=. ig
+2 Ve VE |
+=s8 Zo a |
+— f —3 S39 20 4224 R. Fix |
+fst peor = 1224 pep ks
+outer clean o.=, , 50° 21.1° W |
+=. a
+B So z
+i < 5 = c
+Zz Y SS KL |
+Zw 8 SS o0Z
+“ase % ~~ NS a fen oe 20°
+yy Y © Wo! )
+Win7 | Pods 4 |
+Figure 2011. Plotting high-altitude observations.
+May 31 GHA Declination Ho Z
+1515035 49° 22.0' N22°02.6' 88°09.2' = 1° 50.8'
+GPL 22° 02.6'N
+GPA 49° 22.0'W
+Radius 110.8nm
+May 31 GHA Declination Ho Z
+15'24™ 138 51° 36.5' N22°02.6' 87° 42.8' = 2° 17.2'
+GPL 22° 02.6'N
+GPA 51° 36.5'W
+Radius 137.2nm
+Table 2011. Example Solution.
+tude at which the curvature becomes excessive. However, a safe Within perhaps three degrees of the zenith, the curva-
+general rule, if one is needed, is to use the DR position or EP as_ _ ture of the circle of position becomes so great that even for
+the assumed position, and interpolate for azimuth angle, for all al- a short distance a straight line is not an adequate represen-
+titudes greater than 70°. The purpose of this is not primarily to _ tation of the circle. At these altitudes, it is good practice to
+decrease the altitude intercept, as sometimes suggested, buttode- _ plot the line of position as a circle. This is done by using the
+crease the length of the line of position. geographical position (GP) of the celestial body as the cen-

@@ -1,0 +1,70 @@
+220                                  TIME MEASUREMENTS AND CONVERSIONS
+
+
+every kind of solar time has its zero or starting point at mid-   25 is the same as 11h51m11s + 24h00m00s = 35h51m11s on
+night, when the celestial reference point is directly over the    July 24.
+lower branch of the terrestrial reference meridian. For ex-
+ample, the lower branch of the Prime Meridian is the                   Date is sometimes expressed as an additional unit of
+International Date Line. The sidereal day begins at sidereal
+                                                                  the time sequence. Thus, 21h14m18s on July 24 might be
+noon, when the first point of Aries is over the upper branch
+of the reference meridian. There is no sidereal date.             stated 24d2lh14m18s. This system is of particular value
+                                                                  when an interval of several days is to be added or
+302. Expressing Time                                              subtracted.
+
+                                                                  Example 2: What is the time and date 9d16h35m04s before
+                                                             h
+     Time is customarily expressed in time units, from 0
+                                                                  5h11m33s on September 15?
+through 24h. To the nearest 1m it is generally stated by nav-
+igators in a four-digit unit without punctuation. Thus, 0000      Solution:
+is midnight at the start of the day. One minute later the time
+                                                                      15d05h11m33s
+is 0001. Half an hour after the start of the day the time is
+0030, at one hour the time is 0100, at one hour and four             - 9d16h35m04s
+minutes it is 0104, at 19 minutes after noon (solar time) it is       5d12h36m29s or 12h36m29s Sept. 5
+1219, at four hours and 23 minutes after (solar) noon it is
+1623, etc. The term “hours” is sometimes used with the                By this method the month and day, if of significance,
+four-digit system to indicate that the number refers to the       are recorded separately, or they, too, can be added to the
+time or “hour” of the day. However, in those few occasions        sequence.
+when any reasonable doubt may exist as to whether time is
+indicated, the fact can better be indicated in another way.       Example 3: What is the time and date 3 years, 6 months,
+Thus, the expression “1600 hours” to indicate “1600” or           25 days, 12 hours, 19 minutes, and 44 seconds after
+“16 hours” is not strictly correct, and is better avoided.        7h52m24s on November 14, 2019?
+Watch time (WT), indicated by a watch or clock having a
+12-hour dial, and chronometer time (C) are expressed on           Solution:
+a 12-hour basis, with designations AM (ante meridian) and             2019y11m14d07h52m24s
+PM (post meridian), as in ordinary civil life ashore.
+                                                                     +    3y06m25d12h19m44s
+     In contrast, a time interval is expressed as hours and
+minutes, as 5h26m. When either the time of day or a time in-          2023y06m08d20h12m08s or 20h12m08s on June 8, 2023
+terval is given to seconds, this same form is used, as
+                                                                       Since a month may contain a variable number of days,
+21h15m18s. The kind of time may be indicated, usually by
+                                                                  both the months and days should be solved together. Thus,
+abbreviation.
+                                                                  in the example above, the answer would be 17 months, 39
+     When a time interval is to be added to or subtracted         days. If 12 months are converted to one year, this becomes
+from a time, the solution can be arranged conveniently in         five months, 39 days. Since the fifth month is May, this
+tabular form.                                                     might be stated as May 39. Since there are 31 days in May,
+Example 1: What is the time and date 14h36m53s after              this is 39 - 31 = 8 days into the next month, or June 8.
+21h14m18s on July 24?
+                                                                       A simpler method of determining the number of
+                                                                  elapsed days between any two dates is to use the Julian day
+Solutions:
+                                                                  of each date, if the information is available. This also elim-
+      21h14m18s July 24                                           inates possible error due to change of calendar if long
+      + 14h36m53s                                                 intervals are involved. The Julian day is the consecutive
+      35h51m11s July 24                                           number of the day starting at 1200 on January 1, 4713 BC.
+                                                                  Julian day is listed in the Astronomical Almanac.
+  = 11h51m11s July 25
+                                                                  303. Time and Longitude Arc
+     The fact that the sum of hours exceeds 24 is an indica-
+tion that the date increases by one. Similarly, in subtracting
+                                                                       The time of day is an indication of the interval since the
+an interval, the date is one day earlier if 24h must be added     day began. One day represents one complete rotation of
+to the time before the subtraction can be made. That is,          360° of the Earth with respect to a selected celestial point.
+since 2400 of one day is 0000 of the following day, one           Each day is divided into 24 hours of 60 minutes, each min-
+might say that 2700 on one day is 2700 - 2400 = 0300 on           ute having 60 seconds. Thus, each day has 24 x 60 = 1,440
+the following day. In the example above, 11h51m11s on July        minutes or 1,440 x 60 = 86,400 seconds. This is time re-
+

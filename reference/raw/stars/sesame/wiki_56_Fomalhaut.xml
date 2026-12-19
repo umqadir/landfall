@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Fomalhaut</name>
+  <!-- Q130176 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>1235748</oid>
+    <oname>* alf PsA</oname>
+    <otype>PM*</otype>
+    <jpos>22:57:39.04 -29:37:20.0</jpos>
+    <jradeg>344.412692721</jradeg>
+    <jdedeg>-29.622237033</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>4.39</errRAmas><errDEmas>3.08</errDEmas>
+    <pm>
+      <v>367.86</v><e>0.61</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>116.6</pa>
+      <pmRA>328.95</pmRA><epmRA>0.35</epmRA>
+      <pmDE>-164.67</pmDE><epmDE>0.50</epmDE>
+    </pm>
+    <plx><v>129.81</v><e>0.47</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>6.50</v><e>0.5</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A4V</spType><spNum>0.0000F000.0030.0000000000000000</spNum>
+    <alias>* 24 PsA</alias>
+    <alias>2MASS J22573901-2937193</alias>
+    <alias>* 79 Aqr</alias>
+    <alias>8pc 130.08</alias>
+    <alias>* alf PsA</alias>
+    <alias>CD-30 19370</alias>
+    <alias>CEL 5549</alias>
+    <alias>CNS5 5665</alias>
+    <alias>CPC 17 12409</alias>
+    <alias>CPD-30 6685</alias>
+    <alias>[DML87] 545</alias>
+    <alias>FK5 867</alias>
+    <alias>GC 32000</alias>
+    <alias>GCRV 14409</alias>
+    <alias>GEN# +1.00216956</alias>
+    <alias>GJ 881</alias>
+    <alias>GJ 881.0</alias>
+    <alias>H-ATLAS J225739.6-293730</alias>
+    <alias>HD 216956</alias>
+    <alias>HIC 113368</alias>
+    <alias>HIP 113368</alias>
+    <alias>HR 8728</alias>
+    <alias>IRAS 22549-2953</alias>
+    <alias>IRC -30458</alias>
+    <alias>JCMTSE J225739.4-293726</alias>
+    <alias>JCMTSF J225738.9-293714</alias>
+    <alias>JP11 3556</alias>
+    <alias>LTT 9292</alias>
+    <alias>** MAM 1A</alias>
+    <alias>N30 5050</alias>
+    <alias>NAME Fomalhaut</alias>
+    <alias>NLTT 55380</alias>
+    <alias>NSV 14372</alias>
+    <alias>PLX 5565</alias>
+    <alias>PLX 5565.00</alias>
+    <alias>PMC 90-93 611</alias>
+    <alias>PPM 274426</alias>
+    <alias>[PS72] 89</alias>
+    <alias>RAFGL 2995</alias>
+    <alias>ROT 3340</alias>
+    <alias>SAO 191524</alias>
+    <alias>** SHY 106A</alias>
+    <alias>SKY# 43608</alias>
+    <alias>SRS 30867</alias>
+    <alias>TD1 29476</alias>
+    <alias>TIC 47552789</alias>
+    <alias>TYC 6977-1267-1</alias>
+    <alias>UBV 19672</alias>
+    <alias>UBV M 26732</alias>
+    <alias>uvby98 100216956</alias>
+    <alias>WDS J22577-2937A</alias>
+    <alias>WEB 20167</alias>
+    <alias>Zkh 345</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:39:55z)==== -->

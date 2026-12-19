@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Menkar</name>
+  <!-- Q130006 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 273ms [273] -->
+    <oid>622399</oid>
+    <oname>* alf Cet</oname>
+    <otype>LP?</otype>
+    <jpos>03:02:16.77 +04:05:23.0</jpos>
+    <jradeg>45.569887803</jradeg>
+    <jdedeg>4.089738772</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>4.48</errRAmas><errDEmas>3.17</errDEmas>
+    <pm>
+      <v>77.55</v><e>0.62</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>187.7</pa>
+      <pmRA>-10.41</pmRA><epmRA>0.36</epmRA>
+      <pmDE>-76.85</pmDE><epmDE>0.51</epmDE>
+    </pm>
+    <plx><v>13.09</v><e>0.44</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-25.47</v><e>0.1</e><q>A</q><r>2023A&amp;A...676A.129H</r></Vel>
+    <spType>M1.5IIIa</spType><spNum>0.00026700.001E.0000000000000000</spNum>
+    <alias>2MASS J03021680+0405226</alias>
+    <alias>* 92 Cet</alias>
+    <alias>AG+03 346</alias>
+    <alias>* alf Cet</alias>
+    <alias>BD+03 419</alias>
+    <alias>[DS98] 38</alias>
+    <alias>EIC 47</alias>
+    <alias>FK5 107</alias>
+    <alias>GALAH 140710006601104</alias>
+    <alias>GC 3643</alias>
+    <alias>GCRV 1688</alias>
+    <alias>GEN# +1.00018884</alias>
+    <alias>GES J03021676+0405219</alias>
+    <alias>GSC 00058-01618</alias>
+    <alias>HD 18884</alias>
+    <alias>HIC 14135</alias>
+    <alias>HIP 14135</alias>
+    <alias>HR 911</alias>
+    <alias>IRAS 02596+0353</alias>
+    <alias>IRAS 02597+0354</alias>
+    <alias>IRC +00038</alias>
+    <alias>JP11 737</alias>
+    <alias>N30 623</alias>
+    <alias>NAME Menkar</alias>
+    <alias>PLX 629</alias>
+    <alias>PLX 629.00</alias>
+    <alias>PMC 90-93 77</alias>
+    <alias>PPM 146172</alias>
+    <alias>RAFGL 419</alias>
+    <alias>SAO 110920</alias>
+    <alias>SKY# 4553</alias>
+    <alias>SRS 30107</alias>
+    <alias>TD1 1854</alias>
+    <alias>TIC 328228602</alias>
+    <alias>TYC 58-1618-1</alias>
+    <alias>UBV 2942</alias>
+    <alias>UBV M 9296</alias>
+    <alias>V* alf Cet</alias>
+    <alias>WEB 2779</alias>
+    <alias>YZ 3 860</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:34:41z)==== -->

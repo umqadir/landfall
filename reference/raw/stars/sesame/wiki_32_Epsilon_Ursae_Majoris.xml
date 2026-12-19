@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Epsilon Ursae Majoris</name>
+  <!-- Q130094 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 304ms [304] -->
+    <oid>530581</oid>
+    <oname>* eps UMa</oname>
+    <otype>a2*</otype>
+    <jpos>12:54:01.74 +55:57:35.3</jpos>
+    <jradeg>193.5072899675</jradeg>
+    <jdedeg>55.95982295694</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>0.16</errRAmas><errDEmas>0.15</errDEmas>
+    <pm>
+      <v>112.21</v><e>0.30</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>94.2</pa>
+      <pmRA>111.91</pmRA><epmRA>0.23</epmRA>
+      <pmDE>-8.24</pmDE><epmDE>0.19</epmDE>
+    </pm>
+    <plx><v>39.51</v><e>0.20</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-12.70</v><e>0.2</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A1III-IVpkB9</spType><spNum>0.0000D200.0024.0000000000010000</spNum>
+    <alias>2MASS J12540170+5557349</alias>
+    <alias>* 77 UMa</alias>
+    <alias>AAVSO 1249+56</alias>
+    <alias>AG+56 909</alias>
+    <alias>BD+56 1627</alias>
+    <alias>** BLM 2</alias>
+    <alias>CCDM J12540+5558AB</alias>
+    <alias>CEL 4168</alias>
+    <alias>CNS5 3183</alias>
+    <alias>CSV 101344</alias>
+    <alias>* eps UMa</alias>
+    <alias>FK5 483</alias>
+    <alias>Gaia DR3 1576683529448755328</alias>
+    <alias>GC 17518</alias>
+    <alias>GCRV 7722</alias>
+    <alias>GEN# +1.00112185</alias>
+    <alias>GSC 03845-01190</alias>
+    <alias>HD 112185</alias>
+    <alias>[HFE83] 911</alias>
+    <alias>HGAM 620</alias>
+    <alias>HIC 62956</alias>
+    <alias>HIP 62956</alias>
+    <alias>HR 4905</alias>
+    <alias>IRAS 12518+5613</alias>
+    <alias>IRC +60222</alias>
+    <alias>JP11 2330</alias>
+    <alias>N30 2976</alias>
+    <alias>NAME Alioth</alias>
+    <alias>PLX 2964</alias>
+    <alias>PLX 2964.00</alias>
+    <alias>PMC 90-93 342</alias>
+    <alias>PPM 33769</alias>
+    <alias>RAFGL 1584</alias>
+    <alias>Renson 32580</alias>
+    <alias>ROT 1909</alias>
+    <alias>SAO 28553</alias>
+    <alias>SKY# 23986</alias>
+    <alias>TD1 16542</alias>
+    <alias>TIC 150387644</alias>
+    <alias>TYC 3845-1190-1</alias>
+    <alias>UBV 11641</alias>
+    <alias>UBV M 18813</alias>
+    <alias>uvby98 100112185</alias>
+    <alias>V* eps UMa</alias>
+    <alias>WDS J12540+5558AB</alias>
+    <alias>WEB 11163</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:37:20z)==== -->

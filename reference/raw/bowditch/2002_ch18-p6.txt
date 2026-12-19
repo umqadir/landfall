@@ -1,0 +1,70 @@
+280                                                         TIME
+
+
+Solutions:                                                      with a 24-hour dial is used, the actual GMT should be
+                                                                determined.
+1.    GMT            12h00m00s             May 12
+      C                                                              To determine watch error compare the reading of the
+                     12h04m21s
+      CE                                                        watch with that of the chronometer at a selected moment.
+                     (F)4m21s
+                                                                This may also be at some selected GMT. Unless a watch is
+2.    GMT                                  May 18               graduated to 24 hours, its time is designated am before noon
+                     16h00m00s
+      C              04 04 25                                   and pm after noon.
+      CE                                                             Even though a watch is set to zone time approximately,
+                     (F)4m25s
+                                                                its error on GMT can be determined and used for timing
+3.    GMT                                                       observations. In this case the 12-hour ambiguity in GMT
+                     18d16h
+      GMT                                                       should be resolved, and a time diagram used to avoid error.
+                     12d12h
+      diff.                                                     This method requires additional work, and presents a
+                     06d04h = 6.2d
+      CE                                   1200 May 12          greater probability of error, without compensating
+                     (F)4m21s
+      CE                                   1600 May 18          advantages.
+                     (F)4m25s
+      diff.          4s (gained)                                     If a stopwatch is used for timing observations, it should
+      daily rate     0.6s (gain)                                be started at some convenient GMT, such as a whole 5m or
+                                                                10m. The time of each observation is then the GMT plus the
+4.    GMT            27d05h30m                                  watch time. Digital stopwatches and wristwatches are ideal
+      GMT            18d16h00m                                  for this purpose, as they can be set from a convenient GMT
+      diff.          08d13h30m (8.5d)                           and read immediately after the altitude is taken.
+      CE             (F)4m25s              1600 May 18
+      corr.          (+)0m05s              diff. × rate         1809. Local Mean Time
+      CE             (F)4m30s              0530 May 27
+                                                                     Local mean time (LMT), like zone time, uses the
+     Because GMT is on a 24-hour basis and                      mean Sun as the celestial reference point. It differs from
+chronometer time on a 12-hour basis, a 12-hour                  zone time in that the local meridian is used as the terrestrial
+ambiguity exists. This is ignored in finding chronometer        reference, rather than a zone meridian. Thus, the local mean
+error. However, if chronometer error is applied to              time at each meridian differs from every other meridian, the
+chronometer time to find GMT, a 12-hour error can               difference being equal to the difference of longitude
+result. This can be resolved by mentally applying the           expressed in time units. At each zone meridian, including
+zone description to local time to obtain approximate            0°, LMT and ZT are identical.
+GMT. A time diagram can be used for resolving doubt as               In navigation the principal use of LMT is in rising,
+to approximate GMT and Greenwich date. If the Sun for           setting, and twilight tables. The problem is usually one of
+the kind of time used (mean or apparent) is between the         converting the LMT taken from the table to ZT. At sea, the
+lower branches of two time meridians (as the standard           difference between the times is normally not more than
+meridian for local time, and the Greenwich meridian for         30m, and the conversion is made directly, without finding
+GMT), the date at the place farther east is one day later       GMT as an intermediate step. This is done by applying a
+than at the place farther west.                                 correction equal to the difference of longitude. If the
+                                                                observer is west of the time meridian, the correction is
+1808. Watch Time                                                added, and if east of it, the correction is subtracted. If
+                                                                Greenwich time is desired, it is found from ZT.
+     Watch time (WT) is usually an approximation of                  Where there is an irregular zone boundary, the longitude
+zone time, except that for timing celestial observations it     may differ by more than 7.5° (30m) from the time meridian.
+is easiest to set a comparing watch to GMT. If the watch             If LMT is to be corrected to daylight saving time, the
+has a second-setting hand, the watch can be set exactly to      difference in longitude between the local and time meridian
+ZT or GMT, and the time is so designated. If the watch is       can be used, or the ZT can first be found and then increased
+not set exactly to one of these times, the difference is        by one hour.
+known as watch error (WE), labeled fast (F) or slow (S)              Conversion of ZT (including GMT) to LMT is the
+to indicate whether the watch is ahead of or behind the         same as conversion in the opposite direction, except that the
+correct time.                                                   sign of difference of longitude is reversed. This problem is
+     If a watch is to be set exactly to ZT or GMT, set it to    not normally encountered in navigation.
+some whole minute slightly ahead of the correct time and
+stopped. When the set time arrives, start the watch and         1810. Sidereal Time
+check it for accuracy.
+     The GMT may be in error by 12h, but if the watch is            Sidereal time uses the first point of Aries (vernal
+graduated to 12 hours, this will not be reflected. If a watch   equinox) as the celestial reference point. Since the Earth
+

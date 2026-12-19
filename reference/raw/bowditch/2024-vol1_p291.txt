@@ -1,0 +1,60 @@
+                                               NAVIGATIONAL ASTRONOMY                                                        279
+
+                                                                   (1)Plot the positions of the planets, as shown. The values
+                                                                   used are those for GMT 0000 on July 9, as follows:
+                                                                                       RA                Dec.
+                                                                          Venus       119°              21.9°N
+                                                                          Mars        49.5°            17.4°N
+                                                                          Jupiter     68.4°            21.3°N
+                                                                          Saturn      351°              6.1°S
+
+                                                                   (2) Determine LHA Aries by means of the Nautical Alma-
+                                                                   nac, as follows:
+                                                                                    GMT    0817 July 9
+                                                                          08h GHA          47° 45.2'
+                                                                      m
+                                                                   17 Inc & Corr.           4° 15.7'
+                                                                             GHA   052° 00.9'
+                                                                               DRλ 57° 40.0'W
+                                                                             LHA          354° 20.9'
+                                                                   (3) Select the template for latitude 35°N (closest to a DR
+                                                                   latitude of 34°12.5'N). Place the template over the north
+Figure 1441b. Plotting a celestial body on the star base of Star   side of the star base. Rotate the arrow to 354.3°LHA    . It
+                           Finder.                                 is customary to list the bodies in order of increasing azi-
+                                                                   muth, as follows:
+template relative to the star base until the arrow on the
+celestial meridian (the north-south azimuth line) is over                 Capella         28°          052°
+LHA Aries on the star-based graduations. The small cross                  Jupiter         22°          080°
+at the origin of both families of curves now represents the               Aldebaran       23°          085°
+zenith of the observer. The approximate altitude and azi-                 Mars            35°          095°
+muth of the celestial bodies above the horizon can be read                Saturn          48°          182°
+directly from the star finder, using eye interpolation.                   Fomalhaut       25°          190°
+Polaris, a minor star, is not shown on the star base, but is              Altair          32°          258°
+considered to be at the north celestial pole (center peg). For            Vega            32°          298°
+more accurate results, the template can be lifted clear of the            Deneb           55°          300°
+center peg of the star base, and shifted along the celestial
+meridian until the latitude, on the altitude scale, is over the    Example 2: At the time and place of example 1, an uniden-
+pole. This refinement is not needed for normal use of the          tified star is observed through a break in the clouds. Its sex-
+device. It should not be used for a latitude differing more        tant altitude is 34°55.8', and its azimuth is 162°.
+than 5° from that for which the curves were drawn. If the          Required: Identify the star.
+altitude and azimuth of an identified body shown on the star            Solution: (Figure 1441d) Orient the template as in
+base are known, the template can be oriented by rotating it        example 1. By means of its altitude and azimuth, identify the
+until it is in correct position relative to that body.             star as Diphda.
+     Customarily, the star finder is used in either of two              If no body appears at the measured altitude and azi-
+ways:                                                              muth, place the red meridian angle-declination template
+     1. To make an advance list of celestial bodies avail-         over the altitude-azimuth template and read off, by inspec-
+          able for observation at a given time.                    tion, the declination and the right ascension (360°- SHA)
+     2. To identify an unknown celestial body which has            value of the body and from this, determine its SHA. Using
+          been observed.                                           the SHA and declination, enter the list of stars near the back
+Example 1: During morning twilight on July 9, 2024, the            of the Nautical Almanac, and identify the body. Note: A
+GMT 0817 DR position of a ship is Lat. 34°12.5'N, Long.            minor star may have two different names listed on opposite
+057°40.0'W.                                                        pages in the Nautical Almanac. Constellation names are
+                                                                   listed on the left-hand page while common names are on the
+Reguired: The approximate altitude (h) and azimuth (Zn) of
+                                                                   right-hand page. For example, a Ursae Minoris (constella-
+each first magnitude star, and any planets, between alti-
+                                                                   tion name) is Polaris (common name). If it is not found in
+tudes 15° and 75°.
+                                                                   this list, and no error has been made, one of the stars not
+Solution: (Figure 1441d)                                           listed in the almanac, or possibly the planet Mercury, has
+

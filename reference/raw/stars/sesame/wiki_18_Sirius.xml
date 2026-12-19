@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Sirius</name>
+  <!-- Q130039 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>8399845</oid>
+    <oname>* alf CMa</oname>
+    <otype>SB*</otype>
+    <jpos>06:45:08.91 -16:42:58.0</jpos>
+    <jradeg>101.287155333</jradeg>
+    <jdedeg>-16.716115861</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>11.70</errRAmas><errDEmas>10.90</errDEmas>
+    <pm>
+      <v>1339.41</v><e>1.82</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>204.1</pa>
+      <pmRA>-546.01</pmRA><epmRA>1.24</epmRA>
+      <pmDE>-1223.07</pmDE><epmDE>1.33</epmDE>
+    </pm>
+    <plx><v>379.21</v><e>1.58</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-5.50</v><e>0.4</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A0mA1Va</spType><spNum>0.0000C800.0000.0110000000000000</spNum>
+    <alias>2MASS J06450887-1642566</alias>
+    <alias>8pc 379.21A</alias>
+    <alias>* 9 CMa</alias>
+    <alias>ADS 5423 A</alias>
+    <alias>** AGC 1A</alias>
+    <alias>AKARI-FIS-V1 J0645085-164258</alias>
+    <alias>* alf CMa</alias>
+    <alias>* alf CMa A</alias>
+    <alias>BD-16 1591</alias>
+    <alias>BD-16 1591A</alias>
+    <alias>CCDM J06451-1643A</alias>
+    <alias>CEL 1368</alias>
+    <alias>Ci 20 396</alias>
+    <alias>CNS5 1676</alias>
+    <alias>CSI-16 1591 1</alias>
+    <alias>FK5 257</alias>
+    <alias>GAT 474</alias>
+    <alias>GC 8833</alias>
+    <alias>GCRV 4392</alias>
+    <alias>GEN# +1.00048915A</alias>
+    <alias>GJ 244 A</alias>
+    <alias>HD 48915</alias>
+    <alias>HD 48915A</alias>
+    <alias>HGAM 556</alias>
+    <alias>HIC 32349</alias>
+    <alias>HIP 32349</alias>
+    <alias>HR 2491</alias>
+    <alias>IDS 06408-1635 A</alias>
+    <alias>IRAS 06429-1639</alias>
+    <alias>IRAS S06429-1639</alias>
+    <alias>IRAS S06430-1639</alias>
+    <alias>IRC -20105</alias>
+    <alias>JP11 1425</alias>
+    <alias>LFT 486</alias>
+    <alias>LHS 219</alias>
+    <alias>LPM 243</alias>
+    <alias>LTT 2638</alias>
+    <alias>N30 1470</alias>
+    <alias>NAME Sirius</alias>
+    <alias>NAME Sirius A</alias>
+    <alias>NLTT 16953</alias>
+    <alias>NSV 17173</alias>
+    <alias>PLX 1577</alias>
+    <alias>PM 06430-1639A</alias>
+    <alias>PMC 90-93 186</alias>
+    <alias>PPM 217626</alias>
+    <alias>RAFGL 1007</alias>
+    <alias>Renson 13090</alias>
+    <alias>ROT 1088</alias>
+    <alias>SAO 151881</alias>
+    <alias>SBC7 288</alias>
+    <alias>SBC9 416</alias>
+    <alias>SKY# 11855</alias>
+    <alias>TD1 8027</alias>
+    <alias>TIC 322899250</alias>
+    <alias>TYC 5949-2777-1</alias>
+    <alias>UBV 6709</alias>
+    <alias>UBV M 12413</alias>
+    <alias>USNO 816</alias>
+    <alias>uvby98 100048915 A</alias>
+    <alias>WDS J06451-1643A</alias>
+    <alias>WEB 6525</alias>
+    <alias>Zkh 91</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:35:46z)==== -->

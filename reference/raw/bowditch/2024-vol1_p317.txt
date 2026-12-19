@@ -1,0 +1,59 @@
+                                          SEXTANT ALTITUDE CORRECTIONS                                                       305
+
+sights, are discussed elsewhere in this chapter, as are addi-     corrections, used when unusual accuracy is desired, are in-
+tional corrections for use when unusual accuracy is desired.      cluded in the same manner as those shown. Observations by
+                                                                  artificial horizon and by artificial-horizon sextant, and low-
+1620. Correcting Altitudes of the Planets                         altitude observations and back sights, are discussed else-
+                                                                  where in this chapter.
+    When Venus and Mars are observed by marine sextant
+using the visible horizon as reference, sextant altitudes are     1622. Low Altitudes
+normally corrected as shown in the following example:
+                                                                       Low altitudes are normally avoided because of large
+Example: On December 19, 2024, Venus is observed with             and variable refraction. But sometimes these are the only
+a marine sextant having no index error, from a height of eye      observations available. This is particularly true in polar re-
+of 28 feet. The hs is 44°21.3'.                                   gions, where the Sun may be the only celestial body avail-
+Required: Ho                                                      able, and may not reach an altitude of more than a few de-
+                                                                  grees over a considerable period. In lower latitudes the Sun
+Solution:                                                         may appear briefly just before sunset or just after sunrise.
+                    Venus                                         Low-altitude observations can supply useful information if
+               hs 44° 21.3'                                       additional corrections are applied. Reliable lines of position
+               IC      —                                          can generally be obtained from low-altitude observations,
+                D     -5.1'                                       but when conditions are abnormal, the errors introduced are
+               ha 44° 16.2'                                       generally larger than for higher altitudes, and the precau-
+             St-P     -1.0'                                       tions of Section 1605 should be particularly observed.
+            add’l    +0.1'                                             In correcting low-altitude observations, which for nor-
+              Ho 44° 15.3'                                        mal conditions can be defined as those less than 5°, first ap-
+     For Jupiter and Saturn, no additional correction is giv-     ply corrections from the first two groups of Section 1612 to
+en. Correction of observations of these bodies is the same        obtain apparent altitude (ha). Normally, this includes only
+as corrections of star observations (Section 1621). Work          index correction and dip. Then apply the remaining correc-
+forms are useful. The label St-P is used for the correction       tions, using apparent altitude when an altitude is needed for
+taken from the “Star-Planet” table on the inside front cover      entering correction tables. The corrections normally ap-
+of the Nautical Almanac. If additional corrections are to be      plied are mean refraction, air temperature, atmospheric
+used, for results of unusual accuracy or low altitudes, they      pressure, semidiameter (as applicable), and parallax (for the
+are included in the form in the same manner as those shown.       Sun and Moon).
+Observations by artificial horizon and by artificial-horizon           In practice, sextant altitudes are corrected in the usual
+sextant, and low-altitude observations and back sights are        manner, except that additional corrections are applied, and
+discussed elsewhere in this chapter.                              the process is divided into two parts. The use of apparent al-
+                                                                  titude for finding parallax introduces an error, but this is too
+1621. Correcting Altitudes of the Stars                           small (less than 0.1') for practical consideration. If the Nau-
+                                                                  tical Almanac is used, corrections for altitudes between the
+     Star observations by marine sextant, using the visible       horizon and 10° are given in a noncritical type table on al-
+horizon as reference, are normally corrected as shown in the      manac page A3. The correction for a negative altitude can
+following example:                                                be obtained by extrapolation without introducing a signifi-
+                                                                  cant error for values obtained at ship heights of eye. A com-
+Example: Miaplacidus is observed with a marine sextant            bined temperature-atmospheric pressure correction can be
+having an index error of 1.0 off the arc', from a height of eye   obtained from the table on almanac page A4. This table is
+of 50 feet. The hs is 27°54.0'.                                   intended for use without interpolation between columns.
+Required: Ho                                                      Separate corrections can be obtained from Tables 27 and
+                                                                  28, which provide interpolated values for greater accuracy.
+Solution:                                                         They also provide greater range of temperature and atmo-
+                    St                                            spheric pressure.
+               hs 27° 54.0'                                            To correct a low altitude of the Sun, apply index cor-
+               IC     +1.0'                                       rection and dip to sextant altitude to find apparent altitude.
+                D     -6.9'                                       Using this altitude as an entering value, find the following
+               ha 27° 48.1'                                       corrections and apply them to apparent altitude:
+             St-P     -1.8'                                            Sun correction (lower or upper limb), from page A3 of
+              Ho 27° 46.3'                                               the Nautical Almanac;
+                                                                       combined temperature-atmospheric pressure correction
+    Work forms for such problems are helpful. Additional                 (TB), from page A4 of the Nautical Almanac (separate
+

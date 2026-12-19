@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Capella</name>
+  <!-- Q130021 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 210ms [210] -->
+    <oid>284536</oid>
+    <oname>* alf Aur</oname>
+    <otype>SB*</otype>
+    <jpos>05:16:41.35 +45:59:52.7</jpos>
+    <jradeg>79.172327944</jradeg>
+    <jdedeg>45.99799147</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>4.75</errRAmas><errDEmas>2.47</errDEmas>
+    <pm>
+      <v>433.47</v><e>0.61</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>170.0</pa>
+      <pmRA>75.25</pmRA><epmRA>0.28</epmRA>
+      <pmDE>-426.89</pmDE><epmDE>0.54</epmDE>
+    </pm>
+    <plx><v>76.20</v><e>0.46</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>29.19</v><e>0.07</e><q>A</q><r>2004MNRAS.349.1069K</r></Vel>
+    <spType>G3III:</spType><spNum>0.0001AE00.8020.0000000000000000</spNum>
+    <alias>* 13 Aur</alias>
+    <alias>1E 051259+4556.7</alias>
+    <alias>1RXS J051642.2+460001</alias>
+    <alias>2E 0513.0+4556</alias>
+    <alias>2E 1239</alias>
+    <alias>2EUVE J0516+45.9</alias>
+    <alias>2MASS J05164138+4559525</alias>
+    <alias>2RE J051640+455955</alias>
+    <alias>2RE J0516+455</alias>
+    <alias>AAVSO 0509+45</alias>
+    <alias>ADS 3841 AP</alias>
+    <alias>AG+45 512</alias>
+    <alias>* alf Aur</alias>
+    <alias>** ANJ 1</alias>
+    <alias>ASCC 317037</alias>
+    <alias>BD+45 1077</alias>
+    <alias>CABS 51</alias>
+    <alias>CCABS 42</alias>
+    <alias>CCDM J05168+4559AP</alias>
+    <alias>CEL 586</alias>
+    <alias>Ci 20 321</alias>
+    <alias>CNS5 1318</alias>
+    <alias>CSI+45-05130</alias>
+    <alias>CSI+45 1077 1</alias>
+    <alias>CSV 100460</alias>
+    <alias>EUVE J0516+45.9</alias>
+    <alias>FK5 193</alias>
+    <alias>** FRH 1A</alias>
+    <alias>[FS2003] 0255</alias>
+    <alias>GC 6427</alias>
+    <alias>GCRV 3121</alias>
+    <alias>GEN# +1.00034029</alias>
+    <alias>GJ 194</alias>
+    <alias>GJ 194 A</alias>
+    <alias>GJ 194 B</alias>
+    <alias>H 0513+45</alias>
+    <alias>HD 34029</alias>
+    <alias>[HFE83] 366</alias>
+    <alias>HIC 24608</alias>
+    <alias>HIP 24608</alias>
+    <alias>HR 1708</alias>
+    <alias>IDS 05093+4554 AP</alias>
+    <alias>IRAS 05130+4556</alias>
+    <alias>IRC +50139</alias>
+    <alias>JP11 1010</alias>
+    <alias>LSPM J0516+4559</alias>
+    <alias>LTT 11619</alias>
+    <alias>N30 1121</alias>
+    <alias>NAME Capella</alias>
+    <alias>NLTT 14766</alias>
+    <alias>NSV 1897</alias>
+    <alias>PLX 1187</alias>
+    <alias>PMC 90-93 139</alias>
+    <alias>PMSC 05093+4553AB</alias>
+    <alias>PPM 47925</alias>
+    <alias>RAFGL 713</alias>
+    <alias>RE J051640+455929</alias>
+    <alias>RE J0516+455</alias>
+    <alias>RX J0516.7+4559</alias>
+    <alias>SAO 40186</alias>
+    <alias>SBC7 214</alias>
+    <alias>SBC9 306</alias>
+    <alias>SKY# 8333</alias>
+    <alias>SV* ZI 360</alias>
+    <alias>TD1 4244</alias>
+    <alias>TIC 368326352</alias>
+    <alias>TYC 3358-3141-1</alias>
+    <alias>UBV 5009</alias>
+    <alias>USNO-B1.0 1359-00140245</alias>
+    <alias>uvby98 100034029</alias>
+    <alias>VVO 236</alias>
+    <alias>WDS J05167+4600A</alias>
+    <alias>WDS J05167+4600Aa,Ab</alias>
+    <alias>WEB 4762</alias>
+    <alias>YPAC 23</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:35:05z)==== -->

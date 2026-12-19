@@ -1,0 +1,260 @@
+# Worked examples printed in The Nautical Almanac 2019: Sight Reduction Procedures (pp. 278-283) and, as expl15_table_reduction, the altitude-correction-table example in the Explanation (p. 259).
+# Source: https://archive.org/details/nautical-almanac_2019 ; reference/SOURCES.tsv rows na2019_p277 .. na2019_p283 and na2019_p259
+# Values exactly as printed (raised decimal point written as '.'); angles in degrees unless key or note says otherwise.
+# The Almanac defines A, B, C, D, E, G (no F). dL and dB are the printed (AE-BD)/(G cos BF) and (CD-BE)/G.
+# example_id	almanac_year	page	key	value_as_printed	note
+s5a_sun_gha_dec	2019	278	date_ut	2019-02-16 14h 47m 13s	input
+s5a_sun_gha_dec	2019	278	x	0.7869	interpolation factor, hours; printed 0h.7869
+s5a_sun_gha_dec	2019	278	GHA_0_14h	26 28.9	input from Almanac page 41; degrees minutes
+s5a_sun_gha_dec	2019	278	GHA_0_14h_deg	26.4817	
+s5a_sun_gha_dec	2019	278	GHA_1_15h	41 28.9	input from Almanac page 41
+s5a_sun_gha_dec	2019	278	GHA_1_15h_deg	41.4817	
+s5a_sun_gha_dec	2019	278	GHA_deg	38.2858	result
+s5a_sun_gha_dec	2019	278	Dec_0_14h	S 12 18.3	input from Almanac page 41
+s5a_sun_gha_dec	2019	278	Dec_0_14h_deg	-12.3050	
+s5a_sun_gha_dec	2019	278	Dec_1_15h	S 12 17.4	input from Almanac page 41
+s5a_sun_gha_dec	2019	278	Dec_1_15h_deg	-12.2900	
+s5a_sun_gha_dec	2019	278	Dec_deg	-12.2932	result
+s5b_vega_gha_dec	2019	279	date_ut	2019-02-16 14h 47m 13s	input
+s5b_vega_gha_dec	2019	279	x	0.7869	
+s5b_vega_gha_dec	2019	279	GHA_Aries_0_14h	356 16.3	input from Almanac page 40
+s5b_vega_gha_dec	2019	279	GHA_Aries_0_14h_deg	356.2717	
+s5b_vega_gha_dec	2019	279	GHA_Aries_1_15h	11 18.8	input from Almanac page 40
+s5b_vega_gha_dec	2019	279	GHA_Aries_1_15h_deg	371.3133	360 added as printed
+s5b_vega_gha_dec	2019	279	GHA_Aries_deg	368.1086	interpolated, not reduced to 0-360
+s5b_vega_gha_dec	2019	279	SHA	80 36.6	input
+s5b_vega_gha_dec	2019	279	SHA_deg	80.6100	
+s5b_vega_gha_dec	2019	279	GHA_deg	88.7186	result; multiple of 360 removed
+s5b_vega_gha_dec	2019	279	Dec	N 38 48.0	input
+s5b_vega_gha_dec	2019	279	Dec_deg	+38.8000	result
+s7_hc_z	2019	279	GHA_deg	53.0000	input; printed GHA = 53 deg
+s7_hc_z	2019	279	Dec_deg	-15.0000	input; printed Dec = S 15 deg
+s7_hc_z	2019	279	Lat_deg	+32.0000	input; printed Lat = N 32 deg
+s7_hc_z	2019	279	Long_deg	-16.0000	input; printed Long = W 16 deg
+s7_hc_z	2019	279	LHA_deg	37.0000	step 1
+s7_hc_z	2019	279	S	-0.2588	step 2
+s7_hc_z	2019	279	cos_Dec	+0.9659	step 2 factor of C
+s7_hc_z	2019	279	cos_LHA	0.7986	step 2 factor of C
+s7_hc_z	2019	279	C	0.7714	step 2
+s7_hc_z	2019	279	sin_Lat	0.5299	factor printed in sin Hc expression
+s7_hc_z	2019	279	cos_Lat	0.8480	factor printed in sin Hc expression
+s7_hc_z	2019	279	sin_Hc	0.5171	step 2
+s7_hc_z	2019	279	Hc_deg	31.1346	step 2 result
+s7_hc_z	2019	280	cos_Hc	0.8560	step 3 divisor as printed
+s7_hc_z	2019	280	X	-0.7340	step 3
+s7_hc_z	2019	280	A_deg	137.2239	step 3
+s7_hc_z	2019	280	Z_deg	222.7761	step 4 result; LHA <= 180 so Z = 360 - A
+s9_reduction	2019	281	date	2019-08-09	input
+s9_reduction	2019	281	index_error_deg	0	input; zero index error
+s9_reduction	2019	281	height_of_eye_m	5.4	input
+s9_reduction	2019	281	temperature_C	-3	input
+s9_reduction	2019	281	pressure_mb	982	input
+s9_reduction	2019	281	moon_time_ut	10h	input; Moon sights taken at 10h UT
+s9_reduction	2019	281	sun_lower.Hs	21.3283	input, degrees
+s9_reduction	2019	281	sun_upper.Hs	3.3367	input, degrees
+s9_reduction	2019	281	moon_lower.Hs	33.4600	input, degrees
+s9_reduction	2019	281	moon_upper.Hs	26.1117	input, degrees
+s9_reduction	2019	281	venus.Hs	4.5433	input, degrees
+s9_reduction	2019	281	polaris.Hs	49.6083	input, degrees
+s9_reduction	2019	281	sun_lower.D	0.0681	step 1, degrees
+s9_reduction	2019	281	sun_upper.D	0.0681	step 1, degrees
+s9_reduction	2019	281	moon_lower.D	0.0681	step 1, degrees
+s9_reduction	2019	281	moon_upper.D	0.0681	step 1, degrees
+s9_reduction	2019	281	venus.D	0.0681	step 1, degrees
+s9_reduction	2019	281	polaris.D	0.0681	step 1, degrees
+s9_reduction	2019	281	sun_lower.H	21.2602	step 2, degrees
+s9_reduction	2019	281	sun_upper.H	3.2686	step 2, degrees
+s9_reduction	2019	281	moon_lower.H	33.3919	step 2, degrees
+s9_reduction	2019	281	moon_upper.H	26.0436	step 2, degrees
+s9_reduction	2019	281	venus.H	4.4752	step 2, degrees
+s9_reduction	2019	281	polaris.H	49.5402	step 2, degrees
+s9_reduction	2019	281	sun_lower.R0	0.0423	step 3, degrees
+s9_reduction	2019	281	sun_upper.R0	0.2256	step 3, degrees
+s9_reduction	2019	281	moon_lower.R0	0.0251	step 3, degrees
+s9_reduction	2019	281	moon_upper.R0	0.0338	step 3, degrees
+s9_reduction	2019	281	venus.R0	0.1798	step 3, degrees
+s9_reduction	2019	281	polaris.R0	0.0142	step 3, degrees
+s9_reduction	2019	281	sun_lower.f	1.0184	step 3
+s9_reduction	2019	281	sun_upper.f	1.0184	step 3
+s9_reduction	2019	281	moon_lower.f	1.0184	step 3
+s9_reduction	2019	281	moon_upper.f	1.0184	step 3
+s9_reduction	2019	281	venus.f	1.0184	step 3
+s9_reduction	2019	281	polaris.f	1.0184	step 3
+s9_reduction	2019	281	sun_lower.R	0.0431	step 3, degrees
+s9_reduction	2019	281	sun_upper.R	0.2298	step 3, degrees
+s9_reduction	2019	281	moon_lower.R	0.0256	step 3, degrees
+s9_reduction	2019	281	moon_upper.R	0.0344	step 3, degrees
+s9_reduction	2019	281	venus.R	0.1831	step 3, degrees
+s9_reduction	2019	281	polaris.R	0.0144	step 3, degrees
+s9_reduction	2019	281	moon_lower.HP_arcmin	56.8	printed in parentheses above HP
+s9_reduction	2019	281	moon_upper.HP_arcmin	56.8	printed in parentheses above HP
+s9_reduction	2019	281	venus.HP_arcmin	0.1	printed in parentheses above HP
+s9_reduction	2019	281	sun_lower.HP	0.0024	step 4, degrees
+s9_reduction	2019	281	sun_upper.HP	0.0024	step 4, degrees
+s9_reduction	2019	281	moon_lower.HP	0.9467	step 4, degrees
+s9_reduction	2019	281	moon_upper.HP	0.9467	step 4, degrees
+s9_reduction	2019	281	venus.HP	0.0017	step 4, degrees
+s9_reduction	2019	281	polaris.HP	-	step 4, degrees
+s9_reduction	2019	281	sun_lower.PA	0.0022	step 4, degrees; printed '-' where not applicable
+s9_reduction	2019	281	sun_upper.PA	0.0024	step 4, degrees; printed '-' where not applicable
+s9_reduction	2019	281	moon_lower.PA	0.7904	step 4, degrees; printed '-' where not applicable
+s9_reduction	2019	281	moon_upper.PA	0.8505	step 4, degrees; printed '-' where not applicable
+s9_reduction	2019	281	venus.PA	0.0017	step 4, degrees; printed '-' where not applicable
+s9_reduction	2019	281	polaris.PA	-	step 4, degrees; printed '-' where not applicable
+s9_reduction	2019	281	sun_lower.SD	0.2633	step 5, degrees; Sun SD = 15.8/60, Moon SD = 0.2724HP; printed '-' where not applicable
+s9_reduction	2019	281	sun_upper.SD	0.2633	step 5, degrees; Sun SD = 15.8/60, Moon SD = 0.2724HP; printed '-' where not applicable
+s9_reduction	2019	281	moon_lower.SD	0.2579	step 5, degrees; Sun SD = 15.8/60, Moon SD = 0.2724HP; printed '-' where not applicable
+s9_reduction	2019	281	moon_upper.SD	0.2579	step 5, degrees; Sun SD = 15.8/60, Moon SD = 0.2724HP; printed '-' where not applicable
+s9_reduction	2019	281	venus.SD	-	step 5, degrees; Sun SD = 15.8/60, Moon SD = 0.2724HP; printed '-' where not applicable
+s9_reduction	2019	281	polaris.SD	-	step 5, degrees; Sun SD = 15.8/60, Moon SD = 0.2724HP; printed '-' where not applicable
+s9_reduction	2019	281	sun_lower.Ho	21.4827	step 6 result, degrees
+s9_reduction	2019	281	sun_upper.Ho	2.7779	step 6 result, degrees
+s9_reduction	2019	281	moon_lower.Ho	34.4146	step 6 result, degrees
+s9_reduction	2019	281	moon_upper.Ho	26.6018	step 6 result, degrees
+s9_reduction	2019	281	venus.Ho	4.2938	step 6 result, degrees
+s9_reduction	2019	281	polaris.Ho	49.5258	step 6 result, degrees
+s9_reduction	2019	281	moon_lower.OB_ignored	-0.0014	note: oblateness correction -0.0017 cos H, ignored in table
+s9_reduction	2019	281	moon_upper.OB_ignored	-0.0015	note: oblateness correction -0.0017 cos H, ignored in table
+s12_fix	2019	282	date	2019-07-04	input
+s12_fix	2019	282	time_of_fix_ut	21h 00m 00s	input
+s12_fix	2019	282	speed_kn	20	input
+s12_fix	2019	282	course_deg	325	input
+s12_fix	2019	282	LF_initial	W 15	input; printed W 15 deg
+s12_fix	2019	282	BF_initial	N 32	input; printed N 32 deg
+s12_fix	2019	283	LF_iter1_deg	-15.0000	first iteration start
+s12_fix	2019	283	BF_iter1_deg	+32.0000	first iteration start
+s12_fix	2019	283	iter1.regulus.star_no	26	input
+s12_fix	2019	283	iter1.antares.star_no	42	input
+s12_fix	2019	283	iter1.kochab.star_no	40	input
+s12_fix	2019	283	iter1.regulus.time_ut	20h 39m 23s	input
+s12_fix	2019	283	iter1.antares.time_ut	20h 45m 47s	input
+s12_fix	2019	283	iter1.kochab.time_ut	21h 10m 34s	input
+s12_fix	2019	283	iter1.regulus.Ho	27.2789	input
+s12_fix	2019	283	iter1.antares.Ho	25.8539	input
+s12_fix	2019	283	iter1.kochab.Ho	47.5472	input
+s12_fix	2019	283	iter1.regulus.x	0.6564	interpolation factor (hours)
+s12_fix	2019	283	iter1.antares.x	0.7631	interpolation factor (hours)
+s12_fix	2019	283	iter1.kochab.x	0.1761	interpolation factor (hours)
+s12_fix	2019	283	iter1.regulus.GHA_Aries	232.4098	interpolated from page 132
+s12_fix	2019	283	iter1.antares.GHA_Aries	234.0143	interpolated from page 132
+s12_fix	2019	283	iter1.kochab.GHA_Aries	240.2270	interpolated from page 132
+s12_fix	2019	283	iter1.regulus.SHA	207.6550	page 132
+s12_fix	2019	283	iter1.antares.SHA	112.3483	page 132
+s12_fix	2019	283	iter1.kochab.SHA	137.3250	page 132
+s12_fix	2019	283	iter1.regulus.GHA	80.0648	first iteration
+s12_fix	2019	283	iter1.antares.GHA	346.3626	first iteration
+s12_fix	2019	283	iter1.kochab.GHA	17.5520	first iteration
+s12_fix	2019	283	iter1.regulus.Dec	+11.8733	page 132
+s12_fix	2019	283	iter1.antares.Dec	-26.4733	page 132
+s12_fix	2019	283	iter1.kochab.Dec	+74.0817	page 132
+s12_fix	2019	283	iter1.regulus.t	-0.3436	hours from time of fix
+s12_fix	2019	283	iter1.antares.t	-0.2369	hours from time of fix
+s12_fix	2019	283	iter1.kochab.t	+0.1761	hours from time of fix
+s12_fix	2019	283	iter1.regulus.Long	-14.9225	first iteration
+s12_fix	2019	283	iter1.antares.Long	-14.9466	first iteration
+s12_fix	2019	283	iter1.kochab.Long	-15.0397	first iteration
+s12_fix	2019	283	iter1.regulus.Lat	+31.9062	first iteration
+s12_fix	2019	283	iter1.antares.Lat	+31.9353	first iteration
+s12_fix	2019	283	iter1.kochab.Lat	+32.0481	first iteration
+s12_fix	2019	283	iter1.regulus.Z	267.2430	first iteration
+s12_fix	2019	283	iter1.antares.Z	151.6608	first iteration
+s12_fix	2019	283	iter1.kochab.Z	358.9716	first iteration
+s12_fix	2019	283	iter1.regulus.Hc	27.2558	first iteration
+s12_fix	2019	283	iter1.antares.Hc	25.5481	first iteration
+s12_fix	2019	283	iter1.kochab.Hc	47.9473	first iteration
+s12_fix	2019	283	iter1.regulus.p	+0.0231	first iteration
+s12_fix	2019	283	iter1.antares.p	+0.3058	first iteration
+s12_fix	2019	283	iter1.kochab.p	-0.4001	first iteration
+s12_fix	2019	283	iter1.A	1.7767	first iteration sum
+s12_fix	2019	283	iter1.B	-0.3877	first iteration sum
+s12_fix	2019	283	iter1.C	1.2233	first iteration sum
+s12_fix	2019	283	iter1.D	-0.6703	first iteration sum
+s12_fix	2019	283	iter1.E	0.1293	first iteration sum
+s12_fix	2019	283	iter1.G	2.0231	first iteration sum
+s12_fix	2019	283	iter1.dL	-0.0176	(AE - BD)/(G cos BF)
+s12_fix	2019	283	iter1.dB	-0.3805	(CD - BE)/G
+s12_fix	2019	283	iter1.LI	-15.0176	improved longitude, degrees
+s12_fix	2019	283	iter1.BI	+31.6195	improved latitude, degrees
+s12_fix	2019	283	iter1.d_nm	22.8	distance, nautical miles; > 20 so iterate
+s12_fix	2019	283	LF_iter2_deg	-15.0176	second iteration start
+s12_fix	2019	283	BF_iter2_deg	+31.6195	second iteration start
+s12_fix	2019	283	iter2.regulus.Long	-14.9405	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.antares.Long	-14.9644	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.kochab.Long	-15.0571	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.regulus.Lat	+31.5256	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.antares.Lat	+31.5548	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.kochab.Lat	+31.6675	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.regulus.Z	267.4292	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.antares.Z	151.5579	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.kochab.Z	358.9861	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.regulus.Hc	27.2887	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.antares.Hc	25.8756	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.kochab.Hc	47.5671	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.regulus.p	-0.0098	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.antares.p	-0.0218	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.kochab.p	-0.0199	second iteration; Ho, GHA, Dec, t unchanged
+s12_fix	2019	283	iter2.A	1.7749	second iteration sum
+s12_fix	2019	283	iter2.B	-0.3917	second iteration sum
+s12_fix	2019	283	iter2.C	1.2251	second iteration sum
+s12_fix	2019	283	iter2.D	-0.0003	second iteration sum
+s12_fix	2019	283	iter2.E	-0.0002	second iteration sum
+s12_fix	2019	283	iter2.G	2.0210	second iteration sum
+s12_fix	2019	283	iter2.dL	-0.0003	(AE - BD)/(G cos BF)
+s12_fix	2019	283	iter2.dB	-0.0002	(CD - BE)/G
+s12_fix	2019	283	iter2.LI	-15.0179	final longitude, degrees
+s12_fix	2019	283	iter2.BI	+31.6192	final latitude, degrees
+s12_fix	2019	283	iter2.d_nm	0.02	distance, nautical miles; converged
+expl15_table_reduction	2019	259	date	2019-08-09	input; Explanation sec. 15 (same sights as procedures example 9, reduced with the printed tables)
+expl15_table_reduction	2019	259	height_of_eye_m	5.4	input; Explanation sec. 15 (same sights as procedures example 9, reduced with the printed tables)
+expl15_table_reduction	2019	259	height_of_eye_ft	18	input; Explanation sec. 15 (same sights as procedures example 9, reduced with the printed tables)
+expl15_table_reduction	2019	259	temperature_C	-3	input; Explanation sec. 15 (same sights as procedures example 9, reduced with the printed tables)
+expl15_table_reduction	2019	259	pressure_mb	982	input; Explanation sec. 15 (same sights as procedures example 9, reduced with the printed tables)
+expl15_table_reduction	2019	259	moon_time_ut	about 10h	input; Explanation sec. 15 (same sights as procedures example 9, reduced with the printed tables)
+expl15_table_reduction	2019	259	sun_lower.Hs	21 19.7	input sextant altitude, deg min
+expl15_table_reduction	2019	259	sun_upper.Hs	3 20.2	input sextant altitude, deg min
+expl15_table_reduction	2019	259	moon_lower.Hs	33 27.6	input sextant altitude, deg min
+expl15_table_reduction	2019	259	moon_upper.Hs	26 06.7	input sextant altitude, deg min
+expl15_table_reduction	2019	259	venus.Hs	4 32.6	input sextant altitude, deg min
+expl15_table_reduction	2019	259	polaris.Hs	49 36.5	input sextant altitude, deg min
+expl15_table_reduction	2019	259	sun_lower.dip	-4.1	arcmin, height 5.4 m (18 ft)
+expl15_table_reduction	2019	259	sun_upper.dip	-4.1	arcmin, height 5.4 m (18 ft)
+expl15_table_reduction	2019	259	moon_lower.dip	-4.1	arcmin, height 5.4 m (18 ft)
+expl15_table_reduction	2019	259	moon_upper.dip	-4.1	arcmin, height 5.4 m (18 ft)
+expl15_table_reduction	2019	259	venus.dip	-4.1	arcmin, height 5.4 m (18 ft)
+expl15_table_reduction	2019	259	polaris.dip	-4.1	arcmin, height 5.4 m (18 ft)
+expl15_table_reduction	2019	259	sun_lower.main_corr	+13.6	arcmin, taken with apparent altitude as argument, interpolating where possible
+expl15_table_reduction	2019	259	sun_upper.main_corr	-29.3	arcmin, taken with apparent altitude as argument, interpolating where possible
+expl15_table_reduction	2019	259	moon_lower.main_corr	+57.4	arcmin, taken with apparent altitude as argument, interpolating where possible
+expl15_table_reduction	2019	259	moon_upper.main_corr	+60.5	arcmin, taken with apparent altitude as argument, interpolating where possible
+expl15_table_reduction	2019	259	venus.main_corr	-10.8	arcmin, taken with apparent altitude as argument, interpolating where possible
+expl15_table_reduction	2019	259	polaris.main_corr	-0.8	arcmin, taken with apparent altitude as argument, interpolating where possible
+expl15_table_reduction	2019	259	sun_lower.upper_limb_moon_minus30	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	sun_upper.upper_limb_moon_minus30	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	moon_lower.upper_limb_moon_minus30	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	moon_upper.upper_limb_moon_minus30	-30.0	arcmin
+expl15_table_reduction	2019	259	venus.upper_limb_moon_minus30	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	polaris.upper_limb_moon_minus30	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	sun_lower.LU_corr_moon	-	arcmin, Moon HP part; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	sun_upper.LU_corr_moon	-	arcmin, Moon HP part; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	moon_lower.LU_corr_moon	+4.0	arcmin, Moon HP part
+expl15_table_reduction	2019	259	moon_upper.LU_corr_moon	+3.1	arcmin, Moon HP part
+expl15_table_reduction	2019	259	venus.LU_corr_moon	-	arcmin, Moon HP part; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	polaris.LU_corr_moon	-	arcmin, Moon HP part; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	sun_lower.venus_additional	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	sun_upper.venus_additional	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	moon_lower.venus_additional	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	moon_upper.venus_additional	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	venus.venus_additional	+0.1	arcmin
+expl15_table_reduction	2019	259	polaris.venus_additional	-	arcmin; printed as a dash (not applicable)
+expl15_table_reduction	2019	259	sun_lower.additional_refraction	-0.1	arcmin, A4 table (-3 C, 982 mb)
+expl15_table_reduction	2019	259	sun_upper.additional_refraction	-0.6	arcmin, A4 table (-3 C, 982 mb)
+expl15_table_reduction	2019	259	moon_lower.additional_refraction	-0.1	arcmin, A4 table (-3 C, 982 mb)
+expl15_table_reduction	2019	259	moon_upper.additional_refraction	-0.1	arcmin, A4 table (-3 C, 982 mb)
+expl15_table_reduction	2019	259	venus.additional_refraction	-0.5	arcmin, A4 table (-3 C, 982 mb)
+expl15_table_reduction	2019	259	polaris.additional_refraction	0.0	arcmin, A4 table (-3 C, 982 mb)
+expl15_table_reduction	2019	259	sun_lower.corrected_altitude	21 29.1	result, deg min
+expl15_table_reduction	2019	259	sun_upper.corrected_altitude	2 46.2	result, deg min
+expl15_table_reduction	2019	259	moon_lower.corrected_altitude	34 24.8	result, deg min
+expl15_table_reduction	2019	259	moon_upper.corrected_altitude	26 36.1	result, deg min
+expl15_table_reduction	2019	259	venus.corrected_altitude	4 17.3	result, deg min
+expl15_table_reduction	2019	259	polaris.corrected_altitude	49 31.6	result, deg min

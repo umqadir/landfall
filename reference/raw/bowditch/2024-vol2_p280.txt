@@ -1,0 +1,65 @@
+266                                 CALCULATIONS OF CELESTIAL NAVIGATION
+
+
+                                                                  the LHA or meridian angle (a function of time), latitude,
+                                                                  and declination as the known quantities. Solution can be
+                                                                  made using equations 4a or 5a.
+
+                                                                  Example 1: The latitude of the observer is 30°25.0'N; the
+                                                                  declination of the celestial body is 22°06.2'N; the meridian
+                                                                  angle is 39°54.7'W.
+                                                                  Required: Azimuth of the body.
+
+                                                                  Solution: By equation 4a.
+                                                                                       sin LHA
+                                                                   tan Z =                                               (4a)
+                                                                             cos L tan d - sin L cos LHA
+                                                                                             sin 39°54.7'
+             Figure 706a. Spherical Triangle.                     tan Z =
+                                                                            cos30°25.0' tan2°06.2' - sin30°25.0' cos39°54.7'
+                                                                                            0.64161
+                                                                   tan Z = (0.86237)(0.40613) - (0.50628)(0.76703)
+                                                                                   0.64161         0.64161
+                                                                   tan Z =                      =          = -16.840
+                                                                              0.35023 - 0.38833 -0.03810
+                                                                       Since the acute angle (-86.6°) as calculated is nega-
+                                                                  tive, it is necessary to add 180° to obtain the desired azi-
+                                                                  muth angle.
+                                                                       Z = -86.6° + 180° = N93.4°W
+                                                                       Zn = 266.6°
+
+                                                                  Example 2: The latitude of the observer is 30°25.0'S; the
+                                                                  declination of the celestial body is 22°06.2'N; the meridian
+                                                                  angle is 39°54.7'E.
+       Figure 706b. Undivided astronomical triangle.              Required: Azimuth of the body.
+negative quantity; (2) If in equations 4a and 4b the local
+                                                                  Solution: By equation 5a.
+hour angle is greater than 180°, it is treated as a negative
+quantity.                                                                            sin t
+                                                                   tan Z =                                              (5a)
+     If the acute angle as calculated is negative, it is neces-            cos L tan d - sin L cos t
+sary to add 180° to obtain the desired azimuth angle.                                          sin 39°54.7'
+                                                                  tan Z =
+     Azimuth angle is measured from 0° at the north or                    cos30°25.0' tan-22°06.2' - sin30°25.0' cos39°54.7'
+south reference direction clockwise or counter-clockwise
+through 180°. It is labeled with the reference direction as                               0.64161
+the prefix and the direction of measurement from the refer-        tan Z =
+                                                                          (0.86237)(-0.40613) - (0.50628)(0.76703)
+ence direction as a suffix. Thus, azimuth angle S144°W is
+144° west of south, or true azimuth 324°. Azimuth angle is                         0.64161          0.64161
+labeled N or S to agree with the latitude and E or W to agree      tan Z =                       =           = -0.86873
+                                                                              -0.35023 - 0.38833   -0.73856
+with the meridian angle (labeled E when LHA is greater                 Since the acute angle (-41.0°) as calculated is nega-
+than l80°).                                                       tive, it is necessary to add 180° to obtain the desired azi-
+     Azimuth angle can also be converted to true azimuth,         muth angle. Solving this example by equation 4a, local hour
+Zn, through use of the following rules:                           angle 320°05.3' is treated as a negative angle.
+                                                                       Z = -41.0° + 180° = N139.0°E
+                                                                       Zn = 041.0°
+
+                                                                  708. Altitude Azimuth
+
+                                                                       The altitude azimuth is the azimuth or azimuth angle
+707. Time Azimuth                                                 computed using altitude, latitude, and declination (or polar
+                                                                  distance) as the known quantities.
+      The time azimuth or azimuth angle is computed using              By the low of cosines for sides,
+

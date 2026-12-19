@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Altair</name>
+  <!-- Q130164 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>2708379</oid>
+    <oname>* alf Aql</oname>
+    <otype>dS*</otype>
+    <jpos>19:50:46.99 +08:52:05.9</jpos>
+    <jradeg>297.695827296</jradeg>
+    <jdedeg>8.868321196</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>4.47</errRAmas><errDEmas>4.13</errDEmas>
+    <pm>
+      <v>660.30</v><e>0.69</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>54.3</pa>
+      <pmRA>536.23</pmRA><epmRA>0.47</epmRA>
+      <pmDE>385.29</pmDE><epmDE>0.51</epmDE>
+    </pm>
+    <plx><v>194.95</v><e>0.57</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-26.60</v><e>0.4</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A7Vn</spType><spNum>0.00010E00.0030.0000001000000000</spNum>
+    <alias>1ES 1948+08.7</alias>
+    <alias>1RXS J195047.0+085159</alias>
+    <alias>2E 1948.3+0844</alias>
+    <alias>2E 4294</alias>
+    <alias>2MASS J19504698+0852060</alias>
+    <alias>2XMMi J195047.1+085208</alias>
+    <alias>* 53 Aql</alias>
+    <alias>8pc 194.44</alias>
+    <alias>ADS 13009 A</alias>
+    <alias>AG+08 2636</alias>
+    <alias>AKARI-FIS-V1 J1950472+085209</alias>
+    <alias>* alf Aql</alias>
+    <alias>ASCC 1075038</alias>
+    <alias>BD+08 4236</alias>
+    <alias>CCDM J19508+0852A</alias>
+    <alias>Ci 20 1169</alias>
+    <alias>CNS5 4912</alias>
+    <alias>CSI+08 4236 1</alias>
+    <alias>FK5 745</alias>
+    <alias>GAT 549</alias>
+    <alias>GC 27470</alias>
+    <alias>GCRV 12193</alias>
+    <alias>GEN# +1.00187642</alias>
+    <alias>GJ 768</alias>
+    <alias>GSC 01058-03399</alias>
+    <alias>HD 187642</alias>
+    <alias>HIC 97649</alias>
+    <alias>HIP 97649</alias>
+    <alias>HR 7557</alias>
+    <alias>IDS 19459+0836 A</alias>
+    <alias>IRAS 19483+0844</alias>
+    <alias>IRC +10441</alias>
+    <alias>JP11 3142</alias>
+    <alias>LFT 1499</alias>
+    <alias>LHS 3490</alias>
+    <alias>LSPM J1950+0852</alias>
+    <alias>LTT 15795</alias>
+    <alias>N30 4388</alias>
+    <alias>NAME Altair</alias>
+    <alias>NLTT 48314</alias>
+    <alias>NSV 24910</alias>
+    <alias>PLX 4665</alias>
+    <alias>PLX 4665.00</alias>
+    <alias>PM 19484+0844</alias>
+    <alias>PMC 90-93 530</alias>
+    <alias>PPM 168779</alias>
+    <alias>RAFGL 2463</alias>
+    <alias>ROT 2857</alias>
+    <alias>SAO 125122</alias>
+    <alias>SKY# 37134</alias>
+    <alias>TD1 25537</alias>
+    <alias>TIC 70257116</alias>
+    <alias>TYC 1058-3399-1</alias>
+    <alias>UBV 16885</alias>
+    <alias>UBV M 24205</alias>
+    <alias>USNO 891</alias>
+    <alias>USNO-B1.0 0988-00511792</alias>
+    <alias>uvby98 100187642</alias>
+    <alias>V* alf Aql</alias>
+    <alias>WDS J19508+0852A</alias>
+    <alias>WEB 17173</alias>
+    <alias>Zkh 297</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:39:16z)==== -->

@@ -1,0 +1,51 @@
+                                    CALCULATIONS OF CELESTIAL NAVIGATION                                                   275
+
+
+
+
+                                                                      Figure 716h. Meridian altitude at lower transit.
+
+                                                                 the altitude factor (a). This is the difference between me-
+                                                                 ridian altitude and the altitude one minute of time later (or
+         Figure 716f. Meridian altitude diagram.                 earlier). Next, enter Table 25 with the altitude factor and the
+                                                                 difference of time between meridian transit and the time of
+                                                                 observation, and take out the correction. Add this value to
+                                                                 Ho if near upper transit, or subtract it from Ho if near lower
+                                                                 transit. Then proceed as for a meridian altitude, remember-
+                                                                 ing that the value obtained is the latitude at the time of
+                                                                 observation, not at the time of meridian transit. This method
+                                                                 should not be used beyond the limits of Table 25 unless re-
+                                                                 duced accuracy is acceptable. This process is called
+                                                                 reduction to the meridian, the altitude before adjustment
+                                                                 an ex-meridian altitude, and the observation an ex-merid-
+                                                                 ian observation. It requires knowledge of the meridian
+                                                                 angle, which depends upon knowledge of longitude.
+                                                                 Example 7: At 1212, the zone time of LAN on June 2, 2024,
+                                                                 clouds have obscured the sun. At 1224, while at latitude 12°
+                                                                 36.3' N, 033° 32.0' W, the lower limb of the sun was ob-
+                                                                 served and the observed altitude (Ho) was 79° 48.9'. What
+                                                                 is the ex-meridian altitude?
+                                                                 Solution:
+Figure 716g. Meridian transit in the vicinity of the equator.
+                                                                       ZT 1224
+Example 6: The navigator in high northern latitudes ob-                ZD +2
+serves the Sun on the celestial meridian, bearing north. The         GMT 1424
+declination of the Sun is 18°46.0'N; the corrected sextant            14h 30° 28.5'             dec N22° 17.8'
+altitude (Ho) is 6°22.0'. (See Figure 716h)                          24m 6° 00.0'           d (+0.3)      0.1'
+Required: The latitude.                                              GHA 36° 28.5'              dec N22° 17.9'
+                                                                       λ 33° 32.0'
+Solution: L = (180° - d) - z, or L = p + h                           LHA   2° 56.5'
+                     90° 00.0'
+                                                                       "t"    2° 56.5'W = 11m 46s
+               Ho     6° 22.0'
+                 z 83° 38.0'                                         T-24 a = 10.6"
+                 d 161° 14.0'N                                       T-25 correction - 24.5' (to be added to Ho)
+                 L 77° 36.0'N                                          Ho 79° 48.9'
+     Since the Sun's GP is 83°38.0' north of the observer in         Corr.  +24.5'
+high northern latitudes, the GP is beyond the pole, or on the          Ho 80° 13.4'
+lower branch of the observer's meridian.                               90° 89° 60.0'
+     If an observation is made near but not exactly at merid-        - Ho 80° 13.4'
+ian transit, it can be solved as a meridian altitude, with one          z  9° 46.6'
+modification. Enter Table 24 with the approximate latitude              d 22° 17.9'
+of the observer and the declination of the body, and take out           L 12° 31.3' N
+

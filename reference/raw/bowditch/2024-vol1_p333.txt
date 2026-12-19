@@ -1,0 +1,64 @@
+                                                              TIME                                                         321
+
+March 21. However, since the solar day begins, when the           of longitude from the Greenwich meridian. Local hour
+Sun is over the lower branch of the meridian, apparent solar      angle measured in this way is called meridian angle (t),
+and sidereal times differ by 12 hours at the vernal equinox.      which must be labeled east or west, like longitude, to indi-
+Each month thereafter, sidereal time gains about 2 hours on       cate the direction of measurement. A westerly meridian
+solar time. By the time of the summer solstice, about June        angle is numerically equal to LHA, while an easterly merid-
+21, sidereal time is 18 hours ahead or 6 hours behind solar       ian angle is equal to 360° - LHA. Mathematically, LHA = t
+time. By the time of the autumnal equinox, about Septem-          (W), and LHA = 360° - t (E). Meridian angle is used in the
+ber 23, the two times are together, and by the time of the        solution of the navigational triangle.
+winter solstice, about December 22, the sidereal time is 6
+hours ahead of solar time. There need be no confusion of          Example 1: Find LHA and t of the Sun at GMT 3h24m16s
+the date, for there is no sidereal date.                          on June 1, 2024, for long. 118°48.2'W.
+     A navigator very seldom uses sidereal time.
+                                                                  Solution:
+1714. Time and Hour Angle                                                 GMT 3h24m16s June 1
+                                                                           3h 225°32.0'
+      As mentioned earlier, hour angle is a measure of how
+                                                                       24m16s   6°04.0'
+far east or west of a meridian a celestial object appears. If
+                                                                        GHA 231°36.0'
+the local meridian is used, this measure is called a local
+hour angle (LHA). If the Greenwich meridian is used,                        λ 118°48.2'W
+then it is called a Greenwich hour angle (GHA). Hour                    LHA 112°47.8'
+angles are often expressed in arc units, between 0° and                    t 112°47.8'W
+360°. The hour angle is zero for an object crossing the
+meridian, and increases as the object moves west of the           Example 2: Find LHA and t of Kochab at ZT 18h24m47s on
+meridian (setting). In other words, an object transiting the      May 31, 2024, for long. 55°27.3'W.
+meridian has an hour angle of 0°. Shortly after transit, its
+hour angle would be 1°, shortly before transit it would be        Solutions:
+359°.                                                                            Kochab
+      Sidereal time is the hour angle of the vernal equinox,               ZT   18h24m47s May 31
+but it is usually expressed in time units. Solar time at a spe-            ZD +(+4)
+cific location is also an hour angle measurement of the Sun,              GMT 22h24m47s May 31
+but since the day starts at midnight, 12 hours is added. That             22h 219°53.3'
+is, local solar time = 12 hours + local hour angle (expressed
+                                                                       24m47s   6°12.8'
+in hours) of the position of the Sun in the sky.
+                                                                         SHA 137°18.7'
+      As with time, LHA at two places differs by their differ-
+ence in longitude. In addition, it is often convenient to               GHA     3°24.8'
+express hour angle in terms of the shorter arc between the                  λ 55°27.3'W
+local meridian and the body, that is, instead of 0° to 360°, it         LHA 307°57.5'
+can be expressed 0° to 180°. This is similar to measurement                t  52°02.5'E
+
+
+
+                               RADIO DISSEMINATION OF TIME SIGNALS
+
+1715. Dissemination Systems                                             Radio time signals can be used either to perform a
+                                                                  clock’s function or to set clocks. When using a radio wave
+     Of the many systems for time and frequency dissemi-          several factors must be considered. One is the delay time of
+nation, the majority employ some type of radio transmis-          approximately 3 microseconds per kilometer it takes the
+sion, either in dedicated time and frequency emissions or         radio wave to propagate and arrive at the reception point.
+established systems such as radionavigation systems. The          Thus, a user 1,000 kilometers from a transmitter receives
+most accurate means of time and frequency dissemination           the time signal about 3 milliseconds later than the on-time
+today are by the mutual exchange of round-trip time signals       transmitter signal. If time is needed to better than 3 milli-
+through communication (commonly called Two-Way) and               seconds, a correction must be made for the time it takes the
+by the mutual observation of one-way signals from naviga-         signal to pass through the receiver.
+tion satellites (such as Common View, All-in-View, and                  In most cases standard time and frequency emissions
+Differential GPS). One-way direct access to Global Navi-          as received are more than adequate for ordinary needs.
+gation Satellite Systems (GNSS) is an excellent way to            However, many systems exist for the more exacting scien-
+obtain UTC if many satellite observations are averaged.           tific requirements, such as Precise Point Positioning using
+

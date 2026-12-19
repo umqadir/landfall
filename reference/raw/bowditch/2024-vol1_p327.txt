@@ -1,0 +1,64 @@
+                                                                 TIME                                                        315
+
+     Any time interval can be expressed as an angle of rota-        with the problem of converting arc to time more often than
+tion, and vice versa. Interconversion of these units can be         the reverse.
+made by the relationships indicated above.
+                                                                    Example 4: Convert 334°18'22" to time units, using the
+To convert time to arc:                                             Nautical Almanac arc to time conversion table.
+ 1. Multiply the hours by 15 to obtain degrees.
+                                                                    Solution:
+ 2. Divide the minutes of time by four to obtain degrees,
+    and multiply the remainder by 15 to obtain minutes of                    334° = 22h16m
+    arc.                                                                    18.25' =        1m13s
+ 3. Divide the seconds of time by four to obtain minutes                334°18'22 = 22h17m13s
+    and tenths of minutes of arc, or multiply the remainder
+    by 15 to obtain seconds of arc.                                      The 22" are converted to the nearest quarter minute of
+ 4. Add degrees, minutes, and tenths (or seconds).                  arc for solution to the nearest second of time. Interpolation
+                                                                    can be used if more precise results are required, since exact
+Example 1: Convert 14h21m39s to arc units.                          relationships are tabulated in the Nautical Almanac con-
+                                                                    version table.
+Solutions:
+(1) 14h      x 15 = 210°                                            Example 5: Convert 83°29.6' to time units, using the Nau-
+(2) 21m   ÷     4=    5°15'           (remainder 1m x 15 = 15')     tical Almanac arc to time conversion table.
+(3) 39s   ÷     4=         9'45" (remainder 3s x 15 = 45")          Solution:
+(4) 14h21m39s = 215°24'45" = 215°24.8' (to nearest 0.1').                       83° = 5h32m
+                                                                             29.6' =       lm58.4s
+To convert arc to time:
+ 1. Divide the degrees by 15 to obtain hours, and multiply                83°29.6' = 5h33m58.4s
+    the remainder by four to obtain minutes of time.
+                                                                         In this solution, 58.4s was obtained by eye interpola-
+ 2. Divide the minutes of arc by 15 to obtain minutes of
+                                                                    tion in the quarter-minute part of the table.
+    time, and multiply the remainder by four to obtain sec-
+    onds of time.
+ 3. Divide the seconds of arc by 15 to obtain seconds of            Example 6: Convert 17h09m42s to arc units, using the Nau-
+    time.                                                           tical Almanac arc to time conversion table.
+ 4. Add hours, minutes, and seconds.                                Solution:
+                                                                                17h08m = 257°
+Example 2: Convert 215°24'45" to time units.
+                                                                                 1m42s =        25.5'
+Solutions:                                                                 17h09m42s = 257°25.5'
+(1) 215° ÷ 15 = 14h20m                (remainder 5° x 4 = 20m)
+(2) 24'   ÷    15 =        1m36s (remainder 9' x 4 = 36s)           1706. Time Passage and Longitude
+                                  s
+(3) 45" ÷      15 =           3
+                                                                         As indicated in the preceding article, time is a measure
+(4) 215°24'45" = 14h21m39s                                          of rotation of the Earth, and any given time interval can be
+                                                                    represented by a corresponding angle through which the
+Example 3: Convert 161°53.7' to time units.                         Earth turns. Suppose the celestial reference point were
+Solutions:                                                          directly over a certain reference of the Earth. An hour later
+                                                                    the Earth would have turned through 15° eastward, and the
+(1) 161° ÷ 15 = 10h44m                (remainder 11° x 4 = 44m)
+                                                                    celestial reference would be directly over a meridian 15°
+(2) 53.7' ÷ 15 =       3m34.8s (remainder 8.7' x 4 = 34.8s)         farther west. Any difference of longitude is a measure of the
+(3) 161°53.7' = 10h47m35s                                           angle through which the Earth must rotate for the local time
+                                                                    at the western meridian to become what it was at the eastern
+     The navigator should be able to make these solutions           meridian before the rotation took place. Therefore, places to
+mentally, writing only the answer. As a check, the answer           the eastward of an observer have later time, and those to the
+can be converted back to the original value. Solution can           westward have earlier time, and the difference is exactly
+also be made by means of arc to time tables in the almanacs.        equal to the difference in longitude, expressed in time units.
+In the Nautical Almanac the table, given near the back of           When a meridian other than the local meridian is used as the
+the volume, is in two parts, permitting separate entries with       time reference, the difference in time of two places is equal
+degrees, minutes, and quarter minutes of arc. The table is          to the difference of longitude of their time reference merid-
+arranged in this manner because the navigator is confronted         ians. It is from this principle that longitude navigation
+

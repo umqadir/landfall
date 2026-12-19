@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpha Persei</name>
+  <!-- Q130010 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 48ms [48] -->
+    <oid>180100</oid>
+    <oname>* alf Per</oname>
+    <otype>V*</otype>
+    <jpos>03:24:19.37 +49:51:40.2</jpos>
+    <jradeg>51.08070871833</jradeg>
+    <jdedeg>49.86117929306</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>0.15</errRAmas><errDEmas>0.11</errDEmas>
+    <pm>
+      <v>35.38</v><e>0.22</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>137.8</pa>
+      <pmRA>23.75</pmRA><epmRA>0.15</epmRA>
+      <pmDE>-26.23</pmDE><epmDE>0.16</epmDE>
+    </pm>
+    <plx><v>6.44</v><e>0.17</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-2.158</v><e>0.0036</e><q>A</q><r>2018A&amp;A...616A...7S</r></Vel>
+    <spType>F5Ib</spType><spNum>0.00015E00.0010.0000000000000000</spNum>
+    <alias>2MASS J03241936+4951401</alias>
+    <alias>* 33 Per</alias>
+    <alias>AG+49 396</alias>
+    <alias>* alf Per</alias>
+    <alias>BD+49 917</alias>
+    <alias>CCDM J03243+4951A</alias>
+    <alias>Cl Melotte 20 605</alias>
+    <alias>Cl* Melotte 20 MMU 605</alias>
+    <alias>CSI+49 917 1</alias>
+    <alias>CSV 100269</alias>
+    <alias>FK5 120</alias>
+    <alias>GC 4041</alias>
+    <alias>GCRV 1871</alias>
+    <alias>GEN# +5.20200605</alias>
+    <alias>GSC 03320-02808</alias>
+    <alias>HD 20902</alias>
+    <alias>[HFE83] 221</alias>
+    <alias>HIC 15863</alias>
+    <alias>HIP 15863</alias>
+    <alias>HR 1017</alias>
+    <alias>IDS 03171+4930 A</alias>
+    <alias>IRAS 03207+4941</alias>
+    <alias>IRC +50095</alias>
+    <alias>JP11 4562</alias>
+    <alias>N30 690</alias>
+    <alias>NAME Mirfak</alias>
+    <alias>NSV 1125</alias>
+    <alias>PLX 707</alias>
+    <alias>PLX 707.00</alias>
+    <alias>PMC 90-93 85</alias>
+    <alias>PPM 46127</alias>
+    <alias>RAFGL 487</alias>
+    <alias>ROT 464</alias>
+    <alias>SAO 38787</alias>
+    <alias>SKY# 5117</alias>
+    <alias>SV* ZI 183</alias>
+    <alias>TD1 2127</alias>
+    <alias>TIC 252830952</alias>
+    <alias>TYC 3320-2808-1</alias>
+    <alias>UBV 3256</alias>
+    <alias>UBV M 40922</alias>
+    <alias>uvby98 520200605</alias>
+    <alias>WDS J03243+4952A</alias>
+    <alias>WEB 3026</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:34:50z)==== -->

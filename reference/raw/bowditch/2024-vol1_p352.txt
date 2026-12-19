@@ -1,0 +1,48 @@
+340                                                   THE ALMANACS
+
+
+71.5° North the interval is about 1h53m, meaning that morn-           Semiduration or duration can be determined graphi-
+ing twilight begins at this interval before sunrise, and eve-    cally using a diagram on the plane of the celestial meridian,
+ning twilight ends at this interval after sunset.                or by computation. When computation is used, solution is
+     The “Semiduration of Moonlight” graph (Figure               made for the meridian angle at which the required negative
+1811g) gives the number of hours between moonrise and            altitude occurs. The meridian angle expressed in time units
+meridian transit or between meridian transit and moonset.        is the semiduration in the case of sunrise, sunset, moonrise,
+The dot near the top of the graph indicates the LMT of           and moonset; and the semiduration of the combined Sun-
+meridian passage, and the spacing between each dot is            light and twilight, or the time from meridian transit at which
+approximately 50 minutes. The phase symbols indicate the         morning twilight begins or evening twilight ends. For sun-
+date on which the principal Moon phases occur, the open          rise and sunset the altitude used is (-)50'. Allowance for
+circle indicating full Moon and the dark circle indicating       height of eye can be made by algebraically subtracting
+new Moon. If the intersection of the vertical dateline and       (numerically adding) the dip correction from this altitude.
+the horizontal latitude line falls in the “Moon above hori-      The altitude used for twilight is (-)6°, (-)12°, or (-)18° for
+zon” or “Moon below horizon” area, the Moon remains              civil, nautical, or astronomical twilight, respectively. The
+above or below the horizon, respectively, for the entire 24      altitude used for moonrise and moonset is -34' - SD + HP,
+hours of the day.                                                where SD is semidiameter and HP is horizontal parallax,
+     If approximations of the times of moonrise and moon-        from the daily pages of the Nautical Almanac.
+set are sufficient, the semiduration of Moonlight is taken for        Other methods of solution of these phenomena are
+the time of meridian passage (dots along top scale) and can      available. If an internet connection is available, the US
+be used without adjustment. For example, to estimate             Naval Observatory website provides calculators
+moonrise on 9 July 2024 at latitude 73°N and the following       (aa.usno.navy.mil/data/).
+moonset, see Figure 1811g. Using the dot along the top
+scale, the semiduration of moonlight is 10h at 73°N. The         1812. Rising, Setting, and Twilight on a Moving Craft
+meridian passage itself is about at 15:20 LMT, found by
+adding 50 minutes to each successive dot after the 12h one.           Instructions to this point relate to a fixed position on
+Approximate moonrise is meridian passage minus the               the Earth. Aboard a moving craft the problem is compli-
+semiduration, 15:20 - 10h, or at 05:20 LMT. The following        cated somewhat by the fact that time of occurrence depends
+moonset is meridian passage plus the semiduration, 15:20 +       upon the position of the craft, which itself depends on the
+10h, or at 01:20 LMT the following day. For more accurate        time. The US military can use STELLA, which calculates
+results (seldom justified), the times on the required date and   phenomena from a moving platform (see Appendix D), for
+the adjacent date (the following date in W longitude and the     others, at ship speeds, it is generally sufficiently accurate to
+preceding date in E longitude) should be determined, and an      make an approximate mental solution and use the position
+interpolation made for longitude, as in any latitude, since      of the vessel at this time to make a more accurate solution.
+the intervals given are for the Greenwich meridian (see          If greater accuracy is required, the position at the time indi-
+Volume II, Chapter 7, Section 714).                              cated in the second solution can be used for a third solution.
+     Sunlight, twilight and Moonlight graphs are not given       If desired, this process can be repeated until the same
+for south latitudes. Beyond latitude 65°S, the northern          answer is obtained from two consecutive solutions. How-
+hemisphere graphs can be used for determining the semidu-        ever, it is generally sufficient to alter the first solution by 1m
+ration or duration, by using the vertical dateline for a day     for each 15' of longitude that the position of the craft differs
+when the declination has the same numerical value but            from that used in the solution, adding if west of the esti-
+opposite sign. The time of meridian transit and the phase of     mated position, and subtracting if east of it. In applying this
+the Moon are determined as explained above, using the cor-       rule, use both longitudes to the nearest 15'. The first solu-
+rect date. Between latitudes 60°S and 65°S, the solution is      tion is the first estimate; the second solution is the second
+made by interpolation between the tables and the graphs.         estimate.
+

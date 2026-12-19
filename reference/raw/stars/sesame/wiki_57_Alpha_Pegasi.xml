@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpha Pegasi</name>
+  <!-- Q130179 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 258ms [258] -->
+    <oid>1447433</oid>
+    <oname>* alf Peg</oname>
+    <otype>PM*</otype>
+    <jpos>23:04:45.65 +15:12:18.9</jpos>
+    <jradeg>346.190222691</jradeg>
+    <jdedeg>15.205267148</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.50</errRAmas><errDEmas>1.40</errDEmas>
+    <pm>
+      <v>73.17</v><e>0.23</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>124.4</pa>
+      <pmRA>60.40</pmRA><epmRA>0.16</epmRA>
+      <pmDE>-41.30</pmDE><epmDE>0.17</epmDE>
+    </pm>
+    <plx><v>24.46</v><e>0.19</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-2.70</v><e>0.8</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A0IV</spType><spNum>0.0000C800.0028.0000000000000000</spNum>
+    <alias>2MASS J23044565+1512191</alias>
+    <alias>* 54 Peg</alias>
+    <alias>AAVSO 2259+14B</alias>
+    <alias>AG+14 2576</alias>
+    <alias>* alf Peg</alias>
+    <alias>ALS 16176</alias>
+    <alias>BD+14 4926</alias>
+    <alias>FK5 871</alias>
+    <alias>Gaia DR3 2816504901198512768</alias>
+    <alias>GC 32149</alias>
+    <alias>GCRV 14477</alias>
+    <alias>GEN# +1.00218045</alias>
+    <alias>HD 218045</alias>
+    <alias>HGAM 1114</alias>
+    <alias>HIC 113963</alias>
+    <alias>HIP 113963</alias>
+    <alias>HR 8781</alias>
+    <alias>IRAS 23022+1456</alias>
+    <alias>IRC +10526</alias>
+    <alias>JP11 3581</alias>
+    <alias>N30 5074</alias>
+    <alias>NAME Markab</alias>
+    <alias>PLX 5587</alias>
+    <alias>PLX 5587.00</alias>
+    <alias>PMC 90-93 614</alias>
+    <alias>PPM 142158</alias>
+    <alias>ROT 3360</alias>
+    <alias>SAO 108378</alias>
+    <alias>SKY# 43805</alias>
+    <alias>SRS 30871</alias>
+    <alias>TD1 29586</alias>
+    <alias>TIC 217777441</alias>
+    <alias>TYC 1711-2475-1</alias>
+    <alias>UBV 19775</alias>
+    <alias>UBV M 26811</alias>
+    <alias>uvby98 100218045</alias>
+    <alias>WEB 20238</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:40:01z)==== -->

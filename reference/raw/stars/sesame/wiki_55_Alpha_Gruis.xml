@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpha Gruis</name>
+  <!-- Q130174 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 240ms [240] -->
+    <oid>3420267</oid>
+    <oname>* alf Gru</oname>
+    <otype>PM*</otype>
+    <jpos>22:08:13.98 -46:57:39.5</jpos>
+    <jradeg>332.058269696</jradeg>
+    <jdedeg>-46.960974382</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.23</errRAmas><errDEmas>1.23</errDEmas>
+    <pm>
+      <v>194.42</v><e>0.20</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>139.3</pa>
+      <pmRA>126.69</pmRA><epmRA>0.14</epmRA>
+      <pmDE>-147.47</pmDE><epmDE>0.14</epmDE>
+    </pm>
+    <plx><v>32.29</v><e>0.21</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>10.90</v><e>1.7</e><q>B</q><r>2006AstL...32..759G</r></Vel>
+    <spType>B6V</spType><spNum>0.0000A000.0030.0000000000000000</spNum>
+    <alias>2MASS J22081397-4657393</alias>
+    <alias>* alf Gru</alias>
+    <alias>ALS 15069</alias>
+    <alias>CCDM J22082-4658A</alias>
+    <alias>CD-47 14063</alias>
+    <alias>CEL 5438</alias>
+    <alias>CPC 0 19748</alias>
+    <alias>CPD-47 9830</alias>
+    <alias>[CS62] E9 70</alias>
+    <alias>CSI-47 14063 21</alias>
+    <alias>CSV 103076</alias>
+    <alias>EXO 2205.1-4712</alias>
+    <alias>FK5 829</alias>
+    <alias>Gaia DR2 6560604777053880704</alias>
+    <alias>Gaia DR3 6560604777055249536</alias>
+    <alias>GC 30942</alias>
+    <alias>GCRV 13901</alias>
+    <alias>GEN# +1.00209952</alias>
+    <alias>GJ 848.2</alias>
+    <alias>GJ 9767</alias>
+    <alias>HD 209952</alias>
+    <alias>HIC 109268</alias>
+    <alias>HIP 109268</alias>
+    <alias>HR 8425</alias>
+    <alias>IDS 22019-4727 A</alias>
+    <alias>IRAS 22051-4712</alias>
+    <alias>JP11 3451</alias>
+    <alias>LTT 8869</alias>
+    <alias>N30 4875</alias>
+    <alias>NAME Alnair</alias>
+    <alias>NLTT 52990</alias>
+    <alias>NSV 14040</alias>
+    <alias>PLX 5339</alias>
+    <alias>PLX 5339.00</alias>
+    <alias>PPM 327928</alias>
+    <alias>ROT 3215</alias>
+    <alias>SACS 483</alias>
+    <alias>SAO 230992</alias>
+    <alias>SKY# 42171</alias>
+    <alias>TD1 28783</alias>
+    <alias>TIC 279316667</alias>
+    <alias>TYC 8438-1959-1</alias>
+    <alias>UBV 18893</alias>
+    <alias>UBV M 26132</alias>
+    <alias>uvby98 100209952</alias>
+    <alias>WDS J22082-4658A</alias>
+    <alias>WEB 19636</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:39:50z)==== -->

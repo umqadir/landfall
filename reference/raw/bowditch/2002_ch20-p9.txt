@@ -1,0 +1,60 @@
+                                                                 SIGHT REDUCTION                                                303
+
+                                                                            GHA                             463° 43.0'
+                    h o = 32°28.7′                                          +/- 360°                        not applicable
+                             32°08.5′                                       Assumed Longitude               156° 43.0'
+                  – h c = --------------------------------
+                                      20.2 NM                               LHA                             307°
+the radius of the equal altitude circle passing through                     Tab Dec / d                     N74° 10.6' / n.a.
+the assumed position. The only remaining question is: in                    d Correction                    not applicable
+what direction from the assumed position is the body’s                      True Declination                N74° 10.6'
+actual GP. Pub. 229 also provides this final piece of                       Assumed Latitude                39°N (same)
+information. This is the value for Z tabulated with the hc                  Dec Inc / + or - d              10.6' / -24.8
+and d values discussed above. In this case, enter Pub. 229                  hc                              47° 12.6'
+as before, with LHA, assumed latitude, and declination.                     Total Correction                -4.2'
+Visual interpolation is sufficient. Extract the value Z =                   hc (computed)                   47° 08.4'
+143.3°. The relation between Z and Zn, the true azimuth,                    ho                              47° 13.6'
+is as follows:                                                              a (intercept)                   5.2 towards
+                                                                            Z                               018.9°
+                                                                            Zn                              018.9°
+    In northern latitudes:
+           LHA > 180°, then Z n = Z                                      2007. Reducing a Sun Sight
+           LHA < 180°, then Z n = 360° – Z
+                                                                              The example below points out the similarities between
+                                                                         reducing a Sun sight and reducing a star sight. It also dem-
+                                                                         onstrates the additional corrections required for low altitude
+    In southern latitudes:                                               (<10°) sights and sights taken during non-standard temper-
+          LHA > 180°, then Z n = 180° – Z                                ature and pressure conditions.
+          LHA < 180°, then Z n = 180° + Z                                     On June 16, 1994, at 05-15-23 local time, at DR posi-
+                                                                         tion L 30°N λ 45°W, a navigator takes a sight of the Sun’s
+                                                                         upper limb. The navigator has a height of eye of 18 feet, the
+     In this case, LHA > 180° and the vessel is in northern lati-        temperature is 88° F, and the atmospheric pressure is 982
+tude. Therefore, Zn = Z = 143.3°T. The navigator now has                 mb. The sextant altitude is 3° 20.2'. There is no index error.
+enough information to plot a line of position.                           Determine the observed altitude. See Figure 2007.
+                                                                              Apply the index and dip corrections to hs to obtain ha.
+    The values for the reduction of the Kochab sight follow:             Because ha is less than 10°, use the special altitude correction
+                                                                         table for sights between 0° and 10° located on the right inside
+   Body                                         Kochab                   front page of the Nautical Almanac.
+   Index Correction                             +2.1'                         Enter the table with the apparent altitude, the limb of
+   Dip Correction                               -6.7'                    the Sun used for the sight, and the period of the year. Inter-
+   Sum                                          -4.6'                    polation for the apparent altitude is not required. In this
+   hs                                           47° 19.1'                case, the table yields a correction of -29.4'. The correction’s
+   ha                                           47° 14.5'                algebraic sign is found at the head of each group of entries
+   Altitude Correction                          -.9'                     and at every change of sign.
+   Additional Correction                        not applicable                The additional correction is required because of the
+   Horizontal Parallax                          not applicable           non-standard temperature and atmospheric pressure under
+   Correction to ha                             -9'                      which the sight was taken. The correction for these non-
+   ho                                           47° 13.6'                standard conditions is found in the Additional Corrections
+   Date                                         16 May 1995              table located on page A4 in the front of the Nautical
+   DR latitude                                  39°N                     Almanac.
+   DR longitude                                 157° 08.0' W                  First, enter the Additional Corrections table with the
+   Observation Time                             20-07-43                 temperature and pressure to determine the correct zone
+   Watch Error                                  0                        letter: in this case, zone L. Then, locate the correction in the
+   Zone Time                                    20-07-43                 L column corresponding to the apparent altitude of 3° 16.1'.
+   Zone Description                             +10                      Interpolate between the table arguments of 3° 00.0' and 3°
+   GMT                                          06-07-43                 30.0' to determine the additional correction: +1.4'. The total
+   GMT Date                                     17 May 1995              correction to the apparent altitude is the sum of the altitude
+   Tab GHA                                      324° 28.4'               and additional corrections: -28.0'. This results in an ho of
+   GHA Increment                                1° 56.1'                 2° 48.1'.
+   SHA                                          137° 18.5'                    Next, determine the Sun’s GHA and declination.
+

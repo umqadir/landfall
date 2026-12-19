@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpha Ursae Majoris</name>
+  <!-- Q130076 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 243ms [243] -->
+    <oid>486427</oid>
+    <oname>* alf UMa</oname>
+    <otype>**</otype>
+    <jpos>11:03:43.67 +61:45:03.7</jpos>
+    <jradeg>165.931964674</jradeg>
+    <jdedeg>61.751034688</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>3.43</errRAmas><errDEmas>3.08</errDEmas>
+    <pm>
+      <v>138.53</v><e>0.52</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>255.5</pa>
+      <pmRA>-134.11</pmRA><epmRA>0.39</epmRA>
+      <pmDE>-34.70</pmDE><epmDE>0.35</epmDE>
+    </pm>
+    <plx><v>26.54</v><e>0.48</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-9.40</v><e>0.3</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>G9III+A7.5</spType><spNum>0.0001EA00.0020.0000000000100000</spNum>
+    <alias>2MASS J11034364+6145034</alias>
+    <alias>* 50 UMa</alias>
+    <alias>ADS 8035 AB</alias>
+    <alias>AG+62 691</alias>
+    <alias>* alf UMa</alias>
+    <alias>ASCC 128139</alias>
+    <alias>BD+62 1161</alias>
+    <alias>** BU 1077AB</alias>
+    <alias>CCDM J11037+6145AB</alias>
+    <alias>CSI+62 1161 1</alias>
+    <alias>CSV 101174</alias>
+    <alias>FK5 417</alias>
+    <alias>GC 15185</alias>
+    <alias>GCRV 6819</alias>
+    <alias>GEN# +1.00095689</alias>
+    <alias>HD 95689</alias>
+    <alias>[HFE83] 772</alias>
+    <alias>HIC 54061</alias>
+    <alias>HIP 54061</alias>
+    <alias>HR 4301</alias>
+    <alias>IRAS 11006+6201</alias>
+    <alias>IRC +60208</alias>
+    <alias>JP11 2021</alias>
+    <alias>LSPM J1103+6145</alias>
+    <alias>N30 2598</alias>
+    <alias>NAME Dubhe</alias>
+    <alias>NSV 5070</alias>
+    <alias>PLX 2575</alias>
+    <alias>PLX 2575.00</alias>
+    <alias>PMC 90-93 299</alias>
+    <alias>PMSC 10576+6217</alias>
+    <alias>PPM 17705</alias>
+    <alias>RAFGL 1454</alias>
+    <alias>ROT 1650</alias>
+    <alias>SAO 15384</alias>
+    <alias>SBC7 421</alias>
+    <alias>SBC9 648</alias>
+    <alias>SKY# 21122</alias>
+    <alias>SV* ZI 866</alias>
+    <alias>TD1 15325</alias>
+    <alias>TIC 99843265</alias>
+    <alias>UBV 10086</alias>
+    <alias>UBV M 16729</alias>
+    <alias>USNO 838</alias>
+    <alias>USNO-B1.0 1517-00189768</alias>
+    <alias>uvby98 100095689</alias>
+    <alias>WDS J11037+6145AB</alias>
+    <alias>WEB 9776</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:36:49z)==== -->

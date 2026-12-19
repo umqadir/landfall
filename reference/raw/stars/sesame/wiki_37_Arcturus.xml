@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Arcturus</name>
+  <!-- Q130112 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>2252964</oid>
+    <oname>* alf Boo</oname>
+    <otype>RG*</otype>
+    <jpos>14:15:39.67 +19:10:56.6</jpos>
+    <jradeg>213.915300295</jradeg>
+    <jdedeg>19.182409162</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>3.83</errRAmas><errDEmas>3.47</errDEmas>
+    <pm>
+      <v>2279.42</v><e>0.59</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>208.66</pa>
+      <pmRA>-1093.39</pmRA><epmRA>0.39</epmRA>
+      <pmDE>-2000.06</pmDE><epmDE>0.44</epmDE>
+    </pm>
+    <plx><v>88.83</v><e>0.54</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-5.229</v><e>0.0002</e><q>A</q><r>2018A&amp;A...616A...7S</r></Vel>
+    <spType>K1.5IIIFe-0.5</spType><spNum>0.00020300.0020.0000000000000000</spNum>
+    <alias>* 16 Boo</alias>
+    <alias>2MASS J14153968+1910558</alias>
+    <alias>AAVSO 1411+19</alias>
+    <alias>AG+19 1335</alias>
+    <alias>* alf Boo</alias>
+    <alias>AP J14153968+1910558</alias>
+    <alias>ASCC 870215</alias>
+    <alias>BD+19 2777</alias>
+    <alias>CCDM J14157+1911A</alias>
+    <alias>Ci 20 843</alias>
+    <alias>CNS5 3517</alias>
+    <alias>CSV 101433</alias>
+    <alias>FK5 526</alias>
+    <alias>GALAH 150210005801171</alias>
+    <alias>GAT 1341</alias>
+    <alias>GC 19242</alias>
+    <alias>GCRV 8341</alias>
+    <alias>GEN# +1.00124897</alias>
+    <alias>GJ 541</alias>
+    <alias>HD 124897</alias>
+    <alias>** HDS 2003A</alias>
+    <alias>[HFE83] 1018</alias>
+    <alias>HIC 69673</alias>
+    <alias>HIP 69673</alias>
+    <alias>HR 5340</alias>
+    <alias>IRAS 14133+1925</alias>
+    <alias>IRC +20270</alias>
+    <alias>JP11 2486</alias>
+    <alias>LFT 1084</alias>
+    <alias>LHS 48</alias>
+    <alias>LSPM J1415+1910</alias>
+    <alias>LTT 14184</alias>
+    <alias>N30 3229</alias>
+    <alias>NAME Arcturus</alias>
+    <alias>NLTT 36756</alias>
+    <alias>NSV 6603</alias>
+    <alias>PLX 3242</alias>
+    <alias>PLX 3242.00</alias>
+    <alias>PM 14134+1927</alias>
+    <alias>PM 14134-1927</alias>
+    <alias>PMC 90-93 376</alias>
+    <alias>PPM 130442</alias>
+    <alias>RAFGL 1693</alias>
+    <alias>ROT 2044</alias>
+    <alias>SAO 100944</alias>
+    <alias>SKY# 26028</alias>
+    <alias>SRS 30526</alias>
+    <alias>SV* ZI 1054</alias>
+    <alias>TD1 17351</alias>
+    <alias>TIC 459832522</alias>
+    <alias>TYC 1472-1436-1</alias>
+    <alias>UBV 12551</alias>
+    <alias>UBV M 20076</alias>
+    <alias>USNO 850</alias>
+    <alias>USNO-B1.0 1091-00221874</alias>
+    <alias>uvby98 100124897</alias>
+    <alias>WDS J14157+1911A</alias>
+    <alias>WEB 12132</alias>
+    <alias>YPAC 52</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:37:50z)==== -->

@@ -1,0 +1,81 @@
+276                                CALCULATIONS OF CELESTIAL NAVIGATION
+
+
+717. Finding Time of Meridian Transit                               This solution is the reverse of finding GHA. The larg-
+                                                               est tabulated value of GHA that does not exceed the desired
+     If a meridian altitude is to be observed other than by
+                                                               GHA is found in the tabulation for the day, and recorded,
+chance, a knowledge of the time of transit of the body
+                                                               with its time. The difference between this value and the de-
+across the meridian is needed.
+                                                               sired GHA is then used to enter the “Increments and
+     On a slow-moving vessel, or one traveling approxi-
+                                                               Corrections” table. The time interval corresponding to this
+mately east or west, the time need not be known with
+                                                               value is added to the time taken from the daily page. If there
+great accuracy. The right-hand daily page of the Nautical
+                                                               is a v correction, it is subtracted from the GHA difference
+Almanac gives the UT of transit of the Sun and Moon
+                                                               before the time interval is determined. The UT can be con-
+across the Greenwich meridian (approximately LMT of
+                                                               verted to any other kind of time desired. If the Greenwich
+transit across the local meridian) under the heading
+                                                               date differs from the local date at the time of transit (for the
+“Mer. Pass.” In the case of the Moon, an interpolation
+                                                               Sun this can occur only near the 180th meridian), a second
+should be made for longitude. This is performed in the
+                                                               solution may be needed. This possibility can often be avoid-
+same manner as finding the LMT of moonrise and moon-
+                                                               ed by making an approximate mental solution in advance.
+set (art. 730). In the case of planets, the tabulated accu-
+                                                               As the basis for this approximate solution, it is convenient
+racy is normally sufficient without interpolation. The
+                                                               to remember that the UT of Greenwich transit (GHA 0°) is
+time of transit of the navigational planets is given at the
+                                                               about the same as the LMT of local transit. To find the time
+lower right-hand corner of each left-hand daily page of
+                                                               of transit of a star, subtract its SHA from the desired GHA
+the Nautical Almanac. The tabulated values are for the
+middle day of the page. These times are the UT of transit      to find the desired GHA          . Determine the time corre-
+across the Greenwich meridian, but are approximately           sponding to GHA          , as explained above for the Sun.
+correct for the LMT of transit across the local meridian.           Aboard a moving vessel, the longitude at transit usual-
+Observations are started several minutes in advance and        ly depends upon the time of transit. An approximate men-
+continued until the altitude reaches a maximum and             tal solution may provide a time sufficiently close. In the ab-
+starts to decrease (a minimum and starts to increase for       sence of better information, use ZT 1200 for the Sun. Find
+lower transit). The greatest altitude occurs at upper tran-    the time of transit for the position at this time. The result is
+sit (and the least at lower transit). This method is not re-   the first estimate of the zone time of local apparent noon
+liable if there is a large northerly or southerly component    (LAN) or of meridian transit. For high accuracy a second
+of the vessel's motion, because the altitude at meridian       adjustment may occasionally be needed, but this is seldom
+transit changes slowly, particularly at low altitudes. At      justified because of the uncertainty of the vessel's position.
+this time the change due to the vessel's motion may be         If the second adjustment is made, the result is the second
+considerably greater than that due to apparent motion of       estimate.
+the body (rotation of the Earth), so that the highest alti-         The time of transit of the Sun can also be found by
+tude occurs several minutes before or after meridian           means of apparent time (Section 310). Meridian transit oc-
+transit.                                                       curs at LAT 12h00m00s. This can be converted to any other
+     If the moment at which the azimuth is 000° or 180°        kind of time desired.
+can be determined accurately, the observation can be                Example 2: Find the zone time of meridian transit of
+made at this time. However, this generally does not pro-       the Sun as observed aboard a ship steaming at 20 knots on
+vide a high order of accuracy.                                 course 255° on May 31, 2024, using the positional data giv-
+     If the longitude is known with sufficient accuracy,       en in Figure 717
+the time of transit can be computed. A number of meth-
+ods of computation have been devised, but perhaps the          Solution:
+simplest is to consider the GHA of the body equal to the                      May 31
+longitude if west, or 360°- λ if east, and find the time at                  360 °00.0 '
+which this occurs.
+                                                                       λ 112° 55.0'E
+Example 1: Find the zone time of meridian transit of the             GHA 247° 05.0'
+Sun at longitude 156°44.2'W on May 31, 2024.                              4h 240° 31.9'
+Solution:     May 31                                               26 12s
+                                                                      m
+                                                                               6° 33.1'
+           λ 156° 44.2'W                                               UT 4 26m12s May 31
+                                                                               h
+        GHA 156° 44.2'                                                 ZD (-)8     (rev.)
+         22h 150° 32.5'                                                ZT 12h26m12s (first estimate)
+      24m47s   6° 11.7'
+                                                                     The second estimate of the zone time of meridian tran-
+         UT 22h24m47s                                          sit is found by plotting the DR position for the first estimate
+         ZD (+)10       (rev.)                                 of the zone time of transit and then applying the dλ between
+              h m s
+         ZT 12 24 47                                           this DR and the 1200 DR to the time found by computation.
+

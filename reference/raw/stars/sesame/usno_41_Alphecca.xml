@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alphecca</name>
+  <!-- Q130122 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 131ms [131] -->
+    <oid>2831152</oid>
+    <oname>* alf CrB</oname>
+    <otype>SB*</otype>
+    <jpos>15:34:41.26 +26:42:52.8</jpos>
+    <jradeg>233.67195203403162</jradeg>
+    <jdedeg>26.71468500002472</jdedeg>
+    <refPos>2020yCat.1350....0G</refPos>
+    <errRAmas>0.2579</errRAmas><errDEmas>0.5589</errDEmas>
+    <pm>
+      <v>147.773</v><e>0.726</e><q>A</q><r>2020yCat.1350....0G</r>
+      <pa>126.4</pa>
+      <pmRA>118.927</pmRA><epmRA>0.344</epmRA>
+      <pmDE>-87.711</pmDE><epmDE>0.639</epmDE>
+    </pm>
+    <plx><v>42.2408</v><e>0.9770</e><q>A</q><r>2020yCat.1350....0G</r></plx>
+    <Vel><v>1.7</v><e>0.9</e><q>E</q><r>1953GCRV..C......0W</r></Vel>
+    <spType>A1IV</spType><spNum>0.0000D200.0028.0000000000000000</spNum>
+    <alias>1RXS J153441.5+264252</alias>
+    <alias>2MASS J15344125+2642529</alias>
+    <alias>* 5 CrB</alias>
+    <alias>AG+26 1496</alias>
+    <alias>* alf CrB</alias>
+    <alias>* alf CrB A</alias>
+    <alias>* alf CrB B</alias>
+    <alias>ASCC 690485</alias>
+    <alias>BD+27 2512</alias>
+    <alias>CNS5 3837</alias>
+    <alias>EUVE J1534+26.7</alias>
+    <alias>FK5 578</alias>
+    <alias>Gaia DR3 1222646935698492160</alias>
+    <alias>GC 20947</alias>
+    <alias>GCRV 8990</alias>
+    <alias>GEN# +1.00139006</alias>
+    <alias>GJ 9524</alias>
+    <alias>GSC 02029-01690</alias>
+    <alias>HD 139006</alias>
+    <alias>[HFE83] 1115</alias>
+    <alias>HGAM 637</alias>
+    <alias>HIC 76267</alias>
+    <alias>HIP 76267</alias>
+    <alias>HR 5793</alias>
+    <alias>IRAS 15325+2652</alias>
+    <alias>IRC +30275</alias>
+    <alias>JP11 2622</alias>
+    <alias>LSPM J1534+2642</alias>
+    <alias>N30 3502</alias>
+    <alias>NAME Alphecca</alias>
+    <alias>PLX 3519</alias>
+    <alias>PLX 3519.00</alias>
+    <alias>PMC 90-93 410</alias>
+    <alias>PPM 104146</alias>
+    <alias>ROT 2204</alias>
+    <alias>RX J1534.6+2642</alias>
+    <alias>SAO 83893</alias>
+    <alias>SBC7 545</alias>
+    <alias>SBC9 850</alias>
+    <alias>SKY# 28165</alias>
+    <alias>SRS 30578</alias>
+    <alias>TD1 18384</alias>
+    <alias>TIC 274945059</alias>
+    <alias>TYC 2029-1690-1</alias>
+    <alias>UBV 21417</alias>
+    <alias>UBV M 20847</alias>
+    <alias>USNO-B1.0 1167-00260913</alias>
+    <alias>uvby98 100139006</alias>
+    <alias>V* alf CrB</alias>
+    <alias>WEB 12948</alias>
+    <alias>[ZEH2003] RX J1534.6+2642 1</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:38:13z)==== -->

@@ -1,0 +1,60 @@
+                                        TIME MEASUREMENTS AND CONVERSIONS                                                     229
+
+306e. On April 1 the 1200 running fix long. of a ship is 179°55.2'W.   Answer: (1) WT 3h54m00s, (2) C 3h46m38s.
+  Eight hours later the DR long. is 178°48.9'E.
+Required: ZT and date of arrival at the second longitude.
+                                                                       308b. A chronometer 5m10s fast on UTC reads approxi-
+Answer: ZT 2000 Apr. 2.
+                                                                         mately 5h50m. About one minute later, when the UTC is
+306f. Incheon, long. 137°E, uses ZD (- 8h30m) for standard               a whole minute, a comparing watch with a 24-hour dial
+  time. Find the standard time and date at San Francisco,                will be set to UTC exactly. The ZT is approximately
+  long. 122°W, when the summer time at Incheon is 2000                   1145 and the long. 94°W.
+  on August 9.                                                         Required: (1) Reading of the watch at starting, (2)Reading
+Answer: ZT 0230 Aug. 9.                                                  of the chronometer, (3) Watch error if, instead of being
+                                                                         set to UTC, the watch setting is unchanged and the watch
+307a. At UTC 1400 on July 2 the chronometer reads                        reads 17h45m32s at comparison.(1) Reading of the watch
+  1h42m28s. At UTC 0800 on July 12 it reads 7h42m40s.                    at starting, (2)Reading of the chronometer, (3) Watch er-
+Required: (1) Chronometer error at GMT 1400 on July 2,                   ror if, instead of being set to UTC, the watch setting is
+  (2) Chronometer error at GMT 0800 on July 12, (3)Chro-                 unchanged and the watch reads 17h45m32s at compari-
+  nometer rate, (4) Chronometer time at ZT 1800 July 20,                 son.
+  at long. 153°21.7'W.                                                 Answer: (1) WT 17h46m00s (2) C 5h51m10s, (3) WE 28s
+                      m   s                   m    s
+Answer: (1) CE 17 32 slow, (2) CE 17 20 slow, (3) rate                   slow on UTC.
+  1.2s gaining, (4) C 3h42m51s.
+                                                                       308c. A watch is set to zone time, approximately. The long.
+307b. On March 5 the DR long. of a ship is about 151°E,                  is about 160°E. The watch is compared with a chronom-
+  and the zone time is about 1800. Chronometer error is                  eter which is 3m16s fast on UTC. When the chronometer
+  6m40s fast.                                                            reads 1h48m00s, the watch reads 12h45m02s.308c. A
+Required: UTC and date when the chronometer reads                        watch is set to zone time, approximately. The long. is
+  8h02m23s.                                                              about 160°E. The watch is compared with a chronometer
+Answer: UTC 7h55m43s on Mar. 5.                                          which is 3m16s fast on UTC. When the chronometer
+                                                                         reads 1h48m00s, the watch reads 12h45m02s.
+307c. On November 7 the EP long. of a ship is about 71°W,              Required: Watch error on zone time.
+  and the zone time is about 1900. Chronometer error is                Answer: WE 18s fast on ZT.
+  1m18s slow.
+Required: UTC and date when the chronometer reads (1)                  308d. On February 14 the DR long. is 63°46.1'W. An ob-
+  11h55m20s, (2) 11h59m50s.                                              servation of Dubhe is made when the watch reads
+Answer: (1) UTC 23h56m38s Nov. 7, (2) UTC 0h01m08s                       6h07m30s PM. The watch is 11s slow on zone time.
+  Nov. 8.                                                              Required: UTC and date.
+                                                                       Answer: UTC 22h07m41s Feb. 14.
+307d. At UTC 2200 a comparing watch is checked by time
+  signal, and found to read 10h00m05s. The chronometer                 308e. On December 11 a watch is set to zone time, approx-
+  errors are then determined by means of the com- paring                 imately. The long. is 137°W. The chronometer is 3m35s
+  watch. When the watch reads 10h06m00s, chronometer A                   fast on UTC. When the chronometer reads 4h40m00s, the
+  reads 10h11m17s, and when the watch reads 10h08m00s,                   watch reads 7h36m06s PM.
+  chronometer B reads 9h59m06s.                                        Required: (1) Watch error on UTC, (2) UTC and date
+Required: (1) Watch error, (2) Error of chronometer A, (3)               about 20 minutes later, when the watch reads 7h55m52s.
+  Error of chronometer B.
+                                                                       Answer: (1) WE 2h59m42s fast on UTC, (2) UTC 4h56m10s
+Answer: (1) WE 5s fast on UTC, (2) CEA 5m22s fast, (3)                   Dec. 12.
+  CEB 8m49s slow.
+                                                                       308f. Shortly before taking morning sights on January 17
+                                                                         the navigator compares his watch with the chronometer.
+308a. A chronometer 7m22s slow on UTC reads approxi-
+                                                                         When the chronometer reads 2h30m00s, the watch reads
+  mately 3h45m. About two minutes later, when the UTC is
+  a whole minute, a comparing watch will be set to UTC                   6h13m12s AM. The chronometer is 17m15s fast on UTC.
+  exactly.                                                               The long. is 118°W.
+Required: (1) Reading of the watch at starting, (2) Reading            Required: (1) C-WT, (2) UTC and date a little later when
+  of the chronometer.                                                    Regulus is observed at WT 6h28m47s AM.
+

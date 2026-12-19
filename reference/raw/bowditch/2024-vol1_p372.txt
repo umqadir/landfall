@@ -1,0 +1,38 @@
+360                                                 SIGHT REDUCTION
+
+
+                                                                 45°N, LHA 60°, and Dec. 5°45.5'N. Data are exhibited in
+                                                                 Figure 2008b.
+                                                                     The respondents for the entering arguments (Lat. 45"
+                                                                 Same Name as Declination, LHA 60°, and Dec. 5°) are:
+                                                                     Tabular altitude,ht (Tab. Hc)     24°26.8'
+                                                                     Altitude difference, d            (+)44.3'
+                                                                     Azimuth angle, Z                   108.6°
+                                                                      Note that Dec. Inc. 45.5' is the vertical argument for
+                                                                 entering the Interpolation Table to extract the correction for
+                                                                 tens of minutes of altitude difference, d, and that it also
+                                                                 indicates the subtable where the correction for minutes and
+                                                                 tenths of minutes (Units and Decimals) of altitude differ-
+                                                                 ence, d, is found. Entering the Interpolation Table with Dec.
+             Figure 2008a. Interpolation Table.                  Inc. 45.5' as the vertical argument, the correction for 40' of
+                                                                 the altitude difference is 30.3'; the correction for 4.3' of the
+     In the use of the second part of the altitude difference,   altitude difference is 3.3'. Adding the two parts, the correc-
+the Interpolation Table arguments are the nearest Dec. Inc.      tion is (+)33.6', the sign of the correction being in accor-
+ending in 0.5 and Units and Decimals. The respondent is:         dance with the sign of the altitude difference, d.
+                                                                      No special table is provided for interpolation of the azi-
+      Units and Decimals x (Dec. Inc./60').
+                                                                 muth angle, and the differences are not tabulated. With lat-
+     In computing the table, the values in the Tens part of      itude and local hour angle constant, the successive azimuth
+the multiplication table were modified by small quantities       angle differences corresponding to 1° increase in declina-
+varying from -0.042' to +0.033' before rounding to the tab-      tion are less than 10.0° for altitudes less than 84°, and can
+ular precision to compensate for any difference between the      easily be found by inspection. If formal interpolation of azi-
+actual Dec. Inc. and the nearest Dec. Inc. ending in 0.5         muth angle is desired, the degrees and tenths of degrees of
+when using the Units and Decimals part of the table.             azimuth angle difference are treated as minutes and tenths
+     As an example of the use of the Interpolation Table, the    of minutes in obtaining the required correction from the
+computed altitude and true azimuth are determined for Lat.       Units and Decimals subtable to the right of the declination
+
+
+
+
+                               Figure 2008b. Data from main tables and Interpolation Table.
+

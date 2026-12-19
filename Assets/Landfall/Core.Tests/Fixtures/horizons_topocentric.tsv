@@ -1,0 +1,213 @@
+# JPL Horizons API, EPHEM_TYPE=OBSERVER, format=text, CSV_FORMAT=YES, topocentric CENTER='coord@399',
+# COORD_TYPE=GEODETIC, SITE_COORD='lonE,lat,alt_km', TIME_TYPE='UT', ANG_FORMAT=DEG, EXTRA_PREC=YES,
+# QUANTITIES='2,4'; one request with APPARENT='AIRLESS' and one with APPARENT='REFRACTED' per site and body.
+# 8 of the 60 geocentric instants x 4 sites x Sun/Moon/Venus. Raw files and URLs: reference/raw/horizons/.
+#
+# Columns:
+#   utc_iso jd_ut   as in horizons_geocentric.tsv (UT = UTC for these dates)
+#   lat_deg lon_deg alt_km   site from the response header 'Center geodetic' (geodetic on the Earth
+#             ellipsoid in 'Center radii'); Horizons prints longitude 0..360 E, converted here to (-180,180] E
+#   body
+#   ra_app_deg dec_app_deg   topocentric airless apparent RA/Dec, equator and equinox of date (APPARENT=AIRLESS)
+#   az_deg    airless apparent azimuth, clockwise from north (identical in the REFRACTED response; checked)
+#   el_airless_deg   airless apparent elevation of the target centre (parallax included, no refraction)
+#   el_refracted_deg Horizons' refracted elevation. COMPARISON ONLY, not a pass/fail reference: the model
+#             (quoted below) is approximate, for 10 C, 1010 mb, and Horizons applies it at every elevation,
+#             including below the horizon, where the value has no physical meaning.
+#   raw_file raw_file_refracted
+#
+# Response header (from topo_capetown_moon_301_airless.txt):
+#   Target body name: Moon (301)                      {source: DE441}
+#   Center body name: Earth (399)                     {source: DE441}
+#   Center-site name: (user defined site below)
+#   Center pole/equ : ITRF93                          {East-longitude positive}
+#   Center radii    : 6378.137, 6378.137, 6356.752 km {Equator_a, b, pole_c}
+#   Rel. light bend : Sun                             {source: DE441}
+#   Atmos refraction: NO (AIRLESS)
+#   EOP file        : eop.261123.p270219
+#   EOP coverage    : DATA-BASED 1962-JAN-20 TO 2026-NOV-23. PREDICTS-> 2027-FEB-18
+#   Units conversion: 1 au= 149597870.700 km, c= 299792.458 km/s, 1 day= 86400.0 s
+#
+# Column definitions copied from the AIRLESS response footer:
+#  TIME
+#
+#    Times PRIOR to 1962 are UT1, a mean-solar time closely related to the
+#  prior but now-deprecated GMT. Times AFTER 1962 are in UTC, the current
+#  civil or "wall-clock" time-scale. UTC is kept within 0.9 seconds of UT1
+#  using integer leap-seconds for 1972 and later years.
+#
+#    Conversion from the internal Barycentric Dynamical Time (TDB) of solar
+#  system dynamics to the non-uniform civil UT time-scale requested for output
+#  has not been determined for UTC times after the next July or January 1st.
+#  Therefore, the last known leap-second is used as a constant over future
+#  intervals.
+#
+#    Time tags refer to the UT time-scale conversion from TDB on Earth
+#  regardless of observer location within the solar system, although clock
+#  rates may differ due to the local gravity field and no analog to "UT"
+#  may be defined for that location.
+#
+#    Any 'b' symbol in the 1st-column denotes a B.C. date. First-column blank
+#  (" ") denotes an A.D. date.
+#  CALENDAR SYSTEM
+#
+#    Mixed calendar mode was active such that calendar dates after AD 1582-Oct-15
+#  (if any) are in the modern Gregorian system. Dates prior to 1582-Oct-5 (if any)
+#  are in the Julian calendar system, which is automatically extended for dates
+#  prior to its adoption on 45-Jan-1 BC.  The Julian calendar is useful for
+#  matching historical dates. The Gregorian calendar more accurately corresponds
+#  to the Earth's orbital motion and seasons. A "Gregorian-only" calendar mode is
+#  available if such physical events are the primary interest.
+#
+#    NOTE: "n.a." in output means quantity "not available" at the print-time.
+#
+#  SOLAR PRESENCE (OBSERVING SITE)
+#    Time tag is followed by a blank, then a solar-presence symbol:
+#
+#         '*'  Daylight (refracted solar upper-limb on or above apparent horizon)
+#         'C'  Civil twilight/dawn
+#         'N'  Nautical twilight/dawn
+#         'A'  Astronomical twilight/dawn
+#         ' '  Night OR geocentric ephemeris
+#
+#  LUNAR PRESENCE (OBSERVING SITE)
+#    The solar-presence symbol is immediately followed by a lunar-presence symbol:
+#
+#         'm'  Refracted upper-limb of Moon on or above apparent horizon
+#         ' '  Refracted upper-limb of Moon below apparent horizon OR geocentric
+#              ephemeris
+#   'R.A.__(a-app), DEC___(a-app),' =
+#    Airless apparent right ascension and declination of the target center
+#  with respect to an instantaneous reference frame defined by the Earth equator
+#  of-date (z-axis) and meridian containing the Earth equinox of-date (x-axis,
+#  EOP-corrected IAU76/80). Compensated for down-leg light-time delay,
+#  gravitational deflection of light, stellar aberration, precession & nutation.
+#  Note: equinox (RA origin) is offset -53 mas from the of-date frame defined by
+#  the IAU06/00a P & N system.
+#
+#    Units: RA  in decimal degrees, ddd.fffff{ffff}
+#           DEC in decimal degrees  sdd.fffff{ffff}
+#   'Azimuth_(a-app), Elevation_(a-app),' =
+#    Airless apparent azimuth and elevation of target center. Compensated
+#  for light-time, the gravitational deflection of light, stellar aberration,
+#  precession and nutation. Azimuth is measured clockwise from north:
+#
+#    North(0) -> East(90) -> South(180) -> West(270) -> North (360)
+#
+#  Elevation angle is with respect to a plane perpendicular to the reference
+#  surface local zenith direction. TOPOCENTRIC ONLY.  Units: DEGREES
+#
+# From the REFRACTED response footer:
+#   'Azimuth_(r-app), Elevation_(r-app),' =
+#    Refracted apparent azimuth and elevation of target center. Compensated
+#  for light-time, the gravitational deflection of light, stellar aberration,
+#  approximate atmospheric yellow-light refraction, precession and nutation.
+#  Azimuth is measured clockwise from north:
+#
+#    North(0) -> East(90) -> South(180) -> West(270) -> North (360)
+#
+#  Elevation angle is with respect to a plane perpendicular to the reference
+#  surface local zenith direction. TOPOCENTRIC ONLY.  Units: DEGREES
+#
+# Refraction model, quoted from the Horizons manual (doc_horizons_manual.html):
+#   The program computes approximate refraction angles assuming yellow-light observations at 10 deg C
+#   sea-level with pressure of 1010 millibars. Corrected coordinates should be accurate to < 10 arcsec,
+#   but errors may be much larger near the horizon (+- 0.3 deg) or fluctuate unpredictably with local
+#   weather.
+utc_iso	jd_ut	lat_deg	lon_deg	alt_km	body	ra_app_deg	dec_app_deg	az_deg	el_airless_deg	el_refracted_deg	raw_file	raw_file_refracted
+1995-06-11T07:43:28.000	2449879.821851852	-33.9	18.4	-1.05861E-12	Sun	79.059531417	23.058084108	43.864164926	18.409285376	18.459120091	topo_capetown_sun_10_airless.txt	topo_capetown_sun_10_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	-33.9	18.4	-1.05861E-12	Moon	231.445990387	-16.305007713	201.778036050	-36.946842922	-36.300230172	topo_capetown_moon_301_airless.txt	topo_capetown_moon_301_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	-33.9	18.4	-1.05861E-12	Venus	58.864889482	19.283750449	28.385882781	31.563097112	31.590500527	topo_capetown_venus_299_airless.txt	topo_capetown_venus_299_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	0.0	-160.0	0.0	Sun	79.056036520	23.055675825	301.493772343	-41.439292964	-40.792680214	topo_eqpacific_sun_10_airless.txt	topo_eqpacific_sun_10_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	0.0	-160.0	0.0	Moon	232.029048156	-17.360739249	136.953530269	65.901819536	65.909403899	topo_eqpacific_moon_301_airless.txt	topo_eqpacific_moon_301_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	0.0	-160.0	0.0	Venus	58.863503536	19.282135313	310.908928373	-59.717645794	-59.071033044	topo_eqpacific_venus_299_airless.txt	topo_eqpacific_venus_299_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	40.7	-74.0	0.0	Sun	79.059196270	23.054344055	39.648307810	-15.254641263	-14.608028513	topo_nyc_sun_10_airless.txt	topo_nyc_sun_10_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	40.7	-74.0	0.0	Moon	230.960430723	-17.779631659	243.676316149	2.677699839	2.920825108	topo_nyc_moon_301_airless.txt	topo_nyc_moon_301_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	40.7	-74.0	0.0	Venus	58.865294168	19.281452257	57.223111921	-6.810160175	-6.163547425	topo_nyc_venus_299_airless.txt	topo_nyc_venus_299_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	64.1	-21.9	.050	Sun	79.059068167	23.054360135	83.043208951	22.392632452	22.433170995	topo_reykjavik_sun_10_airless.txt	topo_reykjavik_sun_10_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	64.1	-21.9	.050	Moon	231.323400628	-17.865174522	291.437328254	-29.683757957	-29.037145207	topo_reykjavik_moon_301_airless.txt	topo_reykjavik_moon_301_refracted.txt
+1995-06-11T07:43:28.000	2449879.821851852	64.1	-21.9	.050	Venus	58.864904685	19.281373373	103.401654289	27.815018527	27.846851616	topo_reykjavik_venus_299_airless.txt	topo_reykjavik_venus_299_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	-33.9	18.4	-1.05861E-12	Sun	134.118958720	17.289009555	237.694069592	-63.143537701	-62.496924951	topo_capetown_sun_10_airless.txt	topo_capetown_sun_10_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	-33.9	18.4	-1.05861E-12	Moon	289.959875983	-23.114769160	357.115043349	79.202492781	79.205729519	topo_capetown_moon_301_airless.txt	topo_capetown_moon_301_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	-33.9	18.4	-1.05861E-12	Venus	93.511939860	21.912963311	124.239617839	-70.805563322	-70.158950572	topo_capetown_venus_299_airless.txt	topo_capetown_venus_299_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	0.0	-160.0	0.0	Sun	134.120897792	17.288924317	50.245235594	62.307846601	62.316743226	topo_eqpacific_sun_10_airless.txt	topo_eqpacific_sun_10_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	0.0	-160.0	0.0	Moon	290.004673444	-22.929873196	174.949188127	-66.975611489	-66.328998739	topo_eqpacific_moon_301_airless.txt	topo_eqpacific_moon_301_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	0.0	-160.0	0.0	Venus	93.510819174	21.913269825	321.536069448	61.534349310	61.543539247	topo_eqpacific_venus_299_airless.txt	topo_eqpacific_venus_299_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	40.7	-74.0	0.0	Sun	134.118177605	17.287035290	266.840956291	30.715599931	30.743921343	topo_nyc_sun_10_airless.txt	topo_nyc_sun_10_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	40.7	-74.0	0.0	Moon	290.711312155	-23.803884045	106.991740163	-17.110857156	-16.464244406	topo_nyc_moon_301_airless.txt	topo_nyc_moon_301_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	40.7	-74.0	0.0	Venus	93.509760187	21.911103430	295.895824561	3.761157784	3.958586638	topo_nyc_venus_299_airless.txt	topo_nyc_venus_299_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	64.1	-21.9	.050	Sun	134.118858154	17.286083207	300.653224915	4.796839273	4.963178721	topo_reykjavik_sun_10_airless.txt	topo_reykjavik_sun_10_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	64.1	-21.9	.050	Moon	290.244009657	-24.139974522	144.007344344	-3.584815420	-2.938202670	topo_reykjavik_moon_301_airless.txt	topo_reykjavik_moon_301_refracted.txt
+2009-08-03T21:18:15.000	2455047.387673611	64.1	-21.9	.050	Venus	93.511024935	21.910430955	338.489182531	-2.099064134	-1.452451384	topo_reykjavik_venus_299_airless.txt	topo_reykjavik_venus_299_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	-33.9	18.4	-1.05861E-12	Sun	82.812113944	23.274386976	170.255092396	-79.234939188	-78.588326438	topo_capetown_sun_10_airless.txt	topo_capetown_sun_10_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	-33.9	18.4	-1.05861E-12	Moon	171.284501569	6.036746515	273.081148318	-6.260226913	-5.613614163	topo_capetown_moon_301_airless.txt	topo_capetown_moon_301_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	-33.9	18.4	-1.05861E-12	Venus	85.559239399	23.684408817	183.995471878	-79.761977886	-79.115365136	topo_capetown_venus_299_airless.txt	topo_capetown_venus_299_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	0.0	-160.0	0.0	Sun	82.812053346	23.274902564	351.757650339	66.467613636	66.474998269	topo_eqpacific_sun_10_airless.txt	topo_eqpacific_sun_10_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	0.0	-160.0	0.0	Moon	172.946106470	5.547892893	84.442164913	3.422234275	3.632207932	topo_eqpacific_moon_301_airless.txt	topo_eqpacific_moon_301_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	0.0	-160.0	0.0	Venus	85.559412854	23.684729678	358.119854388	66.301731922	66.309174935	topo_eqpacific_venus_299_airless.txt	topo_eqpacific_venus_299_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	40.7	-74.0	0.0	Sun	82.810132562	23.272550676	287.809005108	15.237543793	15.297878567	topo_nyc_sun_10_airless.txt	topo_nyc_sun_10_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	40.7	-74.0	0.0	Moon	172.034380118	5.017303462	180.597906872	54.315918535	54.328081465	topo_nyc_moon_301_airless.txt	topo_nyc_moon_301_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	40.7	-74.0	0.0	Venus	85.558174985	23.683376472	286.535554303	17.480060601	17.532612855	topo_nyc_venus_299_airless.txt	topo_nyc_venus_299_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	64.1	-21.9	.050	Sun	82.811375287	23.271655222	325.238534452	2.328007967	2.590017002	topo_reykjavik_sun_10_airless.txt	topo_reykjavik_sun_10_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	64.1	-21.9	.050	Moon	171.721520513	4.753893602	237.458607162	19.752386728	19.798706587	topo_reykjavik_moon_301_airless.txt	topo_reykjavik_moon_301_refracted.txt
+2024-06-13T22:54:35.000	2460475.454571759	64.1	-21.9	.050	Venus	85.558862660	23.682829655	322.930769459	3.426765053	3.636561675	topo_reykjavik_venus_299_airless.txt	topo_reykjavik_venus_299_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	-33.9	18.4	-1.05861E-12	Sun	160.125751155	8.384552154	285.520914186	7.656122079	7.770409286	topo_capetown_sun_10_airless.txt	topo_capetown_sun_10_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	-33.9	18.4	-1.05861E-12	Moon	250.826108256	-27.425604180	68.814008214	74.933041500	74.937609145	topo_capetown_moon_301_airless.txt	topo_capetown_moon_301_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	-33.9	18.4	-1.05861E-12	Venus	129.574075381	18.590102303	277.738660186	-22.754803778	-22.108191028	topo_capetown_venus_299_airless.txt	topo_capetown_venus_299_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	0.0	-160.0	0.0	Sun	160.130050777	8.383042029	81.380469196	-13.403315639	-12.756702889	topo_eqpacific_sun_10_airless.txt	topo_eqpacific_sun_10_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	0.0	-160.0	0.0	Moon	250.349275861	-27.135740318	204.911485774	-59.808671890	-59.162059140	topo_eqpacific_moon_301_airless.txt	topo_eqpacific_moon_301_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	0.0	-160.0	0.0	Venus	129.577466322	18.589399691	70.623118791	16.089937406	16.147083047	topo_eqpacific_venus_299_airless.txt	topo_eqpacific_venus_299_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	40.7	-74.0	0.0	Sun	160.128318868	8.381836487	149.409610717	54.113995128	54.126248439	topo_nyc_sun_10_airless.txt	topo_nyc_sun_10_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	40.7	-74.0	0.0	Moon	251.330469772	-27.957038839	101.505861030	-31.397931506	-30.751318756	topo_nyc_moon_301_airless.txt	topo_nyc_moon_301_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	40.7	-74.0	0.0	Venus	129.575364537	18.588580218	210.605205609	65.233902963	65.241725365	topo_nyc_venus_299_airless.txt	topo_nyc_venus_299_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	64.1	-21.9	.050	Sun	160.127118448	8.381122406	219.974247629	29.145480600	29.175626117	topo_reykjavik_sun_10_airless.txt	topo_reykjavik_sun_10_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	64.1	-21.9	.050	Moon	250.966970787	-28.360496673	131.466029556	-12.354990541	-11.708377791	topo_reykjavik_moon_301_airless.txt	topo_reykjavik_moon_301_refracted.txt
+2025-08-31T15:46:01.000	2460919.156956018	64.1	-21.9	.050	Venus	129.574881575	18.587844865	255.665968355	27.453440401	27.485757212	topo_reykjavik_venus_299_airless.txt	topo_reykjavik_venus_299_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	-33.9	18.4	-1.05861E-12	Sun	244.925202909	-21.435928761	156.783434876	-31.074046673	-30.427433923	topo_capetown_sun_10_airless.txt	topo_capetown_sun_10_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	-33.9	18.4	-1.05861E-12	Moon	131.031497115	20.454859809	45.001143523	20.887629138	20.931300426	topo_capetown_moon_301_airless.txt	topo_capetown_moon_301_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	-33.9	18.4	-1.05861E-12	Venus	205.422585763	-9.280843399	115.056735999	-18.062008341	-17.415395591	topo_capetown_venus_299_airless.txt	topo_capetown_venus_299_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	0.0	-160.0	0.0	Sun	244.923529558	-21.438764158	224.703780785	59.052488230	59.062649161	topo_eqpacific_sun_10_airless.txt	topo_eqpacific_sun_10_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	0.0	-160.0	0.0	Moon	129.704560780	19.485246491	297.910171317	-44.552179047	-43.905566297	topo_eqpacific_moon_301_airless.txt	topo_eqpacific_moon_301_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	0.0	-160.0	0.0	Venus	205.413011912	-9.284931738	259.545784426	27.227691975	27.260316603	topo_eqpacific_venus_299_airless.txt	topo_eqpacific_venus_299_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	40.7	-74.0	0.0	Sun	244.922540494	-21.439213728	264.759033262	-27.813194017	-27.166581267	topo_nyc_sun_10_airless.txt	topo_nyc_sun_10_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	40.7	-74.0	0.0	Moon	130.957658401	18.940756710	42.639542922	-18.311264555	-17.664651805	topo_nyc_moon_301_airless.txt	topo_nyc_moon_301_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	40.7	-74.0	0.0	Venus	205.415835200	-9.287650469	309.439831931	-47.931693657	-47.285080907	topo_nyc_venus_299_airless.txt	topo_nyc_venus_299_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	64.1	-21.9	.050	Sun	244.924055561	-21.439612518	334.343902538	-45.492731153	-44.846118403	topo_reykjavik_sun_10_airless.txt	topo_reykjavik_sun_10_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	64.1	-21.9	.050	Moon	130.873191754	18.899682352	85.932937244	19.119544754	19.167464784	topo_reykjavik_moon_301_airless.txt	topo_reykjavik_moon_301_refracted.txt
+2026-11-28T23:59:35.000	2461373.499710648	64.1	-21.9	.050	Venus	205.419159189	-9.289310897	24.394756652	-33.301778244	-32.655165494	topo_reykjavik_venus_299_airless.txt	topo_reykjavik_venus_299_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	-33.9	18.4	-1.05861E-12	Sun	207.225120451	-11.215099160	104.870340327	-1.890461908	-1.243849158	topo_capetown_sun_10_airless.txt	topo_capetown_sun_10_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	-33.9	18.4	-1.05861E-12	Moon	262.982464270	-24.528601713	155.173891836	-27.194045657	-26.547432907	topo_capetown_moon_301_airless.txt	topo_capetown_moon_301_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	-33.9	18.4	-1.05861E-12	Venus	174.519619053	3.829959286	73.641400646	16.399050679	16.455114025	topo_capetown_venus_299_airless.txt	topo_capetown_venus_299_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	0.0	-160.0	0.0	Sun	207.220623567	-11.216604472	258.664845780	8.240134724	8.347359412	topo_eqpacific_sun_10_airless.txt	topo_eqpacific_sun_10_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	0.0	-160.0	0.0	Moon	262.140056731	-25.692053017	223.022849964	53.629551854	53.642023871	topo_eqpacific_moon_301_airless.txt	topo_eqpacific_moon_301_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	0.0	-160.0	0.0	Venus	174.516205517	3.828770262	274.199776879	-24.244938995	-23.598326245	topo_eqpacific_venus_299_airless.txt	topo_eqpacific_venus_299_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	40.7	-74.0	0.0	Sun	207.222610420	-11.217728069	336.178506833	-58.555954710	-57.909341960	topo_nyc_sun_10_airless.txt	topo_nyc_sun_10_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	40.7	-74.0	0.0	Moon	261.873145054	-25.758924059	263.090107664	-33.338768884	-32.692156134	topo_nyc_moon_301_airless.txt	topo_nyc_moon_301_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	40.7	-74.0	0.0	Venus	174.518522863	3.827434826	27.647022838	-41.753672932	-41.107060182	topo_nyc_venus_299_airless.txt	topo_nyc_venus_299_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	64.1	-21.9	.050	Sun	207.223755321	-11.218509057	46.527323363	-30.310494769	-29.663882019	topo_reykjavik_sun_10_airless.txt	topo_reykjavik_sun_10_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	64.1	-21.9	.050	Moon	262.493342853	-25.916977118	337.688671379	-50.499152997	-49.852540247	topo_reykjavik_moon_301_airless.txt	topo_reykjavik_moon_301_refracted.txt
+2028-10-22T03:50:50.000	2462066.660300926	64.1	-21.9	.050	Venus	174.518882134	3.827019583	72.463114478	-4.113879465	-3.467266715	topo_reykjavik_venus_299_airless.txt	topo_reykjavik_venus_299_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	-33.9	18.4	-1.05861E-12	Sun	345.429523353	-6.220992952	260.049517999	-3.575274103	-2.928661353	topo_capetown_sun_10_airless.txt	topo_capetown_sun_10_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	-33.9	18.4	-1.05861E-12	Moon	347.692851422	0.989345654	267.302740799	-5.775613356	-5.129000606	topo_capetown_moon_301_airless.txt	topo_capetown_moon_301_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	-33.9	18.4	-1.05861E-12	Venus	299.741730182	-16.936341347	219.636279025	-28.809402364	-28.162789614	topo_capetown_venus_299_airless.txt	topo_capetown_venus_299_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	0.0	-160.0	0.0	Sun	345.434025278	-6.222413716	96.320636148	10.093957891	10.183349346	topo_eqpacific_sun_10_airless.txt	topo_eqpacific_sun_10_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	0.0	-160.0	0.0	Moon	349.388945149	0.474901172	89.522305363	6.199276137	6.335597843	topo_eqpacific_moon_301_airless.txt	topo_eqpacific_moon_301_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	0.0	-160.0	0.0	Venus	299.746519239	-16.940426644	118.479216344	52.333901908	52.346972373	topo_eqpacific_venus_299_airless.txt	topo_eqpacific_venus_299_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	40.7	-74.0	0.0	Sun	345.431436229	-6.224166897	188.346759768	42.735770853	42.754064510	topo_nyc_sun_10_airless.txt	topo_nyc_sun_10_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	40.7	-74.0	0.0	Moon	348.423487125	-0.132072268	184.833959277	49.066698767	49.081375512	topo_nyc_moon_301_airless.txt	topo_nyc_moon_301_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	40.7	-74.0	0.0	Venus	299.741341268	-16.942648939	231.131779596	14.950710542	15.012191964	topo_nyc_venus_299_airless.txt	topo_nyc_venus_299_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	64.1	-21.9	.050	Sun	345.430668008	-6.224635331	238.512079290	7.522086314	7.638118082	topo_reykjavik_sun_10_airless.txt	topo_reykjavik_sun_10_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	64.1	-21.9	.050	Moon	348.125880115	-0.362370172	238.194950285	13.964368321	14.030113946	topo_reykjavik_moon_301_airless.txt	topo_reykjavik_moon_301_refracted.txt
+2030-03-04T17:32:15.000	2462565.230729167	64.1	-21.9	.050	Venus	299.742051269	-16.942938192	274.931540988	-21.275687238	-20.629074488	topo_reykjavik_venus_299_airless.txt	topo_reykjavik_venus_299_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	-33.9	18.4	-1.05861E-12	Sun	59.085616310	20.402145303	298.119356658	4.267277627	4.448308180	topo_capetown_sun_10_airless.txt	topo_capetown_sun_10_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	-33.9	18.4	-1.05861E-12	Moon	348.808906230	-3.911020654	232.965981316	-36.644989819	-35.998377069	topo_capetown_moon_301_airless.txt	topo_capetown_moon_301_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	-33.9	18.4	-1.05861E-12	Venus	68.789868594	24.871194861	307.413902645	8.108430141	8.217175365	topo_capetown_venus_299_airless.txt	topo_capetown_venus_299_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	0.0	-160.0	0.0	Sun	59.090006252	20.400327140	68.572545335	-17.414902511	-16.768289761	topo_eqpacific_sun_10_airless.txt	topo_eqpacific_sun_10_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	0.0	-160.0	0.0	Moon	349.918530449	-4.533601069	97.113122309	50.332523050	50.346559782	topo_eqpacific_moon_301_airless.txt	topo_eqpacific_moon_301_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	0.0	-160.0	0.0	Venus	68.804441111	24.863845888	62.233015132	-25.508628595	-24.862015845	topo_eqpacific_venus_299_airless.txt	topo_eqpacific_venus_299_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	40.7	-74.0	0.0	Sun	59.088415141	20.399738406	129.759690992	62.034031929	62.043031909	topo_nyc_sun_10_airless.txt	topo_nyc_sun_10_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	40.7	-74.0	0.0	Moon	348.782435794	-5.130472520	235.561354175	26.744510335	26.777809389	topo_nyc_moon_301_airless.txt	topo_nyc_moon_301_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	40.7	-74.0	0.0	Venus	68.800206984	24.862872267	110.473861275	58.803736641	58.813997586	topo_nyc_venus_299_airless.txt	topo_nyc_venus_299_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	64.1	-21.9	.050	Sun	59.087077912	20.398925888	218.412968061	42.062546846	42.081274254	topo_reykjavik_sun_10_airless.txt	topo_reykjavik_sun_10_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	64.1	-21.9	.050	Moon	348.905440081	-5.313565518	276.388219329	-8.992756792	-8.346144042	topo_reykjavik_moon_301_airless.txt	topo_reykjavik_moon_301_refracted.txt
+2044-05-21T15:22:13.000	2467757.140428241	64.1	-21.9	.050	Venus	68.795107646	24.860226242	207.708921757	48.688968087	48.703840496	topo_reykjavik_venus_299_airless.txt	topo_reykjavik_venus_299_refracted.txt

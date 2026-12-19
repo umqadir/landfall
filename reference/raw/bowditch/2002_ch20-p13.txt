@@ -1,0 +1,61 @@
+                                                       SIGHT REDUCTION                                                       307
+
+   Body                                Moon (UL)                     correction corresponding to a d factor of +12.1 is +0.1. It is
+   Index Correction                    0.0'                          important to extract the correction with the correct
+   Dip (18 feet)                       -4.1'                         algebraic sign. The d correction may be positive or negative
+   Sum                                 -4.1'                         depending on whether the Moon’s declination is increasing
+   Sextant Altitude (hs)               26° 06.7'                     or decreasing in the interval covered by the d factor. In this
+   Apparent Altitude (ha)              26° 02.6'                     case, the Moon’s declination at 10-00-00 GMT on 16 June
+   Altitude Correction                 +60.5'                        was S 00° 13.7'; at 11-00-00 on the same date the Moon’s
+   Additional Correction               0.0'                          declination was S 00° 25.8'. Therefore, since the
+   Horizontal Parallax (58.4)          +4.0'                         declination was increasing over this period, the d correction
+   Moon Upper Limb Correction          -30.0'                        is positive. Do not determine the sign of this correction by
+   Correction to ha                    +34.5'                        noting the trend in the d factor. In other words, had the d
+   Observed Altitude (ho)              26° 37.1'                     factor for 11-00-00 been a value less than 12.1, that would
+                                                                     not indicate that the d correction should be negative.
+correction factor of 58.4. Interpolating between 58.2 and            Remember that the d factor is analogous to an interpolation
+58.5 yields a value of +4.0' for the horizontal parallax             factor; it provides a correction to declination. Therefore, the
+correction.                                                          trend in declination values, not the trend in d values,
+      The final correction is a constant -30.0' correction to ha     controls the sign of the d correction. Combine the tabulated
+applied only to sights of the Moon’s upper limb. This correction     declination and the d correction factor to determine the true
+is always negative; apply it only to sights of the Moon’s upper      declination. In this case, the Moon’s true declination is S
+limb, not its lower limb. The total correction to ha is the sum of   00° 13.8'.
+all the corrections; in this case, this total correction is +34.5         Having obtained the Moon’s GHA and declination,
+minutes.                                                             calculate LHA and determine the assumed latitude. Enter the
+      To obtain the Moon’s GHA, enter the daily pages in the         Sight Reduction Table with the LHA, assumed latitude, and
+Moon column and extract the applicable data just as for a star or    calculated declination. Calculate the intercept and azimuth in
+Sun sight. Determining the Moon’s GHA requires an additional         the same manner used for star and Sun sights.
+correction, the v correction.
+                                                                     2009. Reducing a Planet Sight
+   GHA Moon and v              245° 45.1' and +11.3
+   GHA Increment               0° 00.0'
+   v Correction                +0.1'                                      There are four navigational planets: Venus, Mars,
+   GHA                         245° 45.2'                            Jupiter, and Saturn. Reducing a planet sight is similar to
+                                                                     reducing a Sun or star sight, but there are a few important
+     First, record the GHA of the Moon for 10-00-00 on               differences. This Article will cover the procedure for
+June 16, 1994, from the daily pages of the Nautical Alma-            determining ho, the GHA and the declination for a planet
+nac. Record also the v correction factor; in this case, it is        sight.
++11.3. The v correction factor for the Moon is always posi-               On July 27, 1995, at 09-45-20 GMT, you take a sight
+tive. The increment correction is, in this case, zero because        of Mars. Hs is 33° 20.5'. The height of eye is 25 feet, and the
+the sight was recorded on the even hour. To obtain the v
+                                                                     index correction is +0.2'. Determine ho, GHA, and declina-
+correction, go to the tables of increments and corrections. In
+the 0 minute table in the v or d correction columns, find the        tion. See Figure 2009.
+correction that corresponds to a v = 11.3. The table yields a             The table above demonstrates the similarity between
+correction of +0.1'. Adding this correction to the tabulated         reducing planet sights and reducing sights of the Sun and
+GHA gives the final GHA as 245° 45.2'.                               stars. Calculate and apply the index and dip corrections ex-
+     Finding the Moon’s declination is similar to finding the        actly as for any other sight. Take the resulting apparent
+declination for the Sun or stars. Go to the daily pages for          altitude and enter the altitude correction table for the stars
+June 16, 1994; extract the Moon’s declination and d factor.          and planets on the inside front cover of the Nautical
+                                                                     Almanac.
+                                                                          In this case, the altitude correction for 33° 15.8' results in
+   Tabulated Declination / d        S 00° 13.7' / +12.1              a correction of -1.5'. The additional correction is not applicable
+   d Correction                     +0.1'                            because the sight was taken at standard temperature and pres-
+   True Declination                 S 00° 13.8'                      sure; the horizontal parallax correction is not applicable to a
+                                                                     planet sight. All that remains is the correction specific to Mars
+     The tabulated declination and the d factor come from            or Venus. The altitude correction table in the Nautical Alma-
+the Nautical Almanac’s daily pages. Record the declination           nac also contains this correction. Its magnitude is a function of
+and d correction and go to the increment and correction              the body sighted (Mars or Venus), the time of year, and the
+pages to extract the proper correction for the given d factor.       body’s apparent altitude. Entering this table with the data for
+In this case, go to the correction page for 0 minutes. The           this problem yields a correction of +0.1'. Applying these cor-
+

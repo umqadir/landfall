@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Denebola</name>
+  <!-- Q130077 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 399ms [399] -->
+    <oid>1863953</oid>
+    <oname>* bet Leo</oname>
+    <otype>dS*</otype>
+    <jpos>11:49:03.57 +14:34:19.4</jpos>
+    <jradeg>177.264909756</jradeg>
+    <jdedeg>14.572058065</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>7.63</errRAmas><errDEmas>3.86</errDEmas>
+    <pm>
+      <v>510.72</v><e>0.97</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>257.0</pa>
+      <pmRA>-497.68</pmRA><epmRA>0.44</epmRA>
+      <pmDE>-114.67</pmDE><epmDE>0.87</epmDE>
+    </pm>
+    <plx><v>90.91</v><e>0.52</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-0.20</v><e>0.5</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A3Va</spType><spNum>0.0000E600.002E.0000000000000000</spNum>
+    <alias>2MASS J11490366+1434197</alias>
+    <alias>* 94 Leo</alias>
+    <alias>ADS 8314 A</alias>
+    <alias>AG+14 1239</alias>
+    <alias>ASCC 952815</alias>
+    <alias>BD+15 2383</alias>
+    <alias>* bet Leo</alias>
+    <alias>CCDM J11490+1433A</alias>
+    <alias>Ci 20 663</alias>
+    <alias>CNS5 2899</alias>
+    <alias>CSI+15 2383 1</alias>
+    <alias>CSV 101225</alias>
+    <alias>FK5 444</alias>
+    <alias>GC 16189</alias>
+    <alias>GCRV 7151</alias>
+    <alias>GEN# +1.00102647</alias>
+    <alias>GJ 448</alias>
+    <alias>GJ 448.0</alias>
+    <alias>HD 102647</alias>
+    <alias>[HFE83] 827</alias>
+    <alias>HGAM 606</alias>
+    <alias>HIC 57632</alias>
+    <alias>HIP 57632</alias>
+    <alias>HR 4534</alias>
+    <alias>IDS 11440+1508 A</alias>
+    <alias>IRAS 11464+1451</alias>
+    <alias>IRC +10247</alias>
+    <alias>JP11 2102</alias>
+    <alias>LFT 853</alias>
+    <alias>LHS 2462</alias>
+    <alias>LSPM J1149+1434</alias>
+    <alias>LTT 13249</alias>
+    <alias>N30 2755</alias>
+    <alias>NAME Denebola</alias>
+    <alias>NLTT 28642</alias>
+    <alias>NSV 5349</alias>
+    <alias>PLX 2738</alias>
+    <alias>PLX 2738.00</alias>
+    <alias>PM 11465+1451</alias>
+    <alias>PMC 90-93 319</alias>
+    <alias>PPM 128576</alias>
+    <alias>ROT 1752</alias>
+    <alias>SAO 99809</alias>
+    <alias>SKY# 22318</alias>
+    <alias>SV* ZI 900</alias>
+    <alias>TD1 15885</alias>
+    <alias>TIC 14725877</alias>
+    <alias>TYC 870-988-1</alias>
+    <alias>UBV 10637</alias>
+    <alias>UBV M 17408</alias>
+    <alias>USNO-B1.0 1045-00205720</alias>
+    <alias>uvby98 100102647</alias>
+    <alias>V* bet Leo</alias>
+    <alias>WDS J11491+1434A</alias>
+    <alias>WEB 10349</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:36:52z)==== -->

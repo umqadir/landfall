@@ -1,0 +1,23 @@
+{
+    "name": "Landfall.Play",
+    "rootNamespace": "Landfall.Play",
+    "references": [
+        "Landfall.Core",
+        "Landfall.Common",
+        "Landfall.Sky",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.Hands",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

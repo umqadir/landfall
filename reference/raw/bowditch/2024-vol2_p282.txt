@@ -1,0 +1,64 @@
+268                                  CALCULATIONS OF CELESTIAL NAVIGATION
+
+
+as the latitude, and numerically smaller, crosses the prime          sin h = sin d csc L                                     (8d)
+vertical at some point before it reaches the celestial meridi-
+an, and again after meridian transit. At these two crossings          To find the time of crossing the prime vertical, convert
+of the prime vertical, the meridian angles are equal and are     t to LHA, and add west longitude or subtract east longitude
+always less than 90°. They are given by the formula:             to find GHA. The UT at which this GHA occurs can be
+                                                                 found, as explained in Section 717, and converted to any
+      cos t = tan d cot L                                (8c)
+                                                                 other time desired.
+The altitudes are also equal, and are given by the formula:
+                                                                 Example: Determine (1) the approximate zone time, and
+      sin h = sin d csc L                                (8d)
+                                                                 (2) the approximate altitude of the Sun when it crosses the
+     Meridian angle and altitude of bodies on the prime ver-     prime vertical during the afternoon of May 30, 2024, at lat.
+tical, and similar data for the nearest approach (in azimuth)    51°32.3'N, long. 160°21.7'W, using Table 20 and the Nau-
+of those bodies of same name which do not cross the prime        tical Almanac.
+vertical, are given in table 20 for various latitudes, and for
+declinations from 0° to 23°, inclusive.                          Solution:
+     Equation 8c for meridian angle, when azimuth angle is                 May 30
+90°, is derived by Napier's rules as follows:                            t 71.6°W (from table 20)
+     The circular parts diagram for astronomical triangle            LHA 71.6°
+PMZ is completed as shown in figure 721.                                 λ 160.4°W
+                                                                     GHA 232.0°
+                                                                        3h 225.6°
+                                                                      26m    6.4°
+                                                                       UT 0326 May 31
+                                                                       ZD (+)11 (rev.)
+                                                                   (1) ZT   1626 May 30
+                                                                   (2) h 28.4° (from table 20)
+
+                                                                      At the time of crossing the prime vertical, or at nearest
+                                                                 approach (in azimuth), a celestial body is changing azimuth
+  Figure 710. Circular parts diagram for astronomical            slowly, and therefore this is considered a good time to
+                     triangle PMZ                                check longitude, compass deviation, or to swing ship.
+                                                                      The prime vertical at any place is the celestial horizon
+      sin (90°- t) = tan d tan (90°- L)                          of a point 90° away, on the same meridian. Therefore, a ce-
+             cos t = tan d cot L                         (8c)    lestial body crosses the prime vertical at approximately the
+                                                                 same time it rises and sets at the point 90° away. Thus, if
+     The altitudes of the two crossings of the prime vertical
+                                                                 one is at latitude 35° N, the Sun crosses his prime vertical
+are also equal. Equation 8d for altitude on the prime vertical
+                                                                 at about the same time it rises or sets at latitude 55°S. If time
+is derived by Napier's rules:
+                                                                 of sunrise and sunset are to be obtained accurately by this
+      sin d = cos (90°- L) cos (90°- h)                          method, corrections must be applied for semidiameter and
+      sin d = sin L sin h                                        refraction.
+
+                                          RISING, SETTING, AND TWILIGHT
+
+711. Rising, Setting, and Twilight                               condition are:
+                                                                          Sun or Moon does not set, but remains continuous-
+     In the Nautical Almanac, the times of sunrise, sunset,      ly above the horizon.
+moonrise, moonset, and twilight information at various lat-                 Sun or Moon does not rise, but remains continu-
+itudes between 72°N and 60°S are given to the nearest            ously below the horizon.
+whole minute. By definition, rising or setting occurs when             //// Twilight last all night.
+the upper limb of the body is on the visible horizon, assum-          The Nautical Almanac makes no provision for finding
+ing standard refraction for zero height of eye. Because of       the times of rising, setting, or twilight in polar regions.
+variations in refraction and height of eye, computation to a          In the Nautical Almanac, sunrise, sunset, and twilight
+greater precision than 1m is not justified.                      tables are given only once for the middle of the three days
+     In high latitudes some of the phenomena do not occur        on each page opening. For most purposes this information
+during certain periods.The symbols used to indicate this         can be used for all three days. There are moonrise and
+

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Polaris</name>
+  <!-- Q129990 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>317713</oid>
+    <oname>* alf UMi</oname>
+    <otype>cC*</otype>
+    <jpos>02:31:49.09 +89:15:50.7</jpos>
+    <jradeg>37.95456067</jradeg>
+    <jdedeg>89.26410897</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.14</errRAmas><errDEmas>0.97</errDEmas>
+    <pm>
+      <v>46.03</v><e>0.17</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>104.9</pa>
+      <pmRA>44.48</pmRA><epmRA>0.13</epmRA>
+      <pmDE>-11.85</pmDE><epmDE>0.11</epmDE>
+    </pm>
+    <plx><v>7.54</v><e>0.11</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-16.42</v><e>0.03</e><q>A</q><r>2004A&amp;A...424..727P</r></Vel>
+    <spType>F8Ib</spType><spNum>0.00017C00.0010.0000000000000000</spNum>
+    <alias>* 1 UMi</alias>
+    <alias>2MASS J02314822+8915503</alias>
+    <alias>AAVSO 0122+88</alias>
+    <alias>ADS 1477 A</alias>
+    <alias>ADS 1477 AP</alias>
+    <alias>AG+89 4</alias>
+    <alias>* alf UMi</alias>
+    <alias>BD+88 8</alias>
+    <alias>CCDM J02319+8915A</alias>
+    <alias>CSI+88 8 1</alias>
+    <alias>FK5 907</alias>
+    <alias>GC 2243</alias>
+    <alias>GCRV 1037</alias>
+    <alias>GEN# +1.00008890A</alias>
+    <alias>GSC 04628-00237</alias>
+    <alias>HD 8890</alias>
+    <alias>HIC 11767</alias>
+    <alias>HIP 11767</alias>
+    <alias>HR 424</alias>
+    <alias>IDS 01226+8846 A</alias>
+    <alias>IRAS 01490+8901</alias>
+    <alias>JP11 498</alias>
+    <alias>N30 381</alias>
+    <alias>NAME Lodestar</alias>
+    <alias>NAME North Star</alias>
+    <alias>NAME Polaris</alias>
+    <alias>PLX 299</alias>
+    <alias>PLX 299.00</alias>
+    <alias>PMC 90-93 640</alias>
+    <alias>PPM 431</alias>
+    <alias>ROT 3491</alias>
+    <alias>SAO 308</alias>
+    <alias>SBC7 51</alias>
+    <alias>SBC9 76</alias>
+    <alias>SKY# 3738</alias>
+    <alias>** STF 93A</alias>
+    <alias>TD1 835</alias>
+    <alias>TIC 303256075</alias>
+    <alias>TYC 4628-237-1</alias>
+    <alias>UBV 21589</alias>
+    <alias>UBV M 8201</alias>
+    <alias>V* alf UMi</alias>
+    <alias>WDS J02318+8916A</alias>
+    <alias>WDS J02318+8916Aa,Ab</alias>
+    <alias>WEB 2438</alias>
+    <alias>** WRH 39</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:33:55z)==== -->

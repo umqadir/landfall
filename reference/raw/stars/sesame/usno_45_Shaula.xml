@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Shaula</name>
+  <!-- Q130145 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 262ms [262] -->
+    <oid>2347504</oid>
+    <oname>* lam Sco</oname>
+    <otype>bC*</otype>
+    <jpos>17:33:36.52 -37:06:13.7</jpos>
+    <jradeg>263.402167184</jradeg>
+    <jdedeg>-37.103823551</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>9.47</errRAmas><errDEmas>5.45</errDEmas>
+    <pm>
+      <v>31.96</v><e>1.25</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>195</pa>
+      <pmRA>-8.53</pmRA><epmRA>0.62</epmRA>
+      <pmDE>-30.80</pmDE><epmDE>1.08</epmDE>
+    </pm>
+    <plx><v>5.71</v><e>0.75</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-3.00</v><e>2.8</e><q>C</q><r>2006AstL...32..759G</r></Vel>
+    <spType>B2IV+DA7.9</spType><spNum>0.00007800.0028.0000000000100000</spNum>
+    <alias>1E 1730.2-3704</alias>
+    <alias>1RXS J173336.7-370604</alias>
+    <alias>2MASS J17333652-3706135</alias>
+    <alias>* 35 Sco</alias>
+    <alias>ALS 15082</alias>
+    <alias>[B10] 4439</alias>
+    <alias>CCDM J17336-3706A</alias>
+    <alias>CD-37 11673</alias>
+    <alias>CPC 18 8791</alias>
+    <alias>CPD-37 7265</alias>
+    <alias>CSI-37 11673 21</alias>
+    <alias>** DUN 218A</alias>
+    <alias>EUVE J1733-37.1</alias>
+    <alias>FK5 652</alias>
+    <alias>GC 23769</alias>
+    <alias>GCRV 10136</alias>
+    <alias>GEN# +1.00158926</alias>
+    <alias>GSC 07388-01093</alias>
+    <alias>HD 158926</alias>
+    <alias>HIC 85927</alias>
+    <alias>HIP 85927</alias>
+    <alias>HR 6527</alias>
+    <alias>IDS 17268-3702 A</alias>
+    <alias>IRAS 17302-3704</alias>
+    <alias>JP11 2862</alias>
+    <alias>* lam Sco</alias>
+    <alias>N30 3905</alias>
+    <alias>NAME Shaula</alias>
+    <alias>PMC 90-93 462</alias>
+    <alias>PPM 296488</alias>
+    <alias>ROT 2459</alias>
+    <alias>SACS 383</alias>
+    <alias>SAO 208954</alias>
+    <alias>[SC95] ZET 456</alias>
+    <alias>[SC96] GC 99</alias>
+    <alias>[SC96] Mis 521</alias>
+    <alias>** SEE 334A</alias>
+    <alias>SKY# 31695</alias>
+    <alias>SRS 30652</alias>
+    <alias>TD1 20577</alias>
+    <alias>TIC 465088681</alias>
+    <alias>** TNG 1</alias>
+    <alias>TYC 7388-1093-1</alias>
+    <alias>UBV 14937</alias>
+    <alias>UBV M 22240</alias>
+    <alias>uvby98 100158926</alias>
+    <alias>V* lam Sco</alias>
+    <alias>WD 1730-370</alias>
+    <alias>WDS J17336-3706A</alias>
+    <alias>WDS J17336-3706Aa,Ab</alias>
+    <alias>WEB 14501</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:38:39z)==== -->

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpha Librae</name>
+  <!-- Q130117 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 511ms [511] -->
+    <oid>2309078</oid>
+    <oname>* alf02 Lib</oname>
+    <otype>SB*</otype>
+    <jpos>14:50:52.71 -16:02:30.3</jpos>
+    <jradeg>222.719637892</jradeg>
+    <jdedeg>-16.04177652</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.76</errRAmas><errDEmas>1.06</errDEmas>
+    <pm>
+      <v>125.88</v><e>0.23</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>237.1</pa>
+      <pmRA>-105.68</pmRA><epmRA>0.12</epmRA>
+      <pmDE>-68.40</pmDE><epmDE>0.20</epmDE>
+    </pm>
+    <plx><v>43.03</v><e>0.19</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-10.0</v><e>5</e><q>E</q><r>1953GCRV..C......0W</r></Vel>
+    <spType>kA2hA5mA4IV-V</spType><spNum>0.0004ED00.0000.0110000000000000</spNum>
+    <alias>2MASS J14505274-1602302</alias>
+    <alias>* 9 Lib</alias>
+    <alias>* alf02 Lib</alias>
+    <alias>* alf Lib</alias>
+    <alias>* alf Lib A</alias>
+    <alias>** ALP 30A</alias>
+    <alias>** AOT 53A</alias>
+    <alias>BD-15 3966</alias>
+    <alias>BDS 7018 A</alias>
+    <alias>** CAB 1A</alias>
+    <alias>CCDM J14508-1602A</alias>
+    <alias>CNS5 3671</alias>
+    <alias>** DSG 17</alias>
+    <alias>FK5 548</alias>
+    <alias>Gaia DR3 6309703507861332736</alias>
+    <alias>GC 19975</alias>
+    <alias>GCRV 8623</alias>
+    <alias>GEN# +1.00130841</alias>
+    <alias>GJ 564.1</alias>
+    <alias>GJ 9499</alias>
+    <alias>GSC 06155-01210</alias>
+    <alias>HD 130841</alias>
+    <alias>HIC 72622</alias>
+    <alias>HIP 72622</alias>
+    <alias>HR 5531</alias>
+    <alias>IDS 14453-1537 A</alias>
+    <alias>IRAS 14481-1550</alias>
+    <alias>IRC -20271</alias>
+    <alias>JP11 2543</alias>
+    <alias>N30 3351</alias>
+    <alias>NAME Zubenelgenubi</alias>
+    <alias>NSV 6827</alias>
+    <alias>PLX 3351</alias>
+    <alias>PLX 3351.00</alias>
+    <alias>PMC 90-93 389</alias>
+    <alias>PPM 229372</alias>
+    <alias>Renson 37210</alias>
+    <alias>ROT 2118</alias>
+    <alias>SACS 320</alias>
+    <alias>SAO 158840</alias>
+    <alias>** SHJ 186A</alias>
+    <alias>SKY# 26964</alias>
+    <alias>TIC 386886963</alias>
+    <alias>TYC 6155-1210-1</alias>
+    <alias>UBV 12928</alias>
+    <alias>UBV M 20396</alias>
+    <alias>uvby98 100130841</alias>
+    <alias>WDS J14509-1603A</alias>
+    <alias>WDS J14509-1603Aa,Ab</alias>
+    <alias>WEB 12484</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:38:03z)==== -->

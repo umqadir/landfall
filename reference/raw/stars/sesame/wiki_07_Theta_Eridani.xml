@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Theta Eridani</name>
+  <!-- Q130004 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 288ms [288] -->
+    <oid>2986641</oid>
+    <oname>* tet Eri</oname>
+    <otype>**</otype>
+    <jpos>02:58:15.67 -40:18:16.8</jpos>
+    <jradeg>44.56531355667</jradeg>
+    <jdedeg>-40.30468122722</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>0.38</errRAmas><errDEmas>0.47</errDEmas>
+    <pm>
+      <v>57.28</v><e>0.82</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>293</pa>
+      <pmRA>-52.89</pmRA><epmRA>0.53</epmRA>
+      <pmDE>21.98</pmDE><epmDE>0.62</epmDE>
+    </pm>
+    <plx><v>20.23</v><e>0.55</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>11.90</v><e>2.6</e><q>C</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A2V</spType><spNum>0.0000DC00.0030.0000000000000000</spNum>
+    <alias>2MASS J02581590-4018167</alias>
+    <alias>AKARI-IRC-V1 J0258157-401816</alias>
+    <alias>CCDM J02583-4018AB</alias>
+    <alias>CD-40 771</alias>
+    <alias>CPD-40 253</alias>
+    <alias>CSI-40 253 43</alias>
+    <alias>CSI-40 771 23</alias>
+    <alias>CSV 100250</alias>
+    <alias>GEN# +1.00018622</alias>
+    <alias>HIC 13847</alias>
+    <alias>HIP 13847</alias>
+    <alias>IDS 02545-4042 AB</alias>
+    <alias>IRAS 02563-4030</alias>
+    <alias>NAME Acamar</alias>
+    <alias>** PZ 2AB</alias>
+    <alias>* tet Eri</alias>
+    <alias>TIC 321087975</alias>
+    <alias>UBV 2905</alias>
+    <alias>uvby98 100018622</alias>
+    <alias>WDS J02583-4018AB</alias>
+    <alias>WISEA J025815.79-401816.7</alias>
+    <alias>WISE J025815.63-401816.7</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:34:38z)==== -->

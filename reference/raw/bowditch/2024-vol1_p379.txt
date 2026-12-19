@@ -1,0 +1,54 @@
+                                                    SIGHT REDUCTION                                                        367
+
+Required: The latitude.
+Solution: L = z - d
+                  90° 00.0'
+            Ho 72° 00.0'
+              z 18° 00.0'
+              d 23° 00.0'N
+              L 5° 00.0'N
+
+
+
+
+                                                                    Figure 2012g. Meridian transit in the vicinity of the
+                                                                                        equator.
+
+
+
+
+         Figure 2012f. Meridian altitude diagram.
+
+Example 5: In the vicinity of the equator, the navigator
+observes the Sun on the meridian, bearing north. The dec-
+lination of the Sun is 22°05.0'N; the corrected sextant alti-
+tude (Ho) is 67°45.0'. (See Figure 2012g)
+Required: The latitude.
+Solution: L = z - d                                                   Figure 2012h. Meridian altitude at lower transit.
+                  90° 00.0'
+            Ho 67° 45.0'                                         modification. Enter Table 24 with the approximate latitude
+              z 22° 15.0'                                        of the observer and the declination of the body, and take out
+              d 22° 05.0'N                                       the altitude factor (a). This is the difference between
+              L 0° 10.0'S                                        meridian altitude and the altitude one minute of time later
+                                                                 (or earlier). Next, enter Table 25 with the altitude factor and
+Example 6: The navigator in high northern latitudes              the difference of time between meridian transit and the time
+observes the Sun on the celestial meridian, bearing north.       of observation, and take out the correction. Add this value
+The declination of the Sun is 18°46.0'N; the corrected sex-      to Ho if near upper transit, or subtract it from Ho if near
+tant altitude (Ho) is 6°22.0'. (See Figure 2012h)                lower transit. Then proceed as for a meridian altitude,
+                                                                 remembering that the value obtained is the latitude at the
+Required: The latitude.
+                                                                 time of observation, not at the time of meridian transit. This
+Solution: L = (180° - d) - z, or L = p + h                       method should not be used beyond the limits of Table 25
+                   90° 00.0'                                     unless reduced accuracy is acceptable. This process is
+            Ho      6° 22.0'                                     called reduction to the meridian, the altitude before
+              z 83° 38.0'                                        adjustment an ex-meridian altitude, and the observation
+              d 161° 14.0'N                                      an ex-meridian observation. It requires knowledge of the
+              L 77° 36.0'N                                       meridian angle, which depends upon knowledge of longi-
+    Since the Sun's GP is 83°38.0' north of the observer in      tude.
+high northern latitudes, the GP is beyond the pole, or on the
+                                                                 Example 7: At 1212, the zone time of LAN on June 2, 2024,
+lower branch of the observer's meridian.
+                                                                 clouds have obscured the sun. At 1224, while at latitude 12°
+     If an observation is made near but not exactly at merid-    36.3' N, 033° 32.0' W, the lower limb of the sun was
+ian transit, it can be solved as a meridian altitude, with one   observed and the observed altitude (Ho) was 79° 48.9'.
+

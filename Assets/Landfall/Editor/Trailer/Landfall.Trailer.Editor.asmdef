@@ -1,0 +1,29 @@
+{
+    "name": "Landfall.Trailer.Editor",
+    "rootNamespace": "Landfall.Editor.Trailer",
+    "references": [
+        "Landfall.Editor",
+        "Landfall.Core",
+        "Landfall.Common",
+        "Landfall.Sky",
+        "Landfall.Play",
+        "Landfall.App",
+        "Unity.XR.CoreUtils",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

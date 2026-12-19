@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Hadar</name>
+  <!-- Q130104 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 357ms [357] -->
+    <oid>3360143</oid>
+    <oname>* bet Cen</oname>
+    <otype>bC*</otype>
+    <jpos>14:03:49.40 -60:22:22.9</jpos>
+    <jradeg>210.955855623</jradeg>
+    <jdedeg>-60.373035162</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>4.39</errRAmas><errDEmas>3.60</errDEmas>
+    <pm>
+      <v>40.54</v><e>0.65</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>235</pa>
+      <pmRA>-33.27</pmRA><epmRA>0.41</epmRA>
+      <pmDE>-23.16</pmDE><epmDE>0.50</epmDE>
+    </pm>
+    <plx><v>8.32</v><e>0.50</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>2.520</v><e>2.960</e><q>C</q><r>2023ApJS..266...11B</r></Vel>
+    <spType>B1III</spType><spNum>0.00006E00.0020.0000000000000000</spNum>
+    <alias>1RXS J140348.7-602242</alias>
+    <alias>2E 1400.2-6008</alias>
+    <alias>2E 3163</alias>
+    <alias>2MASS J14034938-6022226</alias>
+    <alias>ALS 14992</alias>
+    <alias>[B10] 3615</alias>
+    <alias>* bet Cen</alias>
+    <alias>* bet Cen A</alias>
+    <alias>CCDM J14038-6022A</alias>
+    <alias>CD-59 5054</alias>
+    <alias>CEL 4298</alias>
+    <alias>CPC 20.1 4149</alias>
+    <alias>CPD-59 5365</alias>
+    <alias>EUVE J1403-60.3</alias>
+    <alias>FK5 518</alias>
+    <alias>GC 18971</alias>
+    <alias>GCRV 8251</alias>
+    <alias>GEN# +1.00122451</alias>
+    <alias>HD 122451</alias>
+    <alias>HIC 68702</alias>
+    <alias>HIP 68702</alias>
+    <alias>HR 5267</alias>
+    <alias>IDS 13568-5953 A</alias>
+    <alias>IRAS 14002-6008</alias>
+    <alias>N30 3189</alias>
+    <alias>NAME Agena</alias>
+    <alias>NAME Hadar</alias>
+    <alias>PLX 3198</alias>
+    <alias>PLX 3198.00</alias>
+    <alias>PPM 360515</alias>
+    <alias>** RBT 1</alias>
+    <alias>ROT 2025</alias>
+    <alias>SACS 302</alias>
+    <alias>SAO 252582</alias>
+    <alias>SKY# 25751</alias>
+    <alias>TD1 17207</alias>
+    <alias>TIC 328329822</alias>
+    <alias>TYC 9005-3919-1</alias>
+    <alias>UBV 12426</alias>
+    <alias>uvby98 100122451</alias>
+    <alias>V* bet Cen</alias>
+    <alias>** VOU 31A</alias>
+    <alias>WDS J14038-6022A</alias>
+    <alias>WDS J14038-6022Aa,Ab</alias>
+    <alias>WEB 12025</alias>
+    <alias>WISEA J140349.33-602223.1</alias>
+    <alias>WISE J140349.31-602222.3</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:37:34z)==== -->

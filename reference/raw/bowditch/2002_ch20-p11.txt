@@ -1,0 +1,62 @@
+                                                       SIGHT REDUCTION                                                       305
+
+   Body                              Sun UL                          increment and correction table. Under the column labeled
+   Index Correction                  0                               “v or d corrn,” find the value for d in the left hand column.
+   Dip Correction (18 ft)            -4.1'                           The corresponding number in the right hand column is the
+   Sum                               -4.1'                           correction; apply it to the tabulated declination. In this
+   hs                                3° 20.2'                        case, the correction corresponding to a d value of +0.1 is
+   ha                                3° 16.1'                        0.0'.
+   Altitude Correction               -29.4'
+   Additional Correction             +1.4'                              Correction (+ or -)                    +10.8'
+   Horizontal Parallax               0                                  Computed Altitude (hc)                 2° 39.6'
+   Correction to ha                  -28.0'                             Observed Altitude (ho)                 2° 48.1'
+   ho                                2° 48.1'                           Intercept                              8.5 NM (towards)
+                                                                        Z                                      064.7°
+   Date                               June 16, 1994                     Zn                                     064.7°
+   DR Latitude                        N30° 00.0'
+   DR Longitude                       W045° 00.0'                        The final step will be to determine hc and Zn. Enter Pub.
+   Observation Time                   05-15-23                       229 with an LHA of 259°, a declination of N23° 20.5', and an
+   Watch Error                        0                              assumed latitude of 30°N.
+   Zone Time                          05-15-23                       Declination Increment / + or - d          20.5' / +31.5
+   Zone Description                   +03                            Tabulated Altitude                        2° 28.8'
+   GMT                                08-15-23
+   Date GMT                           June 16, 1994                  2008. Reducing a Moon Sight
+   Tab GHA / v                        299° 51.3' / n.a.
+   GHA Increment                      3° 50.8'                             The Moon is easy to identify and is often visible during
+   SHA or v correction                not applicable                 the day. However, the Moon’s proximity to the Earth requires
+   GHA                                303°42.1'                      applying additional corrections to ha to obtain ho. This article
+   Assumed Longitude                  44° 42.1' W                    will cover Moon sight reduction.
+   LHA                                259°                                 At 10-00-00 GMT, June 16, 1994, the navigator obtains a
+   Tab Declination / d                N23° 20.5' / +0.1'             sight of the Moon’s upper limb. Hs is 26° 06.7'. Height of eye
+   d Correction                       0.0                            is 18 feet; there is no index error. Determine ho, the Moon’s
+   True Declination                   N23° 20.5'                     GHA, and the Moon’s declination. See Figure 2008.
+   Assumed Latitude                   N30° (same)                          This example demonstrates the extra corrections
+                                                                     required for obtaining ho for a Moon sight. Apply the index
+Again, this process is similar to the star sights reduced
+                                                                     and dip corrections in the same manner as for star and Sun
+above. Notice, however, that SHA, a quantity unique to star
+                                                                     sights. The altitude correction comes from tables located on
+sight reduction, is not used in Sun sight reduction.
+                                                                     the inside back covers of the Nautical Almanac.
+     Determining the Sun’s GHA is less complicated than                    In this case, the apparent altitude was 26° 02.6'. Enter the
+determining a star’s GHA. The Nautical Almanac’s daily               altitude correction table for the Moon with the above
+pages list the Sun’s GHA in hourly increments. In this case,         apparent altitude. Interpolation is not required. The
+the Sun’s GHA at 0800 GMT on June 16, 1994 is 299°                   correction is +60.5'. The additional correction in this case is
+51.3'. The v correction is not applicable for a Sun sight;           not applicable because the sight was taken under standard
+therefore, applying the increment correction yields the              temperature and pressure conditions.
+Sun’s GHA. In this case, the GHA is 303° 42.1'.                            The horizontal parallax correction is unique to Moon
+     Determining the Sun’s LHA is similar to determining             sights. The table for determining this HP correction is on the
+a star’s LHA. In determining the Sun’s declination, how-             back inside cover of the Nautical Almanac. First, go to the
+ever, an additional correction not encountered in the star           daily page for June 16 at 10-00-00 GMT. In the column for
+sight, the d correction, must be considered. The bottom of           the Moon, find the HP correction factor corresponding to
+the Sun column on the daily pages of the Nautical Alma-              10-00-00. Its value is 58.4. Take this value to the HP
+nac lists the d value. This is an interpolation factor for the       correction table on the inside back cover of the Almanac.
+Sun’s declination. The sign of the d factor is not given; it         Notice that the HP correction columns line up vertically
+must be determined by noting from the Almanac if the                 with the Moon altitude correction table columns. Find the
+Sun’s declination is increasing or decreasing throughout             HP correction column directly under the altitude correction
+the day. If it is increasing, the factor is positive; if it is de-   table heading corresponding to the apparent altitude. Enter
+creasing, the factor is negative. In the above problem, the          that column with the HP correction factor from the daily
+Sun’s declination is increasing throughout the day. There-           pages. The column has two sets of figures listed under “U”
+fore, the d factor is +0.1.                                          and “L” for upper and lower limb, respectively. In this case,
+Having obtained the d factor, enter the 15 minute                    trace down the “U” column until it intersects with the HP
+

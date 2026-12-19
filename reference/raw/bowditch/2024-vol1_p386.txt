@@ -1,0 +1,59 @@
+374                                                   SIGHT REDUCTION
+
+
+Example 2: In DR Lat. 33°24.0’S, the azimuth of the Sun is         Example 3: The gyro error.
+observed as 042.5° pgc. At the time of the observation, the        Solution: By Pub 229. The error of the gyrocompass is
+declination of the Sun is 20°13.8’N; the local hour angle of       found as shown in Table 2016b.
+the Sun is 316°41.2’.
+
+
+                                                       AMPLITUDES
+
+2017. Amplitudes
+
+      For checking the compass, an azimuth observation of a
+celestial body at low altitude is desirable because it can be
+measured easiest and most accurately. If the body is
+observed when its center is on the celestial horizon, the
+amplitude (A), which is the arc of the horizon between the
+prime vertical and the body, can be taken directly from Vol-
+ume II, Table 22.
+      The amplitude is given the prefix E (east) if the body is
+rising and W (west) if setting. It is given the suffix N if the
+body rises or sets north of the prime vertical (which it does
+if it has northerly declination) and S if it rises or sets south
+of the prime vertical (having southerly declination). The
+suffix is given to agree with the declination of the body.
+Interconversion of amplitude and azimuth is similar to that
+of azimuth angle and azimuth. Thus, if A = E15°S, the body
+is 15° south of east or 90° + 15° = 105°. For any given body,
+the numerical value of amplitude would be the same at ris-
+ing and settling if the declination did not change.
+      When the center of the Sun is on the celestial horizon,
+its lower limb is about two-thirds of a diameter above the
+visible horizon, they are a little more than one sun diameter
+above the visible horizon. In high latitudes, amplitudes            Figure 2017. The amplitude angle (A) subtends the arc of
+should be observed on the visible horizon.                         the horizon between the body and the point where the prime
+      If the body is observed when its center is on the visible    vertical and the equator intersect the horizon. Note that it is
+horizon the observed value should be corrected by the value                  the compliment of the azimuth angle (Z).
+from the Volume II, Table 23, using the rules given with the
+table, before comparison with the value taken from Table               The angle is computed by the formula:
+22. If preferred, the correction can be applied with reversed                        sin A = sin Dec / cos Lat.
+sign to the value taken from Table 22 and compared with
+the uncorrected observed value. This is the procedure used              This formula gives the angle at the instant the body is
+if amplitude or azimuth is desired when the celestial body         on the celestial horizon. It does not contain an altitude term
+is on the visible horizon.                                         because the body’s computed altitude is zero at this instant.
+      A celestial body’s amplitude angle is the complement              The angle is prefixed E if the body is rising and W if it
+of its azimuth angle. At the moment that a body rises or sets,     is setting. This is the only angle in celestial navigation ref-
+the amplitude angle is the arc of the horizon between the          erenced FROM East or West, i.e. from the prime vertical.
+body and the East/West point of the horizon where the ob-          A body with northerly declination will rise and set North of
+server’s prime vertical intersects the horizon (at 90°), which     the prime vertical. Likewise, a body with southerly declina-
+is also the point where the plane of the equator intersects the    tion will rise and set South of the prime vertical. Therefore,
+horizon (at an angle numerically equal to the observer’s co-       the angle is suffixed N or S to agree with the name of the
+latitude), see Figure 2017.                                        body’s declination. A body whose declination is zero rises
+       In practical navigation, a bearing (psc or pgc) of a        and sets exactly on the prime vertical.
+body can be observed when it is on either the celestial or the          Due largely to refraction, dip, and its disk size, the Sun
+visible horizon. To determine compass error, simply con-           is on the celestial horizon when its lower limb is approxi-
+vert the computed amplitude angle to true degrees and com-         mately two thirds of a diameter above the visible horizon.
+pare it with the observed compass bearing.                         The Moon is on the celestial horizon when its upper limb is
+

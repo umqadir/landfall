@@ -1,0 +1,63 @@
+278                                                             TIME
+
+
+Solution:                                                            exactly one hour. The time is changed as convenient,
+                                                                     usually at a whole hour, when crossing the boundary
+    Convert the 22" to the nearest quarter minute of arc for         between zones. Each time zone is identified by the number
+solution to the nearest second of time. Interpolate if more          of times the longitude of its zone meridian is divisible by
+precise results are required.                                        15°, positive in west longitude and negative in east
+                                                                     longitude. This number and its sign, called the zone
+334° 00.00m         =    22h16m00s                                   description (ZD), is the number of whole hours that are
+000° 18.25m         =    00h01m13s                                   added to or subtracted from the zone time to obtain
+                                                                     Greenwich Mean Time (GMT). The mean Sun is the
+334° 18' 22"        =    22h17m13s                                   celestial reference point for zone time. See Figure 1806.
+                                                                          Converting ZT to GMT, a positive ZT is added and a
+1804. Time and Longitude                                             negative one subtracted; converting GMT to ZT, a positive
+                                                                     ZD is subtracted, and a negative one added.
+     Suppose the Sun were directly over a certain point on
+the Earth at a given time. An hour later the Earth would             Example: The GMT is 15h27m09s.
+have turned through 15°, and the Sun would then be directly
+over a meridian 15° farther west. Thus, any difference of            Required:       (1) ZT at long. 156°24.4' W.
+longitude between two points is a measure of the angle                                (2) ZT at long. 039°04.8' E.
+through which the Earth must rotate to separate them.
+Therefore, places east of an observer have later time, and           Solutions:
+those west have earlier time, and the difference is exactly                   (1)        GMT         15h27m09s
+equal to the difference in longitude, expressed in time units.
+                                                                                         ZD          +10h (rev.)
+The difference in time between two places is equal to the
+difference of longitude between their meridians, expressed
+                                                                                         ZT          05h27m09s
+in units of time instead of arc.
+                                                                               (2)       GMT         15h27m09s
+1805. The Date Line
+                                                                                         ZD          –03 h (rev.)
+     Since time grows later toward the east and earlier toward
+                                                                                         ZT          18h27m09s
+the west of an observer, time at the lower branch of one’s
+meridian is 12 hours earlier or later, depending upon the
+direction of reckoning. A traveler circling the Earth gains or       1807. Chronometer Time
+loses an entire day depending on the direction of travel, and
+only for a single instant of time, at precisely Greenwich                 Chronometer time (C) is time indicated by a
+noon, is it the same date around the earth. To prevent the date      chronometer. Since a chronometer is set approximately to
+from being in error and to provide a starting place for each         GMT and not reset until it is overhauled and cleaned about
+new day, a date line is fixed by informal agreement. This line       every 3 years, there is nearly always a chronometer error
+coincides with the 180th meridian over most of its length. In        (CE), either fast (F) or slow (S). The change in chronometer
+crossing this line, the date is altered by one day. If a person is   error in 24 hours is called chronometer rate, or daily rate,
+traveling eastward from east longitude to west longitude,            and designated gaining or losing. With a consistent rate of 1s
+time is becoming later, and when the date line is crossed the        per day for three years, the chronometer error would total
+date becomes 1 day earlier. At any instant the date                  approximately 18m. Since chronometer error is subject to
+immediately to the west of the date line (east longitude) is 1       change, it should be determined from time to time,
+day later than the date immediately to the east of the line.         preferably daily at sea. Chronometer error is found by radio
+When solving celestial problems, we convert local time to            time signal, by comparison with another timepiece of known
+Greenwich time and then convert this to local time on the            error, or by applying chronometer rate to previous readings of
+opposite side of the date line.                                      the same instrument. It is recorded to the nearest whole or half
+                                                                     second. Chronometer rate is recorded to the nearest 0.1 second.
+1806. Zone Time
+                                                                     Example: At GMT 1200 on May 12 the chronometer reads
+     At sea, as well as ashore, watches and clocks are               12h04m21s. At GMT 1600 on May 18 it reads 4h04m25s.
+normally set to some form of zone time (ZT). At sea the
+nearest meridian exactly divisible by 15° is usually used as         Required: . 1. Chronometer error at 1200 GMT May 12.
+the time meridian or zone meridian. Thus, within a time                        2. Chronometer error at 1600 GMT May 18.
+zone extending 7.5° on each side of the time meridian the                      3. Chronometer rate.
+time is the same, and time in consecutive zones differs by                     4. Chronometer error at GMT 0530, May 27.
+

@@ -1,0 +1,40 @@
+                                                    SIGHT REDUCTION                                                       375
+
+on the visible horizon. Stars and planets are on the celestial         greater or less than the base argument). Record the
+horizon when they are approximately one Sun diameter                   amplitude and the difference between it and the base
+above the visible horizon.                                             amplitude angle and label it Diff.
+                                                                     • Compute the corrections due to latitude and declina-
+2018. Amplitude of a Body Observed on the Celestial                    tion not being exactly at a tabular value. Apply these
+Horizon                                                                corrections to obtain a final amplitude. The final
+                                                                       amplitude is then converted to a true bearing. The
+     Mariners may use Volume II, Table 22 (Amplitudes) to              difference between the true bearing and the gyro
+determine the Sun's computed amplitude. The procedure is               bearing gives the gyro error.
+similar to that done in Section 2017. Comparing the com-
+puted amplitude to the amplitude measured with the gyro-         Example: The DR latitude of a ship is 51° 24.6' N. The nav-
+compass determines the gyro error. In computing an ampli-        igator observes the setting Sun on the celestial horizon. Its
+tude, interpolate the tabular amplitude angle for the            declination is N 19° 40.4'. Its observed bearing is 303° pgc.
+difference between the table arguments and the actual val-
+                                                                 Required: Gyro error.
+ues of declination and latitude.
+     Do this double interpolation of the amplitude angle as      Solution: Interpolate in Table 22 for the Sun’s calculated
+follows:                                                         amplitude as follows. See Figure 2018.
+    • Enter Volume II, Table 22 (Amplitudes) with the                 Find the tabulated values of latitude and declination
+      nearest integral values of declination and latitude.       closest to these actual values. In this case, these tabulated
+      Extract a base amplitude angle.                            values are L = 51° and dec. = 19.5°. Record the amplitude
+    • Reenter the table with the same declination argu-          corresponding to these base values, 32.0°, as the base
+      ment but with the latitude to the next tabulated value     amplitude.
+      (greater or less than the base latitude argument,               Next, holding the base declination value constant at
+      depending upon whether the actual latitude is greater      19.5°, increase the value of latitude to the next tabulated
+      or less than the base argument). Record the ampli-         value: N 52°. Note that this value of latitude was increased
+      tude and the difference between it and the base            because the actual latitude value was greater than the base
+      amplitude angle and label it Diff.                         value of latitude. Record the tabulated amplitude for L =
+    • Reenter the table with the base latitude argument but      52° and dec. = 19.5°: 32.8°. Then, holding the base latitude
+      with the declination to the next tabulated value           value constant at 51°, increase the declination value to the
+      (greater or less than the base declination argument,       next tabulated value: 20°. Record the tabulated amplitude
+      depending upon whether the actual declination is           for L = 51° and dec. = 20°: 32.9°.
+
+
+
+
+                                            Figure 2018. Extracts from Table 22.
+

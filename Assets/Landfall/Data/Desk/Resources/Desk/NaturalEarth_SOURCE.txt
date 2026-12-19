@@ -1,0 +1,53 @@
+Coast110m.bytes, Coast50m.bytes, Coast10m.bytes, LandMask50m.bytes - source and terms of use
+
+Data: Natural Earth physical vectors (naturalearthdata.com), from the official GitHub mirror
+nvkelso/natural-earth-vector, release v5.1.2 (commit f1890d9f152c896d250a77557a5751a93d494776).
+Coast110m <- ne_110m_coastline, Coast50m <- ne_50m_coastline, Coast10m <- ne_10m_coastline,
+LandMask50m <- ne_50m_land. Baked by tools/data/0_run_all.sh (02_bake_coastlines.py, 03_bake_land_mask.py).
+Layer versions (each layer's VERSION.txt at that commit): ne_110m_coastline 4.1.0, ne_50m_coastline 4.1.0, ne_10m_coastline 5.0.0-pre9, ne_50m_land 4.1.0.
+
+Licence: public domain. Natural Earth terms of use (https://www.naturalearthdata.com/about/terms-of-use/):
+"All versions of Natural Earth raster + vector map data found on this website are in the public domain."
+No permission is needed and crediting is optional; suggested credit: "Made with Natural Earth."
+
+Files fetched (url, sha256, retrieved):
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/110m_physical/ne_110m_coastline.shp
+    sha256 a1f8285d0e0a4858392cd78fc74fa3ee4cd9088947cf6e3693729dc852d70b60  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/110m_physical/ne_110m_coastline.shx
+    sha256 53d8c141edfb7e05c59feecc7bb64b0e22bc2e282dfa1024d20ae54c3ef7b01e  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/110m_physical/ne_110m_coastline.dbf
+    sha256 ac7e59083a862bafc20b86d73595fdf2a7c0693a411cf3ba91910a5de9df9bc3  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/110m_physical/ne_110m_coastline.prj
+    sha256 3259f0e55290a82b1350646f604e8a7ee1e2136c0320a40fad838ab40819fff8  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/110m_physical/ne_110m_coastline.VERSION.txt
+    sha256 3b10b6ad566eadbcacadb33c591f1ec629593d6adf47442e56e0f61996829ef7  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_coastline.shp
+    sha256 797d675af9613f80b51ab6049fa32e589974d7a97c6497ca56772965f179ed26  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_coastline.shx
+    sha256 0ff1792f2d16b58246d074215edd9d12fa280880ecaad61a91b9382fee854065  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_coastline.dbf
+    sha256 f100fa5a99786c63ec9eb2cd430e389bc6235b8e26d2712d33f9bfd6cb6aadfc  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_coastline.prj
+    sha256 98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_coastline.VERSION.txt
+    sha256 3b10b6ad566eadbcacadb33c591f1ec629593d6adf47442e56e0f61996829ef7  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/10m_physical/ne_10m_coastline.shp
+    sha256 459a4a97c09db19aadf5244026612de9d43748be27f83a360242b99f7fabb3c1  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/10m_physical/ne_10m_coastline.shx
+    sha256 f873afee7f56779ce52253f740ec251c2f12244aea911dc40f0a85d75de8d5f2  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/10m_physical/ne_10m_coastline.dbf
+    sha256 9ccc214342fe400bf8c7d91d7a5b276b0457b0ada03e8d4be16ac5ba13037f3b  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/10m_physical/ne_10m_coastline.prj
+    sha256 a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/10m_physical/ne_10m_coastline.VERSION.txt
+    sha256 65172e02b490b9f5076e1a7127e85325542a6ce2b5b06b0725008930309d81ca  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_land.shp
+    sha256 140d1419f7ace66bf0ea8ceb068cab544d413170f4e8c48e0a11bde6c978b319  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_land.shx
+    sha256 c1b93ee40fe83d6322197251517c141c2c91970915ac61d7bf7a4821fc2a68d7  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_land.dbf
+    sha256 d082add78c82e01b9bf422df3143ad6fbe43ca1bcb798d12a334f9e001b67bc0  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_land.prj
+    sha256 98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb  retrieved 2026-11-23
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/f1890d9f152c896d250a77557a5751a93d494776/50m_physical/ne_50m_land.VERSION.txt
+    sha256 3b10b6ad566eadbcacadb33c591f1ec629593d6adf47442e56e0f61996829ef7  retrieved 2026-11-23

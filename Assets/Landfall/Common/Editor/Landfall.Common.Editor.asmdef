@@ -1,0 +1,19 @@
+{
+    "name": "Landfall.Common.Editor",
+    "rootNamespace": "Landfall.Common.Editor",
+    "references": [
+        "Landfall.Core",
+        "Landfall.Common"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

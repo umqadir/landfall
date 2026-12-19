@@ -1,0 +1,426 @@
+# A4 ADDITIONAL REFRACTION CORRECTIONS FOR NON-STANDARD CONDITIONS, page A4, The Nautical Almanac 2019.
+# Source: https://archive.org/details/nautical-almanac_2019 ; page image nautical-almanac_2019_jp2.zip/nautical-almanac_2019_0004.jp2 (PDF page 4)
+# part=grid: the complete printed (zone letter, apparent altitude) -> correction table, 26 altitude rows x 14 zones. Ordinary table (interpolate between rows).
+#   app_alt as printed 'deg min'; rows printed with degrees only (06, 07, ... 40) are given as 'deg 00'. corr_arcmin is signed; value_as_printed shows the printed glyphs.
+#   The Almanac prints a sign on the first row of each block and again on a row just before the column becomes 0.0; unsigned entries take the last printed sign above them in the same column.
+# part=zone_diagram: (temperature C, pressure mb) -> zone letter read from the printed zone diagram (straight slanted zone lines, axes -30..+40 C and 970..1050 mb).
+#   Method: the zone lines were located on the 360 dpi page image (pixel positions at five heights, straight-line fit, max residual 2.9 px = 0.1 C), axes calibrated from the 10 C tick marks and the 1050/970 mb frame lines;
+#   only grid points at whole 5 C / 10 mb at least 1.0 C from the nearest zone line are listed, so the zone is unambiguous by eye. Regions without a printed letter (left of the first line, right of the N/P line) are omitted.
+#   Zone P has a column in the grid but no labelled region in the 2019 diagram. Lines are about 5 C apart; at 1010 mb they cross at -22.5, -17.6, -12.6, -7.6, -2.6, 2.4, 7.4, 12.4, 17.4, 22.4, 27.4, 32.4, 37.6 C (measured).
+# Use: zone letter from (temperature, pressure); correction from (zone, apparent altitude), apparent altitude = sextant altitude corrected for index error and dip;
+#   applied in addition to the standard-condition corrections (pages A2-A3 for Sun, stars and planets; pages xxxiv-xxxv for the Moon).
+# part	temp_C	pressure_mb	zone	app_alt	corr_arcmin	note_or_value_as_printed
+zone_diagram	35	970	N			margin to nearest zone line 1.2 C
+zone_diagram	-25	980	A			margin to nearest zone line 2.3 C
+zone_diagram	-20	980	B			margin to nearest zone line 2.4 C
+zone_diagram	-15	980	C			margin to nearest zone line 2.4 C
+zone_diagram	-10	980	D			margin to nearest zone line 2.3 C
+zone_diagram	-5	980	E			margin to nearest zone line 2.2 C
+zone_diagram	0	980	F			margin to nearest zone line 2.2 C
+zone_diagram	5	980	G			margin to nearest zone line 2.1 C
+zone_diagram	10	980	H			margin to nearest zone line 2.1 C
+zone_diagram	15	980	J			margin to nearest zone line 2.2 C
+zone_diagram	20	980	K			margin to nearest zone line 2.3 C
+zone_diagram	25	980	L			margin to nearest zone line 2.4 C
+zone_diagram	30	980	M			margin to nearest zone line 2.6 C
+zone_diagram	35	980	N			margin to nearest zone line 2.4 C
+zone_diagram	-5	990	E			margin to nearest zone line 1.0 C
+zone_diagram	0	990	F			margin to nearest zone line 1.1 C
+zone_diagram	5	990	G			margin to nearest zone line 1.1 C
+zone_diagram	10	990	H			margin to nearest zone line 1.1 C
+zone_diagram	15	990	J			margin to nearest zone line 1.1 C
+zone_diagram	20	990	K			margin to nearest zone line 1.1 C
+zone_diagram	25	990	L			margin to nearest zone line 1.0 C
+zone_diagram	40	1000	N			margin to nearest zone line 1.2 C
+zone_diagram	-20	1010	A			margin to nearest zone line 2.4 C
+zone_diagram	-15	1010	B			margin to nearest zone line 2.4 C
+zone_diagram	-10	1010	C			margin to nearest zone line 2.4 C
+zone_diagram	-5	1010	D			margin to nearest zone line 2.4 C
+zone_diagram	0	1010	E			margin to nearest zone line 2.4 C
+zone_diagram	5	1010	F			margin to nearest zone line 2.4 C
+zone_diagram	10	1010	G			margin to nearest zone line 2.4 C
+zone_diagram	15	1010	H			margin to nearest zone line 2.4 C
+zone_diagram	20	1010	J			margin to nearest zone line 2.4 C
+zone_diagram	25	1010	K			margin to nearest zone line 2.4 C
+zone_diagram	30	1010	L			margin to nearest zone line 2.4 C
+zone_diagram	35	1010	M			margin to nearest zone line 2.6 C
+zone_diagram	40	1010	N			margin to nearest zone line 2.4 C
+zone_diagram	40	1030	M			margin to nearest zone line 1.0 C
+zone_diagram	-15	1040	A			margin to nearest zone line 2.3 C
+zone_diagram	-10	1040	B			margin to nearest zone line 2.4 C
+zone_diagram	-5	1040	C			margin to nearest zone line 2.4 C
+zone_diagram	0	1040	D			margin to nearest zone line 2.5 C
+zone_diagram	5	1040	E			margin to nearest zone line 2.5 C
+zone_diagram	10	1040	F			margin to nearest zone line 2.5 C
+zone_diagram	15	1040	G			margin to nearest zone line 2.4 C
+zone_diagram	20	1040	H			margin to nearest zone line 2.4 C
+zone_diagram	25	1040	J			margin to nearest zone line 2.4 C
+zone_diagram	30	1040	K			margin to nearest zone line 2.4 C
+zone_diagram	35	1040	L			margin to nearest zone line 2.4 C
+zone_diagram	40	1040	M			margin to nearest zone line 2.6 C
+zone_diagram	-15	1050	A			margin to nearest zone line 1.2 C
+zone_diagram	-10	1050	B			margin to nearest zone line 1.1 C
+grid			A	0 00	-7.3	-7.3
+grid			B	0 00	-5.9	-5.9
+grid			C	0 00	-4.6	-4.6
+grid			D	0 00	-3.4	-3.4
+grid			E	0 00	-2.2	-2.2
+grid			F	0 00	-1.1	-1.1
+grid			G	0 00	0.0	0.0
+grid			H	0 00	+1.0	+1.0
+grid			J	0 00	+2.0	+2.0
+grid			K	0 00	+3.0	+3.0
+grid			L	0 00	+4.0	+4.0
+grid			M	0 00	+4.9	+4.9
+grid			N	0 00	+5.9	+5.9
+grid			P	0 00	+6.9	+6.9
+grid			A	0 30	-5.5	5.5
+grid			B	0 30	-4.5	4.5
+grid			C	0 30	-3.5	3.5
+grid			D	0 30	-2.6	2.6
+grid			E	0 30	-1.7	1.7
+grid			F	0 30	-0.8	0.8
+grid			G	0 30	0.0	0.0
+grid			H	0 30	+0.8	0.8
+grid			J	0 30	+1.6	1.6
+grid			K	0 30	+2.3	2.3
+grid			L	0 30	+3.1	3.1
+grid			M	0 30	+3.8	3.8
+grid			N	0 30	+4.5	4.5
+grid			P	0 30	+5.3	5.3
+grid			A	1 00	-4.4	4.4
+grid			B	1 00	-3.5	3.5
+grid			C	1 00	-2.8	2.8
+grid			D	1 00	-2.0	2.0
+grid			E	1 00	-1.3	1.3
+grid			F	1 00	-0.7	0.7
+grid			G	1 00	0.0	0.0
+grid			H	1 00	+0.6	0.6
+grid			J	1 00	+1.2	1.2
+grid			K	1 00	+1.8	1.8
+grid			L	1 00	+2.4	2.4
+grid			M	1 00	+3.0	3.0
+grid			N	1 00	+3.6	3.6
+grid			P	1 00	+4.2	4.2
+grid			A	1 30	-3.5	3.5
+grid			B	1 30	-2.9	2.9
+grid			C	1 30	-2.2	2.2
+grid			D	1 30	-1.7	1.7
+grid			E	1 30	-1.1	1.1
+grid			F	1 30	-0.5	0.5
+grid			G	1 30	0.0	0.0
+grid			H	1 30	+0.5	0.5
+grid			J	1 30	+1.0	1.0
+grid			K	1 30	+1.5	1.5
+grid			L	1 30	+2.0	2.0
+grid			M	1 30	+2.5	2.5
+grid			N	1 30	+2.9	2.9
+grid			P	1 30	+3.4	3.4
+grid			A	2 00	-2.9	2.9
+grid			B	2 00	-2.4	2.4
+grid			C	2 00	-1.9	1.9
+grid			D	2 00	-1.4	1.4
+grid			E	2 00	-0.9	0.9
+grid			F	2 00	-0.4	0.4
+grid			G	2 00	0.0	0.0
+grid			H	2 00	+0.4	0.4
+grid			J	2 00	+0.8	0.8
+grid			K	2 00	+1.3	1.3
+grid			L	2 00	+1.7	1.7
+grid			M	2 00	+2.0	2.0
+grid			N	2 00	+2.4	2.4
+grid			P	2 00	+2.8	2.8
+grid			A	2 30	-2.5	-2.5
+grid			B	2 30	-2.0	-2.0
+grid			C	2 30	-1.6	-1.6
+grid			D	2 30	-1.2	-1.2
+grid			E	2 30	-0.8	-0.8
+grid			F	2 30	-0.4	-0.4
+grid			G	2 30	0.0	0.0
+grid			H	2 30	+0.4	+0.4
+grid			J	2 30	+0.7	+0.7
+grid			K	2 30	+1.1	+1.1
+grid			L	2 30	+1.4	+1.4
+grid			M	2 30	+1.7	+1.7
+grid			N	2 30	+2.1	+2.1
+grid			P	2 30	+2.4	+2.4
+grid			A	3 00	-2.1	2.1
+grid			B	3 00	-1.7	1.7
+grid			C	3 00	-1.4	1.4
+grid			D	3 00	-1.0	1.0
+grid			E	3 00	-0.7	0.7
+grid			F	3 00	-0.3	0.3
+grid			G	3 00	0.0	0.0
+grid			H	3 00	+0.3	0.3
+grid			J	3 00	+0.6	0.6
+grid			K	3 00	+0.9	0.9
+grid			L	3 00	+1.2	1.2
+grid			M	3 00	+1.5	1.5
+grid			N	3 00	+1.8	1.8
+grid			P	3 00	+2.1	2.1
+grid			A	3 30	-1.9	1.9
+grid			B	3 30	-1.5	1.5
+grid			C	3 30	-1.2	1.2
+grid			D	3 30	-0.9	0.9
+grid			E	3 30	-0.6	0.6
+grid			F	3 30	-0.3	0.3
+grid			G	3 30	0.0	0.0
+grid			H	3 30	+0.3	0.3
+grid			J	3 30	+0.5	0.5
+grid			K	3 30	+0.8	0.8
+grid			L	3 30	+1.1	1.1
+grid			M	3 30	+1.3	1.3
+grid			N	3 30	+1.6	1.6
+grid			P	3 30	+1.8	1.8
+grid			A	4 00	-1.6	1.6
+grid			B	4 00	-1.3	1.3
+grid			C	4 00	-1.1	1.1
+grid			D	4 00	-0.8	0.8
+grid			E	4 00	-0.5	0.5
+grid			F	4 00	-0.3	0.3
+grid			G	4 00	0.0	0.0
+grid			H	4 00	+0.2	0.2
+grid			J	4 00	+0.5	0.5
+grid			K	4 00	+0.7	0.7
+grid			L	4 00	+0.9	0.9
+grid			M	4 00	+1.2	1.2
+grid			N	4 00	+1.4	1.4
+grid			P	4 00	+1.6	1.6
+grid			A	4 30	-1.5	1.5
+grid			B	4 30	-1.2	1.2
+grid			C	4 30	-0.9	0.9
+grid			D	4 30	-0.7	0.7
+grid			E	4 30	-0.5	0.5
+grid			F	4 30	-0.2	0.2
+grid			G	4 30	0.0	0.0
+grid			H	4 30	+0.2	0.2
+grid			J	4 30	+0.4	0.4
+grid			K	4 30	+0.6	0.6
+grid			L	4 30	+0.8	0.8
+grid			M	4 30	+1.0	1.0
+grid			N	4 30	+1.3	1.3
+grid			P	4 30	+1.5	1.5
+grid			A	5 00	-1.3	-1.3
+grid			B	5 00	-1.1	-1.1
+grid			C	5 00	-0.9	-0.9
+grid			D	5 00	-0.6	-0.6
+grid			E	5 00	-0.4	-0.4
+grid			F	5 00	-0.2	-0.2
+grid			G	5 00	0.0	0.0
+grid			H	5 00	+0.2	+0.2
+grid			J	5 00	+0.4	+0.4
+grid			K	5 00	+0.6	+0.6
+grid			L	5 00	+0.8	+0.8
+grid			M	5 00	+0.9	+0.9
+grid			N	5 00	+1.1	+1.1
+grid			P	5 00	+1.3	+1.3
+grid			A	6 00	-1.1	1.1
+grid			B	6 00	-0.9	0.9
+grid			C	6 00	-0.7	0.7
+grid			D	6 00	-0.5	0.5
+grid			E	6 00	-0.3	0.3
+grid			F	6 00	-0.2	0.2
+grid			G	6 00	0.0	0.0
+grid			H	6 00	+0.2	0.2
+grid			J	6 00	+0.3	0.3
+grid			K	6 00	+0.5	0.5
+grid			L	6 00	+0.6	0.6
+grid			M	6 00	+0.8	0.8
+grid			N	6 00	+0.9	0.9
+grid			P	6 00	+1.1	1.1
+grid			A	7 00	-1.0	1.0
+grid			B	7 00	-0.8	0.8
+grid			C	7 00	-0.6	0.6
+grid			D	7 00	-0.5	0.5
+grid			E	7 00	-0.3	0.3
+grid			F	7 00	-0.1	0.1
+grid			G	7 00	0.0	0.0
+grid			H	7 00	+0.1	0.1
+grid			J	7 00	+0.3	0.3
+grid			K	7 00	+0.4	0.4
+grid			L	7 00	+0.5	0.5
+grid			M	7 00	+0.7	0.7
+grid			N	7 00	+0.8	0.8
+grid			P	7 00	+0.9	0.9
+grid			A	8 00	-0.8	0.8
+grid			B	8 00	-0.7	0.7
+grid			C	8 00	-0.5	0.5
+grid			D	8 00	-0.4	0.4
+grid			E	8 00	-0.3	0.3
+grid			F	8 00	-0.1	0.1
+grid			G	8 00	0.0	0.0
+grid			H	8 00	+0.1	0.1
+grid			J	8 00	+0.2	0.2
+grid			K	8 00	+0.4	0.4
+grid			L	8 00	+0.5	0.5
+grid			M	8 00	+0.6	0.6
+grid			N	8 00	+0.7	0.7
+grid			P	8 00	+0.8	0.8
+grid			A	9 00	-0.7	0.7
+grid			B	9 00	-0.6	0.6
+grid			C	9 00	-0.5	0.5
+grid			D	9 00	-0.4	0.4
+grid			E	9 00	-0.2	0.2
+grid			F	9 00	-0.1	0.1
+grid			G	9 00	0.0	0.0
+grid			H	9 00	+0.1	0.1
+grid			J	9 00	+0.2	0.2
+grid			K	9 00	+0.3	0.3
+grid			L	9 00	+0.4	0.4
+grid			M	9 00	+0.5	0.5
+grid			N	9 00	+0.6	0.6
+grid			P	9 00	+0.7	0.7
+grid			A	10 00	-0.7	-0.7
+grid			B	10 00	-0.5	-0.5
+grid			C	10 00	-0.4	-0.4
+grid			D	10 00	-0.3	-0.3
+grid			E	10 00	-0.2	-0.2
+grid			F	10 00	-0.1	-0.1
+grid			G	10 00	0.0	0.0
+grid			H	10 00	+0.1	+0.1
+grid			J	10 00	+0.2	+0.2
+grid			K	10 00	+0.3	+0.3
+grid			L	10 00	+0.4	+0.4
+grid			M	10 00	+0.5	+0.5
+grid			N	10 00	+0.6	+0.6
+grid			P	10 00	+0.7	+0.7
+grid			A	12 00	-0.6	0.6
+grid			B	12 00	-0.5	0.5
+grid			C	12 00	-0.4	0.4
+grid			D	12 00	-0.3	0.3
+grid			E	12 00	-0.2	0.2
+grid			F	12 00	-0.1	0.1
+grid			G	12 00	0.0	0.0
+grid			H	12 00	+0.1	0.1
+grid			J	12 00	+0.2	0.2
+grid			K	12 00	+0.2	0.2
+grid			L	12 00	+0.3	0.3
+grid			M	12 00	+0.4	0.4
+grid			N	12 00	+0.5	0.5
+grid			P	12 00	+0.5	0.5
+grid			A	14 00	-0.5	0.5
+grid			B	14 00	-0.4	0.4
+grid			C	14 00	-0.3	0.3
+grid			D	14 00	-0.2	0.2
+grid			E	14 00	-0.1	0.1
+grid			F	14 00	-0.1	0.1
+grid			G	14 00	0.0	0.0
+grid			H	14 00	+0.1	0.1
+grid			J	14 00	+0.1	0.1
+grid			K	14 00	+0.2	0.2
+grid			L	14 00	+0.3	0.3
+grid			M	14 00	+0.3	0.3
+grid			N	14 00	+0.4	0.4
+grid			P	14 00	+0.5	0.5
+grid			A	16 00	-0.4	0.4
+grid			B	16 00	-0.3	0.3
+grid			C	16 00	-0.3	0.3
+grid			D	16 00	-0.2	0.2
+grid			E	16 00	-0.1	0.1
+grid			F	16 00	-0.1	0.1
+grid			G	16 00	0.0	0.0
+grid			H	16 00	+0.1	0.1
+grid			J	16 00	+0.1	0.1
+grid			K	16 00	+0.2	0.2
+grid			L	16 00	+0.2	0.2
+grid			M	16 00	+0.3	0.3
+grid			N	16 00	+0.3	0.3
+grid			P	16 00	+0.4	0.4
+grid			A	18 00	-0.4	0.4
+grid			B	18 00	-0.3	0.3
+grid			C	18 00	-0.2	0.2
+grid			D	18 00	-0.2	0.2
+grid			E	18 00	-0.1	0.1
+grid			F	18 00	-0.1	-0.1
+grid			G	18 00	0.0	0.0
+grid			H	18 00	+0.1	+0.1
+grid			J	18 00	+0.1	0.1
+grid			K	18 00	+0.2	0.2
+grid			L	18 00	+0.2	0.2
+grid			M	18 00	+0.3	0.3
+grid			N	18 00	+0.3	0.3
+grid			P	18 00	+0.4	0.4
+grid			A	20 00	-0.3	-0.3
+grid			B	20 00	-0.3	-0.3
+grid			C	20 00	-0.2	-0.2
+grid			D	20 00	-0.2	-0.2
+grid			E	20 00	-0.1	-0.1
+grid			F	20 00	0.0	0.0
+grid			G	20 00	0.0	0.0
+grid			H	20 00	0.0	0.0
+grid			J	20 00	+0.1	+0.1
+grid			K	20 00	+0.1	+0.1
+grid			L	20 00	+0.2	+0.2
+grid			M	20 00	+0.2	+0.2
+grid			N	20 00	+0.3	+0.3
+grid			P	20 00	+0.3	+0.3
+grid			A	25 00	-0.3	0.3
+grid			B	25 00	-0.2	0.2
+grid			C	25 00	-0.2	0.2
+grid			D	25 00	-0.1	0.1
+grid			E	25 00	-0.1	0.1
+grid			F	25 00	0.0	0.0
+grid			G	25 00	0.0	0.0
+grid			H	25 00	0.0	0.0
+grid			J	25 00	+0.1	0.1
+grid			K	25 00	+0.1	0.1
+grid			L	25 00	+0.1	0.1
+grid			M	25 00	+0.2	0.2
+grid			N	25 00	+0.2	0.2
+grid			P	25 00	+0.2	0.2
+grid			A	30 00	-0.2	0.2
+grid			B	30 00	-0.2	0.2
+grid			C	30 00	-0.1	0.1
+grid			D	30 00	-0.1	0.1
+grid			E	30 00	-0.1	0.1
+grid			F	30 00	0.0	0.0
+grid			G	30 00	0.0	0.0
+grid			H	30 00	0.0	0.0
+grid			J	30 00	+0.1	+0.1
+grid			K	30 00	+0.1	0.1
+grid			L	30 00	+0.1	0.1
+grid			M	30 00	+0.1	0.1
+grid			N	30 00	+0.2	0.2
+grid			P	30 00	+0.2	0.2
+grid			A	35 00	-0.2	0.2
+grid			B	35 00	-0.1	0.1
+grid			C	35 00	-0.1	0.1
+grid			D	35 00	-0.1	0.1
+grid			E	35 00	-0.1	-0.1
+grid			F	35 00	0.0	0.0
+grid			G	35 00	0.0	0.0
+grid			H	35 00	0.0	0.0
+grid			J	35 00	0.0	0.0
+grid			K	35 00	+0.1	0.1
+grid			L	35 00	+0.1	0.1
+grid			M	35 00	+0.1	0.1
+grid			N	35 00	+0.1	0.1
+grid			P	35 00	+0.2	0.2
+grid			A	40 00	-0.1	0.1
+grid			B	40 00	-0.1	0.1
+grid			C	40 00	-0.1	0.1
+grid			D	40 00	-0.1	-0.1
+grid			E	40 00	0.0	0.0
+grid			F	40 00	0.0	0.0
+grid			G	40 00	0.0	0.0
+grid			H	40 00	0.0	0.0
+grid			J	40 00	0.0	0.0
+grid			K	40 00	+0.1	+0.1
+grid			L	40 00	+0.1	0.1
+grid			M	40 00	+0.1	0.1
+grid			N	40 00	+0.1	0.1
+grid			P	40 00	+0.1	0.1
+grid			A	50 00	-0.1	-0.1
+grid			B	50 00	-0.1	-0.1
+grid			C	50 00	-0.1	-0.1
+grid			D	50 00	0.0	0.0
+grid			E	50 00	0.0	0.0
+grid			F	50 00	0.0	0.0
+grid			G	50 00	0.0	0.0
+grid			H	50 00	0.0	0.0
+grid			J	50 00	0.0	0.0
+grid			K	50 00	0.0	0.0
+grid			L	50 00	+0.1	+0.1
+grid			M	50 00	+0.1	+0.1
+grid			N	50 00	+0.1	+0.1
+grid			P	50 00	+0.1	+0.1

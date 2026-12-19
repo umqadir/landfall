@@ -1,0 +1,70 @@
+                                    TIME MEASUREMENTS AND CONVERSIONS                                                    223
+
+306. Zone Time                                                      When time at one place is converted to that at another,
+                                                               the date should be watched carefully. If a sum exceeds 24
+     At sea, as well as ashore, watches and clocks are nor-    hours, subtract this amount and add one day. If 24 hours are
+mally set to some form of zone time (ZT). At sea the           added before a subtraction is made, the date at the place is
+nearest meridian exactly divisible by 15° is usually desig-    one day earlier.
+nated as the time meridian or zone meridian. Thus, within
+a time zone extending ±7.5° on each side of the time merid-    Example 4: At long. 73°29.2'W the ZT is 21h12m53s on May
+ian the time is the same, and time in consecutive zone         14, what is the time of GMT? What is zone time at long.
+increments differs by exactly one hour. The time main-         107°15.7'W?
+tained by a clock is changed as convenient, usually at a       Required: (1) ZD at long. 73°29.2'W, (2) GMT, (3) ZD at
+whole hour, when crossing the boundary between zones.          long. 107°15.7'W, (4) ZT at long. 107°15.7'W.
+Each time zone is identified by the number of times the lon-
+gitude of its zone meridian is divisible by 15°, positive in   Solutions: The nearest 15° increment to 73°29.2'W is
+west longitude and negative in east longitude. This number     75°W, leaving a remainder of less than ±7.5 °(-1.513°).
+and its sign, called the zone description (ZD), is the num-    ZD = 75°W / 15 = 5. Since longitude is west, ZD is (+5).
+ber of whole hours that are added to or subtracted from the    (3) The nearest 15° increment to 107°15.7'w is 105°W,
+zone time to obtain GMT. Note that the zone description        leaving a remainder of less than ±7.5 °(-1.262°).
+does not change when Daylight Savings Time is in effect.       ZD = 105°W / 15 = 7. Since longitude is west, ZD is (+7).
+The mean fictitious sun is the celestial reference point for
+                                                                       ZT    21h12m53s May 14
+zone time.
+                                                                    (1)ZD -(+5)
+     When converting ZT to GMT, a positive ZT is added
+and a negative one subtracted. Converting GMT to ZT, a               GMT     26h12m53s May 14
+positive ZD is subtracted, and a negative one added.                       -24h        (+1 day)
+                                                                               h m s
+Example 1: For an observer at long. 141°18.4'W the ZT is          (2)GMT      2 12 53 May 15
+                                                                    (3)ZD -(+7)
+6h18m24s, what is GMT?
+Required: (1) ZD at long. 141°18.4'W , (2) GMT                      GMT      -5h12m53s May 15
+                                                                           +24h      (-1 day)
+Solutions: The nearest meridian exactly divisible by 15° is                   h m s
+135°W, into which 15° will go nine (9) times. Since longi-       (2)ZT      19 12 53 May 14
+tude is west, ZD is (+9).
+                                                                    The second part of this problem might have been
+        ZT        6h18m24s                                     solved by using the difference in zone description. Since the
+    (1)ZD +(+9)                                                second place is two zones farther west, its time is two hours
+    (2)GMT      15h18m24s                                      earlier. Problems involving zone times at various places
+                                                               generally involve nothing more than addition or subtraction
+Example 2: The GMT is 15h27m09s, what is Zone Time at          of one small number, so solutions can generally be made
+long. 156°24.4' W?                                             mentally. However, when this forms part of a larger prob-
+Required: (1) ZD at long. 156°24.4' W, (2) ZT                  lem, or when a record of the solution is desired, the full
+                                                               solution should be recorded, including labels.
+Solutions: The nearest 15° increment is 150°W, leaving a
+remainder of less than ±7.5° (+6.407°).
+                                                               Example 5: On November 30 the 1430 DR long. of a ship
+ZD = 150°W / 15 = 10. Since longitude is west, ZD is (+10).    is 51°32.4'W. Ten hours later the DR long. is 53°07.2'W.
+      GMT       15h27m09s                                      Required: ZT and date of arrival at the second longitude.
+    (1)ZD - (+10)
+                                                               Solution:
+    (2)ZT       5h27m09s
+                                                                      ZT 1430 Nov 30
+                                                                      ZD +(+3)
+Example 3: The GMT is 15h27m09s, what is Zone Time at
+                                                                    GMT 1730 Nov 30
+long. 39°04.8' E?
+                                                                Interval +10
+Required: (1) ZD at long. 039°04.8' E, (2) ZT
+                                                                   GMT 0330 Dec 1
+                                                                      ZD -(+4)
+Solutions: The nearest 15° increment is 45°E, leaving a re-
+                                                                   (1)ZT 2330 Nov 30
+mainder of less than ±7.5 °(-5.92°).
+ZD = 45°E / 15 = 3. Since longitude is east, ZD is (-3).            If a time zone boundary had not been crossed, there
+      GMT       15h27m09s                                      would have been no need to find GMT. It is particularly
+    (1)ZD - (-3)                                               helpful to retain this step when the date line is crossed. This
+    (2)ZT       18h27m09s                                      line is the center of a time zone, the western (east longitude)
+

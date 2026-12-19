@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Eta Ophiuchi</name>
+  <!-- Q130142 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 353ms [353] -->
+    <oid>2561035</oid>
+    <oname>* eta Oph</oname>
+    <otype>**</otype>
+    <jpos>17:10:22.68 -15:43:29.6</jpos>
+    <jradeg>257.594528711</jradeg>
+    <jdedeg>-15.724906642</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>9.33</errRAmas><errDEmas>3.43</errDEmas>
+    <pm>
+      <v>106.98</v><e>1.13</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>22</pa>
+      <pmRA>40.13</pmRA><epmRA>0.39</epmRA>
+      <pmDE>99.17</pmDE><epmDE>1.06</epmDE>
+    </pm>
+    <plx><v>36.91</v><e>0.80</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-2.40</v><e>0.3</e><q>A</q><r>2007AN....328..889K</r></Vel>
+    <spType>A2IV-V</spType><spNum>0.0000DC00.002C.0000000000000000</spNum>
+    <alias>2MASS J17102267-1543298</alias>
+    <alias>* 35 Oph</alias>
+    <alias>ADS 10374 AB</alias>
+    <alias>AKARI-IRC-V1 J1710226-154329</alias>
+    <alias>BD-15 4467</alias>
+    <alias>** BU 1118</alias>
+    <alias>** BU 1118AB</alias>
+    <alias>CSI-15 4467 1</alias>
+    <alias>* eta Oph</alias>
+    <alias>GC 23158</alias>
+    <alias>GCRV 9900</alias>
+    <alias>GEN# +1.00155125</alias>
+    <alias>HD 155125</alias>
+    <alias>HGAM 661</alias>
+    <alias>HIC 84012</alias>
+    <alias>HIP 84012</alias>
+    <alias>HR 6378</alias>
+    <alias>IRAS 17075-1539</alias>
+    <alias>IRC -20348</alias>
+    <alias>JP11 2819</alias>
+    <alias>N30 3829</alias>
+    <alias>NAME Sabik</alias>
+    <alias>PLX 3895</alias>
+    <alias>PPM 232699</alias>
+    <alias>ROT 2416</alias>
+    <alias>SAO 160332</alias>
+    <alias>SKY# 30949</alias>
+    <alias>TD1 20015</alias>
+    <alias>TIC 400036304</alias>
+    <alias>UBV 14447</alias>
+    <alias>UBV M 21934</alias>
+    <alias>uvby98 100155125</alias>
+    <alias>WDS J17104-1544AB</alias>
+    <alias>WEB 14194</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:38:33z)==== -->

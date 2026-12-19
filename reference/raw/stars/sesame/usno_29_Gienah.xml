@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Gienah</name>
+  <!-- Q130081 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 534ms [534] -->
+    <oid>1920557</oid>
+    <oname>* gam Crv</oname>
+    <otype>PM*</otype>
+    <jpos>12:15:48.37 -17:32:30.9</jpos>
+    <jradeg>183.951545037</jradeg>
+    <jdedeg>-17.541930458</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.32</errRAmas><errDEmas>0.88</errDEmas>
+    <pm>
+      <v>160.11</v><e>0.18</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>277.8</pa>
+      <pmRA>-158.61</pmRA><epmRA>0.10</epmRA>
+      <pmDE>21.86</pmDE><epmDE>0.15</epmDE>
+    </pm>
+    <plx><v>21.23</v><e>0.20</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-4.2</v><e>2</e><q>E</q><r>1953GCRV..C......0W</r></Vel>
+    <spType>B8III</spType><spNum>0.0000B400.0020.0000000000000000</spNum>
+    <alias>2MASS J12154839-1732310</alias>
+    <alias>* 4 Crv</alias>
+    <alias>AKARI-IRC-V1 J1215483-173230</alias>
+    <alias>ALS 15805</alias>
+    <alias>BD-16 3424</alias>
+    <alias>CSV 101250</alias>
+    <alias>[DBA2001] FA32</alias>
+    <alias>FAUST 3054</alias>
+    <alias>FK5 457</alias>
+    <alias>* gam Crv</alias>
+    <alias>GC 16740</alias>
+    <alias>GCRV 7338</alias>
+    <alias>GEN# +1.00106625</alias>
+    <alias>HD 106625</alias>
+    <alias>[HFE83] 862</alias>
+    <alias>HIC 59803</alias>
+    <alias>HIP 59803</alias>
+    <alias>HR 4662</alias>
+    <alias>IRAS 12132-1715</alias>
+    <alias>IRC -20235</alias>
+    <alias>JP11 2195</alias>
+    <alias>N30 2837</alias>
+    <alias>NAME Gienah</alias>
+    <alias>NSV 5515</alias>
+    <alias>PMC 90-93 326</alias>
+    <alias>PPM 225593</alias>
+    <alias>Renson 30850</alias>
+    <alias>ROT 1796</alias>
+    <alias>SACS 267</alias>
+    <alias>SAO 157176</alias>
+    <alias>SKY# 22994</alias>
+    <alias>SV* ZI 921</alias>
+    <alias>TD1 16159</alias>
+    <alias>TIC 348987372</alias>
+    <alias>TYC 6098-1754-1</alias>
+    <alias>UBV 11010</alias>
+    <alias>uvby98 100106625</alias>
+    <alias>WEB 10626</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:36:58z)==== -->

@@ -1,0 +1,61 @@
+                                                     SIGHT REDUCTION                                                        371
+
+                                                                  month for the third correction.
+
+                                                                  Example: During morning twilight on June 2, 2024, the
+                                                                  0525 DR position of a ship is lat. 15°43.6'N, long.
+                                                                  110°07.3'W. At watch time 5h24m49s AM the navigator ob-
+                                                                  serves Polaris with a marine sextant having an index error
+                                                                  of 3.0' on the arc, from a height of eye of 44 feet. The watch
+                                                                  is 23" slow on zone time. The hs is 16°24.0'.
+                                                                  Solution:
+                                                                                     Star
+                                                                                hs 16° 24.0'
+                                                                                IC     -3.0'
+                                                                                 D     -6.4'
+                                                                               ha 16° 14.6'
+                                                                              St-p      -3.3'
+                                                                               Ho 16° 11.3'
+                                                                                       June 2
+                                                                           WT         5h24m49s ΑΜ
+                                                                           WE            (S)23s
+
+Figure 2015b. Altitude of elevated pole is equal to observ-                   ZT 5h25m12s
+er's latitude. Since Polaris lies very close to the north pole                ZD (+)7
+its altitude, with corrections, will yield the observer's lati-            UT 12h25m12s June 2
+                             tude.                                         12h         71° 26.9'
+    The Nautical Almanac has tables based on the fol-                     m
+                                                                       25 12      s
+                                                                                        6° 19.0'
+lowing formula:
+                                                                     GHA               77° 45.9'
+    Latitude - corrected sextant altitude =                                   λ       110° 07.3'W
+    (- p cos h) + (½p sin p sin2 h tan (latitude))                   LHA              327° 38.8'
+    where p = polar distance of Polaris = 90° - Dec.                          Polaris
+    h = local hour angle of Polaris = LHA Aries + SHA.                     a0     51.2'
+                                                                           a1       0.4'
+     The value a0, which is a function of LHA Aries only,                  a2      0.3'
+is the value of both terms of the above formula calculated
+                                                                          -1°    -60.0'
+for mean values of the SHA and Dec. of Polaris, for a mean
+                                                                         sum     - 8.1'
+latitude of 50°, and adjusted by the addition of a constant
+(58.8'). The value a1, which is a function of LHA Aries and               Ho 16° 11.3'
+                                                                         Lat 16° 03.2'
+latitude, is the excess of the value of the second term over
+its mean value for latitude 50°, increased by a constant
+(0.6') to make it always positive. The value a2, which is a          Since LHA          is an entering value in all three correc-
+function of LHA Aries and date, is the correction to the first    tion tables, and since this is affected by the longitude, other
+term for the variation of Polaris from its adopted mean posi-     observations, if available, should be solved and plotted
+tion; it is increased by a constant (0.6') to make it positive.   first, to obtain a good longitude for the Polaris solution. For
+The sum of the added constants is 1°, so that:                    greater accuracy, particularly in higher latitudes, and espe-
+                                                                  cially if considerable doubt exists as to the longitude, it is
+    Latitude = corrected sextant altitude - 1° + a0 + a1 + a2     good practice to find the azimuth of Polaris and draw the
+                                                                  line of position perpendicular to it, through the point
+     The table at the top of each Polaris correction page is      defined by the latitude found in the computation and the
+entered with LHA Aries, and the first correction (a0) is          longitude used in the solution. The azimuth at various lati-
+taken out by single interpolation. The second and third cor-      tudes to 65°N is given below the Polaris corrections. This
+rections (a1 and a2, respectively) are taken from the double      table can be extrapolated to higher latitudes, but Polaris
+entry tables without interpolation, using the LHA Aries col-      would not ordinarily be used much beyond latitude 65°. In
+umn with the latitude for the second correction and with the      the example given above the azimuth is 000.8°.
+

@@ -1,0 +1,62 @@
+276                                                                TIME
+
+
+     To obtain a constant rate of time, we replace the appar-           listed in the Almanac to find the dividing line marking where
+ent Sun with a fictitious mean Sun. This mean Sun moves                 the equation of time changes between positive and negative
+eastward along the celestial equator at a uniform speed equal           values. Examine the trend of the values near this dividing line
+to the average speed of the apparent Sun along the ecliptic.            to determine the correct sign for the equation of time.
+This mean Sun, therefore, provides a uniform measure of
+time which approximates the average apparent time. The                       Example 2: See Figure 1801. Determine the time of the
+speed of the mean Sun along the celestial equator is 15° per            upper meridian passage of the Sun on April 16, 1995.
+hour of mean solar time.                                                     Solution: From Figure 1801, upper meridian passage
+                                                                        of the Sun on April 16, 1995, is given as 1200. The dividing
+1801. Equation of Time                                                  line between the values for upper and lower meridian
+                                                                        passage on April 16th indicates that the sign of the equation
+      Mean solar time, or mean time as it is commonly                   of time changes between lower meridian passage and upper
+called, is sometimes ahead of and sometimes behind                      meridian passage on this date; the question, therefore,
+apparent solar time. This difference, which never exceeds               becomes: does it become positive or negative? Note that on
+about 16.4 minutes, is called the equation of time.                     April 18, 1995, upper meridian passage is given as 1159,
+      The navigator most often deals with the equation of time          indicating that on April 18, 1995, the equation of time is
+when determining the time of upper meridian passage of the              positive. All values for the equation of time on the same side
+Sun. The Sun transits the observer’s upper meridian at local            of the dividing line as April 18th are positive. Therefore, the
+apparent noon. Were it not for the difference in rate between           equation of time for upper meridian passage of the Sun on
+the mean and apparent Sun, the Sun would be on the observer’s           April 16, 1995 is (+) 00m05s. Upper meridian passage,
+meridian when the mean Sun indicated 1200 local time. The               therefore, takes place at 11h59m55s.
+apparent solar time of upper meridian passage, however, is
+offset from exactly 1200 mean solar time. This time difference,                           SUN                             MOON
+the equation of time at meridian transit, is listed on the right hand     Day    Eqn. of Time         Mer.      Mer. Pass.
+daily pages of the Nautical Almanac.                                             00h        12h       Pass.   Upper Lower Age      Phase
+      The sign of the equation of time is negative if the time                  m      s   m      s   h   m   h   m   h   m   d
+
+of Sun’s meridian passage is earlier than 1200 and positive               16    00 02      00 05      12 00 00 26 12 55       16
+                                                                          17    00 13      00 20      12 00 01 25 13 54       17
+if later than 1200. Therefore: Apparent Time = Mean Time                  18    00 27      00 33      11 59 02 25 14 55       18
++ (equation of time).
+                                                                        Figure 1801. The equation of time for April 16, 17, 18, 1995.
+     Example 1: Determine the time of the Sun’s meridian
+passage (Local Apparent Noon) on June 16, 1994.                              To calculate latitude and longitude at LAN, the navigator
+     Solution: See Figure 2008 in Chapter 20, the Nautical              seldom requires the time of meridian passage to accuracies
+Almanac’s right hand daily page for June 16, 1994. The                  greater than one minute. Therefore, use the time listed under
+equation of time is listed in the bottom right hand corner of           the “Mer. Pass.” column to estimate LAN unless extraordinary
+the page. There are two ways to solve the problem,                      accuracy is required.
+depending on the accuracy required for the value of
+meridian passage. The time of the Sun at meridian passage               1802. Fundamental Systems of Time
+is given to the nearest minute in the “Mer. Pass.”column.
+For June 16, 1994, this value is 1201.                                       Atomic time is defined by the Systeme International
+     To determine the exact time of meridian passage, use               (SI) second, with a duration of 9,192,631,770 cycles of
+the value given for the equation of time. This value is listed          radiation corresponding to the transition between two
+immediately to the left of the “Mer. Pass.” column on the               hyperfine levels of the ground state of cesium 133.
+daily pages. For June 16, 1994, the value is given as 00m37s.           International Atomic Time (TAI) is an international time
+Use the “12h” column because the problem asked for                      scale based on the average of a number of atomic clocks.
+meridian passage at LAN. The value of meridian passage                       Universal time (UT) is counted from 0 hours at
+from the “Mer. Pass.” column indicates that meridian                    midnight, with a duration of one mean solar day, averaging
+passage occurs after 1200; therefore, add the 37 second                 out minor variations in the rotation of the Earth.
+correction to 1200 to obtain the exact time of meridian                      UT0 is the rotational time of a particular place of
+passage. The exact time of meridian passage for June 16,                observation, observed as the diurnal motion of stars or
+1994, is 12h00m37s.                                                     extraterrestrial radio sources.
+                                                                             UT1 is computed by correcting UT0 for the effect of
+    The equation of time’s maximum value approaches                     polar motion on the longitude of the observer, and varies
+16m22s in November.                                                     because of irregularities in the Earth’s rotation.
+    If the Almanac lists the time of meridian passage as                     Coordinated Universal Time, or UTC, used as a
+1200, proceed as follows. Examine the equations of time                 standard reference worldwide for certain purposes, is kept
+

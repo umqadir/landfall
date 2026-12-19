@@ -1,0 +1,40 @@
+                                                    SIGHT REDUCTION                                                         281
+
+              ha 34° 50.5'                                       tan Z = sin t / ((cos L tan d) - (sin L cos t))          (5a)
+            St-P     -1.4'                                       tan Z = sin 87° / ((cos 36° tan 74.05667°) - (sin 36° cos 87°))
+             Ho 34° 49.1'                                             = 0.99863/((0.80902)(3.50048) - (0.58779)(0.05234))
+                                                                      = 0.99863 / (2.83196 - 0.03076)
+Solve for LHA and declination following sections 704, 801             = 0.99863 / 2.80120
+and 802:                                                              = 0.35650
+                                                                   Z = N 19.6° W
+         UT 8h 24m 41s June 1
+                                                                  Zn = 340.4° T
+         8h 010° 17.9'
+                                                                 (2) HO 229 Entering Arguments: LHA/t 087°, Lat 36° N,
+    24m41s  6° 11.3'
+                                                                 declination 74° 03.4' N SAME (see Figure 805a).
+      SHA 137° 18.7'
+      GHA 153° 47.9'                                                 Tabulated hc            35° 13.1'
+      Dec. 74° 03.4' N                                               Altitude difference "d"    +8.5
+                                                                        Z1 19.7°
+Assumed position is 36°N, 066°47.9'W (within 30' of 066°                Z2 18.5°
+20.2'W)                                                              z-diff -1.2°
+     GHA 153° 47.9'                                              From HO229 interpolation tables (see Figure 805b).
+       aλ 066° 47.9' W                                              Tens correction      0.0'
+     LHA 087° 00.0'                                                 Units correction +0.5'
+       t   87° 00.0' W                                              Hc = 35° 13.1' + 0.5' = 35° 13.6'
+Solve for Hc and Zn (1) by formula and (2) using HO 229              Z = 19.7° - 0.1° = N 19.6° W
+                                                                     Zn = 340.4° T
+(1)sin Hc = sin L sin d + cos L cos d cos t              (2b)
+                                                                     Ho 34° 49.1'
+sin Hc = sin 36° sin 74.05667° + cos 36° cos 74.05667° cos 87°       Hc 35° 13.6'
+     = (0.58779)(0.96153) + (0.80902)(0.27469)(0.05234)               a     24.5' Away
+     = 0.56518 + 0.01163
+     = 0.57681                                                   Answer: a = 24.5' Away, Zn = 340.4° T
+ Hc = 35.22659° = 35° 13.6'
+
+
+
+
+                                      Figure 805a. Pub 229 for Section 805 Example.
+

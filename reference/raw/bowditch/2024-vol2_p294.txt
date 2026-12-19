@@ -1,0 +1,52 @@
+280                                                   SIGHT REDUCTION
+
+
+803. Comparison of Computed and Observed Altitudes                 804. Plotting a Line of Position (LOP)
+
+     After appropriate corrections are applied to the sextant            The line of position can be plotted using part of the infor-
+altitude (hs), the observed altitude (Ho) is obtained. For         mation within the broken circle of Figure 803, as shown in
+the instant of observation, the altitude and azimuth at some       Figure 804. First, the AP is plotted. The circle of equal altitude
+                                                                   through this position is not needed, and is not plotted. From the
+convenient assumed position (AP) near the actual position
+                                                                   AP the azimuth line is measured toward or away from the GP as
+of the observer are determined by calculation or equivalent
+                                                                   appropriate, and the altitude intercept is measured along this
+process. The difference between this computed altitude             line. At the point thus located, a line is drawn perpendicular to
+(Hc) and Ho is the altitude intercept (a), sometimes called        the azimuth line. This perpendicular is the line of position.
+altitude difference.
+     Since a is the difference in altitude at the assumed and
+actual positions, it is also the difference in zenith distance,
+and therefore the difference in radius of the circles of equal
+altitude at the two places. The position having the greater
+altitude is on the circle of smaller radius, and hence is closer
+to the GP of the body. In Figure 803 the AP is shown on the
+inner circle. Hence, Hc is greater than Ho.
+
+
+
+
+                                                                   Figure 804. A line of position from observation of the star
+                                                                                        Capella at 0643
+
+                                                                   805. Complete Solution
+
+                                                                        The complete solution includes all of the parts listed in
+                                                                   Section 800. Because of the various alternatives available
+                                                                   for the separate parts, a large number of variations might be
+                                                                   used in the complete solution. The following example
+   Figure 803. The basis for the line of position from a           combines some of the most commonly used variations.
+                 celestial observation.
+                                                                   Example: On June 1, 2024, the GMT 0825 dead reckoning
+    The altitude intercept, the numerical difference be-           position of a ship is lat. 35°34.4'N, long. 66°20.2'W. Koch-
+tween Hc and Ho, is customarily expressed in nautical              ab is observed at 08h24m41s an altitude of 34°54.6' from a
+miles (minutes of arc), and labeled T or A to indicate             height of eye of 40 feet using a sextant having an index er-
+whether the line of position is toward or away from the GP,        ror of 2.0' off the arc.
+as measured from the AP.                                           Required: The a and Zn from the GMT 0825 DR.
+    Two useful aids in labeling the intercept are: Coast
+Guard Academy for Computed Greater Away, and Ho Mo                 Solution:
+To for Ho More Toward.                                             Solve for Ho (following Section 621):
+    For example,                                                                     Kochab
+        Hc 37°51.6'               Hc 61°57.3'                                     hs 34° 54.6'
+        Ho 37°43.9'               Ho 62°12.7'                                     IC    +2.0'
+          a        7.7' A          a       15.4'T                                  D     -6.1'
+

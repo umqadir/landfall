@@ -1,0 +1,66 @@
+226                                  TIME MEASUREMENTS AND CONVERSIONS
+
+
+Example 2: If, in example 1, the watch had read 7h14m48s          time at each meridian differs from every other meridian, the
+at the moment the chronometer read 7h24m46s, what would           difference being equal to the difference of longitude
+be the watch error on GMT?                                        expressed in time units. At each zone meridian, including
+                                                                  0°, LMT and ZT are identical.
+Solutions:
+    GMT 7h15m00s                                                  Example 1: At long. 127°37.2'W the LMT is 17h24m18s on
+      WT 7h14m48s                                                 March 21.
+                                                                  Required: (1) GMT and date. (2) ZT and date at the place.
+      WE   (S) 12s
+                                                                  Solutions:
+     A more convenient chronometer time might be select-
+ed, as a whole minute.                                                    LMT 17h24m18s Mar 21
+                                                                             λ  8h18m29s W
+Example 3: A watch is set to zone time approximately. The             (1) GMT   1h42m47s Mar 22
+longitude is about 48°W. The watch is compared with a                      ZD -(+8)
+chronometer which is 19m44s fast on GMT. When the chro-               (2) ZT 17h42m47s Mar 21
+nometer reads 5h22m00s, the watch reads 2h01m53s.
+Required: Watch error on zone time.                                    In navigation the principal use of LMT is in rising, set-
+                                                                  ting, and twilight tables. The problem is usually one of
+Solution:                                                         converting the LMT taken from the table to ZT. At sea, the
+          C 5h22m00s                                              difference between the times is normally not more than
+         CE (F) 19m44s                                            30m, and the conversion is made directly, without finding
+        GMT 5h02m16s                                              GMT as an intermediate step. This is done by applying a
+        ZD - (+3)                                                 correction equal to the difference of longitude (dλ). If the
+                                                                  observer is west of the time meridian, the correction is add-
+          ZT 2h02m16s
+                                                                  ed, and if east of it, the correction is subtracted. If
+         WT 2h01m53s                                              Greenwich time is desired, it is found from ZT.
+         WE     (S) 23s
+                                                                  Example 2: At long. 63°24.4'E the LMT is 0525 on January 2.
+      The possible 12h error is not of significance. When         Required: (1) ZT and date. (2) GMT and date.
+such a watch is used for determining GMT, however, as for
+entering an almanac, the 12-hour ambiguity is important.          Solutions:
+Unless a watch is graduated to 24 hours, its time is desig-               LMT   0525 Jan 2
+nated AM before noon and PM after noon.                                      dλ  - 15
+                                                                      (1) ZT 0510 Jan 2
+Example 4: On January 3 the DR long. is 94°14.7'E. An ob-
+                                                                           ZD +(-4)
+servation of the Sun is made when the watch reads
+                                                                      (2) GMT 0110 Jan 2
+12h16m23s PM. The watch is 22s fast on zone time.
+Required: GMT and date.
+                                                                       Where there is an irregular zone boundary, the longi-
+                                                                  tude may differ by more than 7.5° (30m) from the time
+Solutions:
+                                                                  meridian.
+         WT 12h16m23s PM Jan 3                                         If LMT is to be corrected to daylight saving time, the
+         WE (F)     22s                                           difference in longitude between the local and time meridian
+         ZT 12 16 01s
+               h  m                                               can be used, or the ZT can first be found and then increased
+         ZD +(-6)                                                 by one hour.
+       GMT    6h16m01s Jan 3                                           Conversion of ZT (including GMT) to LMT is the
+                                                                  same as conversion in the opposite direction, except that the
+     Note that between 1200 and 1300 watch designations           sign of difference of longitude is reversed. This problem is
+are PM and between 0000 and 0100 they are AM.                     not normally encountered in navigation.
+
+309. Local Mean Time                                              310. Apparent Time
+
+     Local mean time (LMT), like zone time, uses the                  Apparent time utilizes the apparent (real) sun as its
+mean Sun as the celestial reference point. It differs from        celestial reference, and a meridian as the terrestrial refer-
+zone time in that the local meridian is used as the terrestrial   ence. Local apparent time (LAT) uses the local meridian.
+reference, rather than a zone meridian. Thus, the local mean      The LAT at the 0° meridian is called Greenwich apparent
+

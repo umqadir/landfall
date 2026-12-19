@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Kochab</name>
+  <!-- Q130119 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 327ms [327] -->
+    <oid>390420</oid>
+    <oname>* bet UMi</oname>
+    <otype>V*</otype>
+    <jpos>14:50:42.32 +74:09:19.8</jpos>
+    <jradeg>222.676357498</jradeg>
+    <jdedeg>74.155503937</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.14</errRAmas><errDEmas>0.97</errDEmas>
+    <pm>
+      <v>34.55</v><e>0.17</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>289.3</pa>
+      <pmRA>-32.61</pmRA><epmRA>0.13</epmRA>
+      <pmDE>11.42</pmDE><epmDE>0.11</epmDE>
+    </pm>
+    <plx><v>24.91</v><e>0.12</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>16.96</v><e>0.19</e><q>A</q><r>2005A&amp;A...430..165F</r></Vel>
+    <spType>K4-III</spType><spNum>0.00021C00.0020.0000000000000000</spNum>
+    <alias>2MASS J14504235+7409199</alias>
+    <alias>* 7 UMi</alias>
+    <alias>AG+74 412</alias>
+    <alias>BD+74 595</alias>
+    <alias>* bet UMi</alias>
+    <alias>** BUP 159A</alias>
+    <alias>CCDM J14506+7410A</alias>
+    <alias>CSI+74 595 1</alias>
+    <alias>CSV 101477</alias>
+    <alias>FK5 550</alias>
+    <alias>GC 20029</alias>
+    <alias>GCRV 8646</alias>
+    <alias>GEN# +1.00131873</alias>
+    <alias>GSC 04416-01799</alias>
+    <alias>HD 131873</alias>
+    <alias>[HFE83] 1055</alias>
+    <alias>HIC 72607</alias>
+    <alias>HIP 72607</alias>
+    <alias>HR 5563</alias>
+    <alias>IDS 14510+7434 A</alias>
+    <alias>IRAS 14508+7421</alias>
+    <alias>IRC +70125</alias>
+    <alias>JP11 2549</alias>
+    <alias>[L91b] 244</alias>
+    <alias>N30 3361</alias>
+    <alias>NAME Kochab</alias>
+    <alias>NSV 6846</alias>
+    <alias>PLX 3373</alias>
+    <alias>PLX 3373.00</alias>
+    <alias>PMC 90-93 390</alias>
+    <alias>PPM 8758</alias>
+    <alias>RAFGL 1740</alias>
+    <alias>ROT 2127</alias>
+    <alias>SAO 8102</alias>
+    <alias>SKY# 26960</alias>
+    <alias>SV* ZI 1097</alias>
+    <alias>TD1 17825</alias>
+    <alias>TIC 229540730</alias>
+    <alias>TYC 4416-1799-1</alias>
+    <alias>UBV 12983</alias>
+    <alias>UBV M 20451</alias>
+    <alias>USNO 853</alias>
+    <alias>uvby98 100131873</alias>
+    <alias>WDS J14507+7409A</alias>
+    <alias>WEB 12482</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:38:07z)==== -->

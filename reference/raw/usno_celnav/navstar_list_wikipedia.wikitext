@@ -1,0 +1,783 @@
+{{Short description|none}}
+[[File:DN-SD-03-08769.JPEG|thumb|right|The selected stars for navigation are often used for [[sextant observation]]s.]]
+
+Fifty-seven navigational [[star]]s and additionally the star [[Polaris]] are given a special status in the field of [[celestial navigation]]. Of the approximately six thousand stars visible to the [[naked eye]] under optimal conditions, these selected stars are among the brightest and span thirty-eight [[constellation]]s of the [[celestial sphere]] from the [[declination]] of &minus;70° to +89°. Many of the selected stars were named in [[Ancient history|antiquity]] by the [[Babylonia]]ns, [[Greeks]], [[Roman people|Romans]], [[Arabs]] and [[Polynesians]]<ref>{{Cite web |last=Bryan |first=E. H. |date=2008 |title=Introduction to Hawaiian Astronomy |url=https://starlab.com/wp-content/uploads/2017/04/D.-26.-Polynesian-Astronomy-v616.pdf |url-status=live |access-date=2026-07-24 |website=A Collection of Curricula for the STARLAB® Polynesian Voyaging Cylinder}}</ref>.
+
+The star [[Polaris]], often called either the "Pole Star" or the "North Star", is treated specially due to its proximity to the north [[celestial pole]]. When navigating in the [[Northern Hemisphere]], a simple and quick technique can be used with Polaris to determine the observers [[latitude]] or, for larger maritime vessels can be used to calculate any [[gyrocompass]] error that may exist. The other fifty-seven selected stars have daily positions given in [[nautical almanac]]s, aiding the [[second mate|navigator]] in efficiently performing observations on them. A second group of 115&nbsp;"tabulated stars" can also be used for celestial navigation, but are often less familiar to the navigator and require extra calculations.
+
+Although [[Polaris]] can quickly and simply give a solution for latitude in the northern hemisphere, it can not participate in giving a position fix including longitude - it is for this reason it is excluded from the list of 57 primary navigational stars, each of which can be used to produce (in conjunction with each other, known time in relation to the prime meridian and a set of sight reduction tables) an actual latitudinal and longitudinal positional fix.
+
+For purposes of identification, the positions of navigational stars &mdash; expressed as declination and [[sidereal hour angle]] &mdash; are often rounded to the nearest degree.  In addition to tables, [[star chart]]s provide an aid to the navigator in identifying the navigational stars, showing [[constellation]]s, relative positions, and brightness.
+
+In practical use for sight reductions whilst at sea, tables can further assist a navigator by giving approximate altitudes (angles above the horizon) and azimuths (degrees as read from the compass) from an assumed or estimated position, usually helping to quickly determine the location and then quickly identify a particular navigational star that may be useful for a sight reduction.
+
+==Background==
+[[File:Nautical almanac left-hand page.png|thumb|right|Selected navigation stars (except Polaris) listed on a [[Nautical almanac|U.S. Nautical Almanac]] page for May 1995]]
+Under optimal conditions, approximately six thousand stars are visible to the naked eye of an observer on Earth.{{Sfn|Bowditch|2002|p=249}}  Of these, fifty-eight stars are known in the field of navigational astronomy as "selected stars", including nineteen stars of the [[First-magnitude star|first magnitude]], thirty-eight stars of the second [[Magnitude (astronomy)|magnitude]], and [[Polaris]].{{Sfn|Bowditch|2002|p=249}}  The selection of the stars is made by [[His Majesty's Nautical Almanac Office]] and the [[US Naval Observatory]], in the production of the yearly ''[[Nautical Almanac]]'' which the two organizations have published jointly since 1958.<ref name="USNO almanac history">{{cite web |title=History of the Nautical Almanac |publisher=US Naval Observatory |url=http://www.usno.navy.mil/USNO/astronomical-applications/publications/hist-naut-almanac |access-date=2011-01-23 |archive-date=2018-08-20 |archive-url=https://web.archive.org/web/20180820105824/http://www.usno.navy.mil/USNO/astronomical-applications/publications/hist-naut-almanac |url-status=dead }}</ref> Criteria in the choice of stars includes their distribution across the celestial sphere, brightness, and ease of identification.{{sfn|Wright|Whitney|1992|p=273}} Information for another 115&nbsp;stars, known as "tabulated stars", is also available to the navigator.{{Sfn|Bowditch|2002|p=249}} This list provides information on the name, approximate position in the celestial sphere, and [[apparent magnitude]] of the 58&nbsp;selected stars in tabular form and by star charts.
+
+These stars are typically used in two ways by the navigator. The first is to obtain a [[line of position]] by use of a [[sextant]] observation and the techniques of celestial navigation.{{Sfn|Bowditch|2002|pp=301-303}}  Multiple lines of position can be intersected to obtain a position known as a celestial fix. The second typical use of the navigational stars is to determine gyrocompass error by computing the [[azimuth]] of a star and comparing it to an azimuth measured using the ship's gyrocompass.{{Sfn|Bowditch|2002|pp=271-274}} Numerous other applications also exist.
+
+Navigators typically refer to stars using one of two naming systems for stars: common names and [[Bayer's Name|Bayer's designations]].{{Sfn|Bowditch|2002|p=249}} All of the selected stars have had a common name since 1953, and many were named in antiquity by the Arabs, Greeks, Romans, and Babylonians.{{Sfn|Bowditch|2002|p=249}} Bayer's naming convention has been in use since 1603, and consists of a Greek letter combined with the possessive form of the star's constellation.{{Sfn|Bowditch|2002|p=249}} Both names are shown for each star in the tables and charts below.
+
+Each star's approximate position on the celestial sphere is given using the [[equatorial coordinate system]]. The celestial sphere is an imaginary globe of infinite size with the Earth at its center.{{Sfn|Bowditch|2002|p=234}} Positions on the celestial sphere are often expressed using two coordinates: [[declination]] and sidereal hour angle, which are similar to latitude and [[longitude]] on the surface of the Earth. To define declination, the Earth's [[equator]] is projected out to the celestial sphere to construct the [[celestial equator]], and declination is measured in degrees north or south of this celestial equator.{{Sfn|Bowditch|2002|p=234}} Sidereal hour angle is a measurement between 0° and 360°, indicating how far west a body is from an arbitrarily chosen point on the celestial sphere called the ''[[First Point of Aries]]''.  Note that right ascension, as used by astronomers, is 360° minus the sidereal hour angle.
+
+The final characteristic provided in the tables and star charts is the star's brightness, expressed in terms of apparent magnitude. Magnitude is a logarithmic scale of brightness, designed so that a body of one magnitude is approximately 2.512&nbsp;times brighter than a body of the next magnitude.<ref group="Note" name="mag">The value is actually the fifth root of 100, an [[irrational number]] known as [[Pogson's Ratio]]. See {{cite book |title=Teaching Science |volume=52–53 |date=2006 |publisher=Australian Science Teachers' Association |page=44 |url=https://books.google.com/books?id=ae0kAQAAIAAJ&q=%22Pogson's+Ratio%22+irrational+number
+ |access-date=2010-09-06}}</ref>{{Sfn|Bowditch|2002|p=229}} Thus, a body of magnitude 1 is 2.512<sup>5</sup> (~100) times brighter than a body of magnitude 6.{{Sfn|Bowditch|2002|p=219}} The dimmest stars that can be seen through a 200-inch terrestrial telescope are of the 20th&nbsp;magnitude, and very bright objects like the Sun and a full Moon have magnitudes of &minus;26.7 and &minus;12.6 respectively.{{Sfn|Bowditch|2002|p=219}}{{clear}}
+
+==Table==
+{| class="wikitable" width="50%" style="float:right;"
+! style="text-align: center;"  colspan="2" | Key to the table
+|-
+! style="text-align: center;" | Column title
+! style="text-align: center;" | Description
+|-
+| style ="text-align: center;"| No.
+| The number used to identify stars in navigation publications and star charts.<ref name="Polaris" group="Note">This list uses the assigned numbers from the ''[[Nautical Almanac]]'', which includes only 57 stars. Polaris, which is included in the list given in ''The American Practical Navigator'', is listed here without a number.</ref>
+|-
+|style="text-align: center;" | Common name
+| The name of the star commonly used navigation publications and star charts.
+|-
+|style="text-align: center;" | [[Bayer designation]]
+| Another name of the star which combines a [[Greek alphabet|Greek letter]] with the possessive form of its constellation's [[Latin language|Latin]] name.
+|-
+|style="text-align: center;" | Etymology of<br />common name
+| Etymology of the common name.<ref name="Bowditch248">Bowditch, 2002, p. 248.</ref>
+|-
+|style="text-align: center;" | SHA
+| [[hour angle|Sidereal hour angle (SHA)]], the angular distance west of the [[Equinox (celestial coordinates)|vernal equinox]].
+|-
+|style="text-align: center;" | Dec.
+| [[Declination]], the angular distance north or south of the [[celestial equator]].
+|-
+|style="text-align: center;" | [[Apparent magnitude|App.<br />magnitude]]
+| Apparent magnitude, an indicator of the star's brightness.
+|}
+The table of navigational stars provides several types of information.  In the first column is the identifying index number, followed by the common name, the Bayer designation, and the etymology of the common name.  Then the star's approximate position, suitable for identification purposes, is given in terms of declination and sidereal hour angle, followed by the star's magnitude.  The final column presents citations to the sources of the data,  ''The American Practical Navigator'' and the star's entry at the [[SIMBAD]] database, a project of the [[Centre de données astronomiques de Strasbourg|Strasbourg Astronomical Data Center]] or CDS.
+
+{{sticky header}}
+{| class="wikitable sortable sticky-header" style="width:99%"
+! width="20" scope="col" | No.<ref name="Polaris" group="Note"/>
+! width="30" scope="col" | Common<br />name
+! width="30" scope="col" | [[Bayer designation|Bayer<br />designation]]
+! width="30" class="unsortable" scope="col"  | Etymology of common name
+! width="20" scope="col" | [[hour angle|SHA]]
+! width="20" scope="col" | [[Declination]]
+! width="40" scope="col" | [[Apparent magnitude|App.<br />magnitude]]
+! width="20" class="unsortable" scope="col"  | References
+|- style="display:none;"
+| {{hs|-100}}
+| {{hs|a}}
+| {{hs|a}}
+| {{hs|a}}
+| {{hs|-100}}
+| {{hs|-100}}
+| {{hs|-100}}
+| {{hs|-100}}
+|-
+| 1 {{anchor|1}}
+| [[Alpha Andromedae|Alpheratz]]
+| {{hs|Andromedae α}}α [[Andromeda (constellation)|Andromedae]]
+| the [[Pegasus (constellation)|horse]]'s navel
+| 358
+| {{hs|29}}N 29°
+| style="text-align:center" | 2.06
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Alpheratz">{{cite simbad|title=Alpheratz|access-date=2010-06-21}}</ref>
+|-
+| 2 {{anchor|2}}
+| [[Alpha Phoenicis|Ankaa]]
+| {{hs|Phoenicis α}}α [[Phoenix (constellation)|Phoenicis]]
+| coined name, "phoenix bird" in Arabic
+| 354
+| {{hs|-42}}S 42°
+| style="text-align: center;" | 2.37
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Alpha Phe">{{cite simbad|title=Alpha Phe|access-date=2010-06-21}}</ref>
+|-
+| 3 {{anchor|3}}
+| [[Alpha Cassiopeiae|Schedar]]
+| {{hs|Cassiopeiae α}}α [[Cassiopeia (constellation)|Cassiopeiae]]
+| the breast (of [[Cassiopeia (constellation)|Cassiopeia]])
+| 350
+| {{hs|56}}N 56°
+| style="text-align: center;" | 2.25
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Schedar">{{cite simbad|title=Schedar|access-date=2010-06-21}}</ref>
+|-
+| 4 {{anchor|4}}
+| [[Beta Ceti|Diphda]]
+| {{hs|Ceti β}}β [[Cetus (constellation)|Ceti]]
+| the second frog ([[Fomalhaut]] was once the first)
+| 349
+| {{hs|-18}}S 18°
+| style="text-align:center" | 2.04
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Beta Ceti">{{cite simbad|title=Beta Ceti|access-date=2010-06-21}}</ref>
+|-
+| 5 {{anchor|5}}
+| [[Achernar]]
+| {{hs|Eridani α}}α [[Eridanus|Eridani]]
+| end of the river ([[Eridanus]])
+| 336
+| {{hs|-57}}S 57°
+| style="text-align: center;" | 0.50
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Achernar">{{cite simbad|title=Achernar|access-date=2010-06-21}}</ref>
+|-
+| 6 {{anchor|6}}
+| [[Alpha Arietis|Hamal]]
+| {{hs|Arietis α}}α [[Aries (constellation)|Arietis]]
+| full-grown [[Aries (constellation)|lamb]]
+| 328
+| {{hs|23}}N 23°
+| style="text-align:center" | 2.00
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Hamal">{{cite simbad|title=Hamal|access-date=2010-06-21}}</ref>
+|-
+| 7 {{anchor|7}}
+| [[Theta Eridani|Acamar]]
+| {{hs|Eridani θ}}θ [[Eridanus|Eridani]]
+| another form of Achernar
+| 316
+| {{hs|-40}}S 40°
+| style="text-align: center;" | 3.2
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Acamar">{{cite simbad|title=Acamar|access-date=2010-06-21}}</ref>
+|-
+| 8 {{anchor|8}}
+| [[Alpha Ceti|Menkar]]
+| {{hs|Ceti α }}α [[Cetus (constellation)|Ceti]]
+| nose (of the [[Cetus (constellation)|whale]])
+| 315
+| {{hs|4}}N 04°
+| style="text-align:center" | 2.5
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Menkar ">{{cite simbad|title=Menkar |access-date=2010-06-21}}</ref>
+|-
+| 9 {{anchor|9}}
+| [[Alpha Persei|Mirfak]]
+| {{hs|Persei α }}α [[Perseus (constellation)|Persei]]
+| elbow of the [[Pleiades]]
+| 309
+| {{hs|50}}N 50°
+| style="text-align: center;" | 1.82
+|style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Mirfak">{{cite simbad|title=Mirfak|access-date=2010-06-21}}</ref>
+|-
+| 10 {{anchor|10}}
+| [[Aldebaran]]
+| {{hs|Tauri α}}α [[Taurus (constellation)|Tauri]]
+| follower (of the [[Pleiades]])
+| 291
+| {{hs|16}}N 16°
+| style="text-align:center" | 0.85 <small>var</small><ref group="Note" name="var"/>
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Aldebaran">{{cite simbad|title=Aldebaran|access-date=2010-06-21}}</ref>
+|-
+| 11 {{anchor|11}}
+| [[Rigel]]
+| {{hs|Orionis β }}β [[Orion (constellation)|Orionis]]
+| foot (left foot of [[Orion (constellation)|Orion]])
+| 282
+| {{hs|-8}}S 08°
+| style="text-align:center" | 0.12
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Rigel">{{cite simbad|title=Rigel|access-date=2010-06-21}}</ref>
+|-
+| 12 {{anchor|12}}
+| [[Capella (star)|Capella]]
+| {{hs|Aurigae α }}α [[Auriga (constellation)|Aurigae]]
+| little she-goat
+| 281
+| {{hs|46}}N 46°
+| style="text-align: center;" | 0.71
+|style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Capella">{{cite simbad|title=Capella|access-date=2010-06-21}}</ref>
+|-
+| 13 {{anchor|13}}
+| [[Gamma Orionis|Bellatrix]]
+| {{hs|Orionis γ}}γ [[Orion (constellation)|Orionis]]
+| female warrior
+| 279
+| {{hs|6}}N 06°
+| style="text-align:center" | 1.64
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Bellatrix">{{cite simbad|title=Bellatrix|access-date=2010-06-21}}</ref>
+|-
+| 14 {{anchor|14}}
+| [[Beta Tauri|Elnath]]
+| {{hs|Tauri β}}β [[Taurus (constellation)|Tauri]]
+| one butting with the horns
+| 279
+| {{hs|29}}N 29°
+| style="text-align:center" | 1.68
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-bet Tau">{{cite simbad|title=bet Tau|access-date=2010-06-21}}</ref>
+|-
+| 15 {{anchor|15}}
+| [[Epsilon Orionis|Alnilam]]
+| {{hs|Orionis ε}}ε [[Orion (constellation)|Orionis]]
+| string of pearls
+| 276
+| {{hs|-1}}S 01°
+| style="text-align:center" | 1.70
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Alnilam">{{cite simbad|title=Alnilam|access-date=2010-06-21}}</ref>
+|-
+| 16 {{anchor|16}}
+| [[Betelgeuse]]
+| {{hs|Orionis α}}α [[Orion (constellation)|Orionis]]
+| the hand of ''al-Jauzā'' (i.e. [[Orion (constellation)|Orion]])
+| 271
+| {{hs|7}}N 07°
+| style="text-align:center" | 0.58 <small>var</small><ref group="Note" name="var"/>
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Betelgeuse">{{cite simbad|title=Betelgeuse|access-date=2010-06-21}}</ref>
+|-
+| 17 {{anchor|17}}
+| [[Canopus]]
+| {{hs|Carinae α}}α [[Carina (constellation)|Carinae]]
+| [[Canopus, Egypt|city of ancient Egypt]]
+| 264
+| {{hs|-53}}S 53°
+| style="text-align: center;" | &minus;0.72
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Canopus">{{cite simbad|title=Canopus|access-date=2010-06-21}}</ref>
+|-
+| 18 {{anchor|18}}
+| [[Sirius]]
+| {{hs|Canis Majoris α}}α [[Canis Major]]is
+| the scorching one (popularly, the dog star)
+| 259
+| {{hs|-17}}S 17°
+| style="text-align:center" | &minus;1.47
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Sirius">{{cite simbad|title=Sirius|access-date=2010-06-21}}</ref>
+|-
+| 19 {{anchor|19}}
+| [[Epsilon Canis Majoris|Adhara]]
+| {{hs|Canis Majoris ε}}ε [[Canis Major]]is
+| the virgin(s)
+| 256
+| {{hs|-29}}S 29°
+| style="text-align:center" | 1.51
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-eps CMa">{{cite simbad|title=eps CMa|access-date=2010-06-21}}</ref>
+|-
+| 20 {{anchor|20}}
+| [[Procyon]]
+| {{hs|Canis Minoris α}}α [[Canis Minor]]is
+| before the dog (rising before the dog star, [[Sirius]])
+| 245
+| {{hs|5}}N 05°
+| style="text-align:center" | 0.34
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Procyon">{{cite simbad|title=Procyon|access-date=2010-06-21}}</ref>
+|-
+| 21 {{anchor|21}}
+| [[Pollux (star)|Pollux]]
+| {{hs|Geminorum β }}β [[Gemini (constellation)|Geminorum]]
+| [[Zeus]]' other twin son ([[Castor (star)|Castor]], α Gem, is the first twin)
+| 244
+| {{hs|28}}N 28°
+| style="text-align:center" | 1.15
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Pollux">{{cite simbad|title=Pollux|access-date=2010-06-21}}</ref>
+|-
+| 22 {{anchor|22}}
+| [[Epsilon Carinae|Avior]]
+| {{hs|Carinae ε}}ε<sub>1</sub> [[Carina (constellation)|Carinae]]
+| coined name
+| 234
+| {{hs|-59}}S 59°
+| style="text-align: center;" | 2.4
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Eps Car">{{cite simbad|title=Eps Car|access-date=2010-06-21}}</ref>
+|-
+| 23 {{anchor|23}}
+| [[Lambda Velorum|Suhail]]
+| {{hs|Velorum λ}}λ [[Vela (constellation)|Velorum]]
+| shortened form of Al Suhail, one Arabic name for Canopus
+| 223
+| {{hs|-43}}S 43°
+| style="text-align: center;" | 2.23
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-lam Vel">{{cite simbad|title=lam Vel|access-date=2010-06-21}}</ref>
+|-
+| 24 {{anchor|24}}
+| [[Beta Carinae|Miaplacidus]]
+| {{hs|Carinae β}}β [[Carina (constellation)|Carinae]]
+| quiet or still waters
+| 222
+| {{hs|-70}}S 70°
+| style="text-align: center;" | 1.70
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Beta Car">{{cite simbad|title=Beta Car|access-date=2010-06-21}}</ref>
+|-
+| 25 {{anchor|25}}
+| [[Alphard]]
+| {{hs|Hydrae α }}α [[Hydra (constellation)|Hydrae]]
+| solitary star of the [[Hydra (constellation)|serpent]]
+| 218
+| {{hs|-9}}S 09°
+| style="text-align:center" | 2.00
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Alphard">{{cite simbad|title=Alphard|access-date=2010-06-21}}</ref>
+|-
+| 26 {{anchor|26}}
+| [[Regulus]]
+| {{hs|Leonis α }}α [[Leo (constellation)|Leonis]]
+| the prince
+| 208
+| {{hs|12}}N 12°
+| style="text-align:center" | 1.35
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Regulus">{{cite simbad|title=Regulus|access-date=2010-06-21}}</ref>
+|-
+| 27 {{anchor|27}}
+| [[Alpha Ursae Majoris|Dubhe]]
+| {{hs|Ursae Majoris α}}α<sub>1</sub> [[Ursa Major|Ursae Majoris]]
+| the [[Ursa Major|bear]]'s back
+| 194
+| {{hs|62}}N 62°
+| style="text-align: center;" | 1.87
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Dubhe">{{cite simbad|title=Dubhe|access-date=2010-06-21}}</ref>
+|-
+| 28 {{anchor|28}}
+| [[Beta Leonis|Denebola]]
+| {{hs|Leonis β }}β [[Leo (constellation)|Leonis]]
+| tail of the [[Leo (constellation)|lion]]
+| 183
+| {{hs|15}}N 15°
+| style="text-align:center" | 2.14
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Denebola">{{cite simbad|title=Denebola|access-date=2010-06-21}}</ref>
+|-
+| 29 {{anchor|29}}
+| [[Gamma Corvi|Gienah]]
+| {{hs|Corvi γ }}γ [[Corvus (constellation)|Corvi]]
+| right wing of the [[Corvus (constellation)|raven]]
+| 176
+| {{hs|-17}}S 17°
+| style="text-align:center" | 2.80
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Gienah Corvi">{{cite simbad|title=Gienah|access-date=2010-06-21}}</ref>
+|-
+| 30 {{anchor|30}}
+| [[Acrux]]
+| {{hs|Crucis α}}α<sub>1</sub> [[Crux|Crucis]]
+| coined from Bayer name
+| 174
+| {{hs|-63}}S 63°
+| style="text-align: center;" | 1.40
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Acrux">{{cite simbad|title=Acrux|access-date=2010-06-21}}</ref>
+|-
+| 31 {{anchor|31}}
+| [[Gacrux]]
+| {{hs|Crucis γ}}γ [[Crux|Crucis]]
+| coined from Bayer name
+| 172
+| {{hs|-57}}S 57°
+| style="text-align: center;" | 1.63
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Gacrux">{{cite simbad|title=Gacrux|access-date=2010-06-21}}</ref>
+|-
+| 32 {{anchor|32}}
+| [[Epsilon Ursae Majoris|Alioth]]
+| {{hs|Ursae Majoris ε }}ε [[Ursa Major|Ursae Majoris]]
+| another form of Capella
+| 167
+| {{hs|56}}N 56°
+| style="text-align: center;" | 1.76
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Alioth">{{cite simbad|title=Alioth|access-date=2010-06-21}}</ref>
+|-
+| 33 {{anchor|33}}
+| [[Spica]]
+| {{hs|Virginis α }}α [[Virgo (constellation)|Virginis]]
+| the ear of corn
+| 159
+| {{hs|-11}}S 11°
+| style="text-align:center" | 1.04
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Spica">{{cite simbad|title=Spica|access-date=2010-06-21}}</ref>
+|-
+| 34 {{anchor|34}}
+| [[Eta Ursae Majoris|Alkaid]]
+| {{hs|Ursae Majoris η }}η [[Ursa Major|Ursae Majoris]]
+| leader of the daughters of the bier
+| 153
+| {{hs|49}}N 49°
+| style="text-align: center;" | 1.85
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Alkaid">{{cite simbad|title=Alkaid|access-date=2010-06-21}}</ref>
+|-
+| 35 {{anchor|35}}
+| [[Beta Centauri|Hadar]]
+| {{hs|Centauri β }}β [[Centaurus|Centauri]]
+| leg of the [[Centaurus|centaur]]
+| 149
+| {{hs|-60}}S 60°
+| style="text-align: center;" | 0.60
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Agena">{{cite simbad|title=Agena|access-date=2010-06-21}}</ref>
+|-
+| 36 {{anchor|36}}
+| [[Theta Centauri|Menkent]]
+| {{hs|Centauri θ }}θ [[Centaurus|Centauri]]
+| shoulder of the [[Centaurus|centaur]]
+| 149
+| {{hs|-36}}S 36°
+| style="text-align: center;" | 2.06
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Menkent">{{cite simbad|title=Menkent|access-date=2010-06-21}}</ref>
+|-
+| 37 {{anchor|37}}
+| [[Arcturus]]
+| {{hs|Boötis α}}α [[Boötes|Boötis]]
+| the bear's guard
+| 146
+| {{hs|19}}N 19°
+| style="text-align:center" | &minus;0.04 <small>var</small><ref group="Note" name="var"/>
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Arcturus">{{cite simbad|title=Arcturus|access-date=2010-06-21}}</ref>
+|-
+| 38 {{anchor|38}}
+| [[Alpha Centauri A|Rigil Kentaurus]]
+| {{hs|Centauri α}}α<sub>1</sub> [[Centaurus|Centauri]]
+| foot of the [[Centaurus|centaur]]
+| 140
+| {{hs|-61}}S 61°
+| style="text-align: center;" | &minus;0.01
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Alpha Centauri">{{cite simbad|title=Alpha Centauri|access-date=2010-06-21}}</ref>
+|-
+| 39 {{anchor|39}}
+| [[Alpha Librae|Zubenelgenubi]]
+| {{hs|Librae α }}α [[Libra (constellation)|Librae]]
+| southern claw (of the [[Scorpius|scorpion]])
+| 138
+| {{hs|-16}}S 16°
+| style="text-align:center" | 3.28
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Alpha Librae">{{cite simbad|title=Alpha Librae|access-date=2010-06-21}}</ref>
+|-
+| 40 {{anchor|40}}
+| [[Beta Ursae Minoris|Kochab]]
+| {{hs|Ursae Minoris β }}β [[Ursa Minor|Ursae Minoris]]
+| shortened form of "north star" (named when it was that,<ref group="Note">For more information, see the article [[Precession of the equinoxes#Changing pole stars|changing pole stars]].</ref> ca. 1500 BC – AD 300).
+| 137
+| {{hs|74}}N 74°
+| style="text-align: center;" | 2.08
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Kochab">{{cite simbad|title=Kochab|access-date=2010-06-21}}</ref>
+|-
+| 41 {{anchor|41}}
+| [[Alpha Coronae Borealis|Alphecca]]
+| {{hs|Coronae Borealis α }}α [[Coronae Borealis]]
+| feeble one (in the [[Corona Borealis|crown]])
+| 127
+| {{hs|27}}N 27°
+| style="text-align:center" | 2.24
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Alphecca">{{cite simbad|title=Alphecca|access-date=2010-06-21}}</ref>
+|-
+| 42 {{anchor|42}}
+| [[Antares]]
+| {{hs| Scorpii α}}α [[Scorpius|Scorpii]]
+| rival of [[Mars]] (in color)
+| 113
+| {{hs|-26}}S 26°
+| style="text-align:center" | 1.09
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Antares">{{cite simbad|title=Antares|access-date=2010-06-21}}</ref>
+|-
+| 43 {{anchor|43}}
+| [[Alpha Trianguli Australis|Atria]]
+| {{hs|Trianguli Australis α}}α [[Triangulum Australe|Trianguli Australis]]
+| coined from Bayer name
+| 108
+| {{hs|-69}}S 69°
+| style="text-align: center;" | 1.92
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Atria">{{cite simbad|title=Atria|access-date=2010-06-21}}</ref>
+|-
+| 44 {{anchor|44}}
+| [[Eta Ophiuchi|Sabik]]
+| {{hs|Ophiuchi η }}η [[Ophiuchus|Ophiuchi]]
+| second winner or conqueror
+| 103
+| {{hs|-16}}S 16°
+| style="text-align:center" | 2.43
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Sabik">{{cite simbad|title=Sabik|access-date=2010-06-21}}</ref>
+|-
+| 45 {{anchor|45}}
+| [[Lambda Scorpii|Shaula]]
+| {{hs|Scorpii λ }}λ [[Scorpius|Scorpii]]
+| cocked-up part of the [[Scorpius|scorpion]]'s tail
+| 097
+| {{hs|-37}}S 37°
+| style="text-align: center;" | 1.62
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Shaula">{{cite simbad|title=Shaula|access-date=2010-06-21}}</ref>
+|-
+| 46 {{anchor|46}}
+| [[Alpha Ophiuchi|Rasalhague]]
+| {{hs|Ophiuchi α }}α [[Ophiuchus|Ophiuchi]]
+| head of the [[Ophiuchus|serpent charmer]]
+| 096
+| {{hs|13}}N 13°
+| style="text-align:center" | 2.10
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Rasalhague">{{cite simbad|title=Rasalhague|access-date=2010-06-21}}</ref>
+|-
+| 47 {{anchor|47}}
+| [[Gamma Draconis|Eltanin]]
+| {{hs|Draconis γ }}γ [[Draco (constellation)|Draconis]]
+| head of the [[Draco (constellation)|dragon]]
+| 091
+| {{hs|51}} N 51°
+| style="text-align: center;" | 2.23
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-gam Dra">{{cite simbad|title=gam Dra|access-date=2010-06-21}}</ref>
+|-
+| 48 {{anchor|48}}
+| [[Epsilon Sagittarii|Kaus Australis]]
+| {{hs|Sagittarii ε }}ε [[Sagittarius (constellation)|Sagittarii]]
+| southern part of the bow (of [[Sagittarius (constellation)|Sagittarius]])
+| 084
+| {{hs|-34}}S 34°
+| style="text-align: center;" | 1.80
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Kaus Australis">{{cite simbad|title=Kaus Australis|access-date=2010-06-21}}</ref>
+|-
+| 49 {{anchor|49}}
+| [[Vega]]
+| {{hs|Lyrae α }}α [[Lyra]]e
+| the falling eagle or vulture
+| 081
+| {{hs|39}}N 39°
+| style="text-align: center;" | 0.03
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Vega">{{cite simbad|title=Vega|access-date=2010-06-21}}</ref>
+|-
+| 50 {{anchor|50}}
+| [[Sigma Sagittarii|Nunki]]
+| {{hs|Sagittarii σ }}σ [[Sagittarius (constellation)|Sagittarii]]
+| constellation of the holy city ([[Eridu]])
+| 076
+| {{hs|-26}}S 26°
+| style="text-align:center" | 2.06
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Nunki">{{cite simbad|title=Nunki|access-date=2010-06-21}}</ref>
+|-
+| 51 {{anchor|51}}
+| [[Altair]]
+| {{hs|Aquilae α }}α [[Aquila (constellation)|Aquilae]]
+| flying eagle or vulture
+| 063
+| {{hs|9}}N 09°
+| style="text-align:center" | 0.77
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Altair">{{cite simbad|title=Altair|access-date=2010-06-21}}</ref>
+|-
+| 52 {{anchor|52}}
+| [[Alpha Pavonis|Peacock]]
+| {{hs|Pavonis α }}α [[Pavo (constellation)|Pavonis]]
+| Coined from the English name of the constellation
+| 054
+| {{hs|-57}}S 57°
+| style="text-align: center;" | 1.91
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Peacock">{{cite simbad|title=Peacock|access-date=2010-06-21}}</ref>
+|-
+| 53 {{anchor|53}}
+| [[Deneb]]
+| {{hs|Cygni α}}α [[Cygnus (constellation)|Cygni]]
+| tail of the [[Cygnus (constellation)|hen]]
+| 050
+| {{hs|45}}N 45°
+| style="text-align: center;" | 1.25
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Deneb">{{cite simbad|title=Deneb|access-date=2010-06-21}}</ref>
+|-
+| 54 {{anchor|54}}
+| [[Epsilon Pegasi|Enif]]
+| {{hs|Pegasi ε}}ε [[Pegasus (constellation)|Pegasi]]
+| nose of the [[Pegasus (constellation)|horse]]
+| 034
+| {{hs|10}}N 10°
+| style="text-align:center" | 2.40
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Enif">{{cite simbad|title=Enif|access-date=2010-06-21}}</ref>
+|-
+| 55 {{anchor|55}}
+| [[Alpha Gruis|Al Na'ir]]
+| {{hs|Gruis α}}α [[Grus (constellation)|Gruis]]
+| bright one (of the [[Piscis Austrinus|southern fish]]'s tail)
+| 028
+| {{hs|-47}}S 47°
+| style="text-align: center;" | 1.74
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Alpha Gruis">{{cite simbad|title=Alpha Gruis|access-date=2010-06-21}}</ref>
+|-
+| 56 {{anchor|56}}
+| [[Fomalhaut]]
+| {{hs|Piscis Austrini α }}α [[Piscis Austrinus|Piscis Austrini]]
+| mouth of the [[Piscis Austrinus|southern fish]]
+| 016
+| {{hs|-30}}S 30°
+| style="text-align: center;" | 1.16
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Fomalhaut">{{cite simbad|title=Fomalhaut|access-date=2010-06-21}}</ref>
+|-
+| 57 {{anchor|57}}
+| [[Alpha Pegasi|Markab]]
+| {{hs|Pegasi α }}α [[Pegasus (constellation)|Pegasi]]
+| saddle (of [[Pegasus (constellation)|Pegasus]])
+| 014
+| {{hs|15}}N 15°
+| style="text-align:center" | 2.49
+| style="text-align:center" | <ref name="Bowditch248"/><ref name="simbad-Markab">{{cite simbad|title=Markab|access-date=2010-06-21}}</ref>
+|-
+| {{hs|99}}*  {{anchor|58}}<ref name="Polaris" group="Note"/>{{anchor|polaris}}
+| [[Polaris]]<ref name="Bowditch248"/>
+| {{hs|Ursae Minoris α}}α [[Ursa Minor|Ursae Minoris]]
+| the [[Polaris#Role as pole star|pole (star)]]
+| 319
+| {{hs|89}}N 89°
+| style="text-align: center;" | 2.01 <small>var</small><ref group="Note" name="var">The suffix var after the numeric value denotes a [[variable star]] whose magnitude changes over time.</ref>
+| style="text-align: center;" | <ref name="Bowditch248"/><ref name="simbad-Polaris">{{cite simbad|title=Polaris|access-date=2010-06-21}}</ref>
+|}
+
+==Star charts==
+{| class="wikitable" width="50%" style="float:right;"
+! style="text-align: center;"  colspan="2" | Key to the Star charts
+|-
+! style="text-align: center;" | Item
+! style="text-align: center;" | Description
+|-
+|style="text-align: center;" | UPPERCASE TEXT
+|Constellation names are indicated in uppercase text.
+|-
+|[[File:Nav-icon-sel-mag-1.5.svg|32px|center|alt=star of magnitude 1.5 and brighter]]
+|Selected star of magnitude 1.5 and brighter.  Labeled with common name, star number, and Greek letter to indicate Bayer designation.
+|-
+|[[File:Nav-icon-sel-mag-1.6.svg|32px|center|alt=star of magnitude 1.6 and fainter]]
+|Selected star of magnitude 1.6 and fainter.  Labeled with common name, star number, and Greek letter to indicate Bayer designation.
+|-
+|[[File:Nav-icon-tab-mag-2.5.svg|32px|center|alt=star of magnitude 2.5 and brighter]]
+|Tabulated star of magnitude 2.5 and brighter.  Labeled with Greek letter to indicate Bayer designation.
+|-
+|[[File:Nav-icon-tab-mag-2.6.svg|32px|center|alt=star of magnitude 2.6 and fainter]]
+|Tabulated star of magnitude 2.6 and fainter.  Labeled with Greek letter to indicate Bayer designation.
+|-
+|[[File:Nav-icon-untab.svg|32px|center|alt=untabulated star]]
+|Untabulated star.  Not labeled.
+|-
+|style="text-align: center;" |Dotted line
+|Constellation outline.
+|}
+Navigators often use [[star chart]]s to identify a star by its position relative to other stars.  References like the ''Nautical Almanac'' and ''The American Practical Navigator'' provide four star charts, covering different portions of the celestial sphere.  Two of these charts are [[azimuthal equidistant projection]]s of the north and south poles.  The other two cover the equatorial region of the celestial sphere, from the declination of 30° south to 30° north. The two equatorial charts are [[mercator projection]]s, one for the eastern hemisphere of the celestial sphere and one for the western hemisphere.  Note that unlike familiar maps, east is shown to the left and west is shown to the right.  With this orientation, the navigator can hold the star chart overhead, and the arrangement of the stars on the chart will resemble the stars in the sky.{{Sfn|Bowditch|2002|p=249}}
+
+In the star charts, constellations are labelled with capital letters and indicated by dotted lines collecting their stars.  The 58 selected stars for navigation are shown in blue and labelled with their common name, star number, and a Greek letter to indicate their Bayer designation.  The additional 115 tabulated stars that can also be used for navigation are shown in red and labelled with a Greek letter to indicate their Bayer designation.  Some additional stars not suitable for navigation are also included on the charts to indicate constellations, they are presented as unlabelled small red dots.
+
+===Equatorial stars===
+<!-- The 29 equatorial stars are those with a declination between 30° south and 30° north.  They are listed in order of decreasing sidereal hour angle, or from the [[Equinox (celestial coordinates)|vernal equinox]]{{dn|date=July 2025}} eastward across the sky. -->
+; '''Equatorial stars of the eastern hemisphere'''
+The equatorial region of the celestial sphere's eastern hemisphere includes 17 navigational stars from Alpheratz in the constellation Andromeda to Denebola in Leo.  It also includes stars from the constellations Cetus, Aries, Taurus, Orion, Canis Major and Minor, Gemini, and Hydra.  Of particular note among these stars are "the dog star" Sirius, the brightest star in the sky, and four stars of the easily identified constellation Orion.{{clear}} <!-- fix for very-wide screens -->
+
+<imagemap>
+Image:Bowditch-equatorial-stars-180-360.svg|center|600px|alt=Equatorial stars with SHA from 180 to 360|
+
+rect 767 236 803 264 [[#4|Diphda (#4) SHA 349 Dec. S 18]]
+rect 672 37 708 71 [[#6|Hamal (#6) SHA 328 Dec. N 23]]
+rect 616 134 657 178 [[#8|Menkar (#8) SHA 315 Dec. N 04]]
+rect 513 72 544 106 [[#10|Aldebaran (#10) SHA 291 Dec. N 16]]
+rect 474 192 508 225 [[#11|Rigel (#11) SHA 282 Dec. S 08]]
+rect 466 124 491 154 [[#13|Bellatrix (#13) SHA 279 Dec. N 06]]
+rect 460 18 486 45 [[#14|Elnath (#14) SHA 279 Dec. N 29]]
+rect 454 162 472 184 [[#15|Alnilam (#15) SHA 276 Dec. S 01]]
+rect 416 108 461 159 [[#16|Betelgeuse (#16) SHA 271 Dec. N 07]]
+rect 375 228 407 266 [[#18|Sirius (#18) SHA 259 Dec. S 17]]
+rect 363 293 397 320 [[#19|Adhara (#19) SHA 256 Dec. S 29]]
+rect 313 130 352 165 [[#20|Procyon (#20) SHA 245 Dec. N 05]]
+rect 304 21 347 54 [[#21|Pollux (#21) SHA 244 Dec. N 28]]
+rect 199 195 232 232 [[#25|Alphard (#25) SHA 218 Dec. S 09]]
+rect 803 13 840 46 [[#1|Alpheratz (#1) SHA 358 Dec. N 29]]
+rect 154 95 192 135 [[#26|Regulus (#26) SHA 208 Dec. N 12]]
+rect 46 81 77 121 [[#28|Denebola (#28) SHA 183 Dec. N 15]]
+
+desc top-right
+</imagemap>
+{{clear}} <!-- fix for very-wide screens -->
+; '''Equatorial stars of the western hemisphere'''
+The equatorial region of the celestial sphere's western hemisphere includes 12 navigational stars from Gienah in the constellation Corvus to Markab in Pegasus.  It also includes stars from the constellations Virgo, Bootes, Libra, Corona Borealis, Scorpius, Ophiuchus, Sagittarius, and Aquila.  The [[variable star]] Arcturus is the brightest star in this group.{{clear}} <!-- fix for very-wide screens -->
+
+<imagemap>
+Image:Bowditch-equatorial-stars-0-180.svg|center|600px|alt=Equatorial stars with SHA from 0 to 180|
+
+rect 812 240 829 265 [[#29|Geinah (#29) SHA 165 Dec. S 19]]
+rect 731 206 760 236 [[#33|Spica (#33) SHA 159 Dec. S 11]]
+rect 673 63 707 105 [[#37|Arcturus (#37) SHA 146 Dec. N 19]]
+rect 634 228 665 262 [[#39|Zubenelgenubi (#39) SHA 138 Dec. S 16]]
+rect 587 27 627 62 [[#41|Alphecca (#41) SHA 127 Dec. N 27]]
+rect 525 279 558 309 [[#42|Antares (#42) SHA 113 Dec. S 26]]
+rect 477 228 513 259 [[#44|Sabik (#44) SHA 103 Dec. S 16]]
+rect 456 92 489 124 [[#46|Rasalhague (#46) SHA 096 Dec. N 13]]
+rect 364 277 400 309 [[#50|Nunki (#50) SHA 076 Dec. S 26]]
+rect 306 106 335 149 [[#51|Altair (#51) SHA 063 Dec. N 19]]
+rect 186 111 229 147 [[#54|Enif (#54) SHA 034 Dec. N 10]]
+rect 103 293 139 325 [[#56|Fomalhaut (#56) SHA 016 Dec. S 30]]
+rect 99 80 132 117 [[#57|Markab (#57) SHA 014 Dec. N 15]]
+
+desc top-right
+</imagemap>
+<!--Chart of the equatorial stars.  Declination is shown on the vertical axis and sidereal hour angle on the horizontal axis.{{Sfn|Bowditch|2002|pp=250-251}} -->
+
+===Northern stars===
+<imagemap>
+Image:Navigational-stars-above-30-degrees-north.svg|right|400px|alt=Northern navigational stars|
+
+rect 93 183 121 212 [[#3|Schedar (#3) SHA 350 Dec. N 56]]
+rect 119 104 150 135 [[#9|Mirfac (#9) SHA 309 Dec. N 50]]
+rect 172 63 211 103 [[#12|Capella (#12) SHA 281 Dec. N 46]]
+rect 282 177 315 220 [[#27|Dubhe (#27) SHA 194 Dec. N 62]]
+rect 306 230 337 259 [[#32|Alioth (#32) SHA 167 Dec. N 56]]
+rect 315 267 345 297 [[#34|Alkaid (#34) SHA 153 Dec. N 49]]
+rect 240 243 269 267 [[#40|Kochab (#40) SHA 137 Dec. N 74]]
+rect 202 332 233 364 [[#47|Eltanin (#47) SHA 091 Dec. N 51]]
+rect 179 366 203 398 [[#49|Vega (#49) SHA 081 Dec. N 39]]
+rect 110 314 136 349 [[#53|Deneb (#53) SHA 050 Dec. N 45]]
+rect 198 199 230 235 [[#polaris|Polaris SHA 319 Dec. N 89]]
+
+desc top-right
+</imagemap>
+The 11 northern stars are those with a declination between 30° north and 90° north.  They are listed in order of decreasing sidereal hour angle, or from the [[Equinox (celestial coordinates)|vernal equinox]] westward across the sky.  Starting with Schedar in the constellation Cassiopeia, the list includes stars from the constellations Auriga, the Great and Little Bears, Draco, Lyra, and Cygnus.  The two brightest northern stars are Vega and Capella.
+
+In the star chart to the right, declination is shown by the radial coordinate, starting at 90° north in the center and decreasing to 30° north at the outer edge.  Sidereal hour angle is shown as the angular coordinate, starting at 0° at the left of the chart, and increasing counter-clockwise.{{clear}}
+
+===Southern stars===
+<imagemap>
+Image:Navigational-stars-below-30-degrees-south.svg|right|400px|alt=Southern navigational stars|
+
+rect 351 191 379 218 [[#2|Ankaa (#2) SHA 354 Dec. S 42]]
+rect 297 158 322 192 [[#5|Achernar (#5) SHA 336 Dec. S 57]]
+rect 311 94 341 121 [[#7|Acamar (#7) SHA 316 Dec. S 40]]
+rect 191 85 223 119 [[#17|Canopus (#17) SHA 264 Dec. S 53]]
+rect 146 129 171 156 [[#22|Avior (#22) SHA 234 Dec. S 59]]
+rect 92 105 123 135 [[#23|Suhail (#23) SHA 223 Dec. S 43]]
+rect 155 166 189 193 [[#24|Miaplacidus (#24) SHA 222 Dec. S 70]]
+rect 123 222 145 251 [[#30|Acrux (#30) SHA 174 Dec. S 63]]
+rect 102 227 120 247 [[#31|Gacrux (#31) SHA 172 Dec. S 57]]
+rect 122 262 146 280 [[#35|Hadar (#35) SHA 149 Dec. S 60]]
+rect 60 302 83 330 [[#36|Menkent (#36) SHA 149 Dec. S 60]]
+rect 135 278 158 299 [[#38|Rigel Kentaurus (#38) SHA 140 Dec. S 61]]
+rect 183 272 206 304 [[#43|Atria (#43) SHA 108 Dec. S 69]]
+rect 194 381 215 405 [[#45|Shaula (#45) SHA 097 Dec. S 34]]
+rect 224 394 249 416 [[#48|Kaus Australis (#48) SHA 084 Dec. S 34]]
+rect 268 299 292 321 [[#52|Peacock (#52) SHA 054 Dec. S 57]]
+rect 322 278 347 304 [[#55|Al Na'ir (#55) SHA 028 Dec S 47]]
+rect 385 262 414 286 [[#56|Fomalhaut (#56) SHA 016 Dec. S 30]]
+
+desc top-right
+</imagemap>
+The 18 southern stars are those with a declination between 30° south and 90° south.  They are listed in order of decreasing sidereal hour angle, or from the [[Equinox (celestial coordinates)|vernal equinox]] westward across the sky.  Starting with Ankaa in the constellation Phoenix, the list includes stars from the constellations Eridanus, Carina, Crux, Centaurus, Triangulum Australe, Scorpius, Sagittarius, Pavo, and Grus.  Canopus, Rigil Kentaurus, Achernar, and Hadar are the brightest stars in the southern sky.
+
+In the star chart to the right, declination is shown by the radial coordinate, starting at 90° south in the center and decreasing to 30° south at the outer edge.  Sidereal hour angle is shown as the angular coordinate, starting at 0° at the right of the chart, and increasing clockwise.{{clear}}
+
+=== Planisphere ===
+The ''Star Finder 2102-D'' ([[P. V. H. Weems|Weems]] & [[Plath GmbH|Plath]], Inc., [[NATO Stock Number|NSN]]: 6605-00-129-6526) is a tool for celestial navigators in a form of standard pocket [[planisphere]] (its double-sided 8½[[Inch|"]]-disk star chart includes all the 57 navigation stars<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=YnPvJVb43JY |title=Star ID with the 2102-D Star Finder |date=2024-04-17 |last=David Burch |access-date= |via=YouTube}}</ref>) with a set of 9 identifier transparent overlays per each 5°-latitude and one meridians overlay, based on the original ''Rude Star Finder'' ''and Identifier'' (patented by Gilbert T. Rude in 1920)<ref>{{Cite web |title=Rude Star Finder (1921) |url=https://americanhistory.si.edu/collections/object/nmah_1253893 |access-date= |website=National Museum of American History |language=en}}</ref> modified by E. B. Collins and [[United States Hydrographic Office]] (''Star-Finder 2021-B and 2102-C'' released in 1940s),<ref>{{Citation |last=Gilbert T Rude |first=Elmer B. Collins |title=Rude Star Identifier (modified) by Gilbert T Rude b1881 d1962 & Elmer B Collins [194203] {522.4-jtl.txt} a |date=March 1942 |url=http://archive.org/details/RudeStarIdentifier2102C1942a |access-date=}}</ref><ref>{{Cite web |title=Rude Star Finder (2102-C) |url=https://americanhistory.si.edu/collections/object/nmah_1253891 |access-date= |website=National Museum of American History |language=en}}</ref><ref>{{Cite web |title=Rude Star Finder (2102-B) |url=https://americanhistory.si.edu/collections/object/nmah_1253890 |access-date= |website=National Museum of American History |language=en}}</ref> and further modified and published by the Simex Instruents, with recent modifications by the Weems & Plath.<ref>{{Cite web |title=Simex Star Finder |url=https://americanhistory.si.edu/collections/object/nmah_1249559 |access-date= |website=National Museum of American History |language=en}}</ref><ref>{{Cite web |title=Rude Star Finder (2102-D) {{!}} Smithsonian Institution |url=https://www.si.edu/object/rude-star-finder-2102-d:nmah_1253892 |access-date= |website=www.si.edu |language=en}}</ref><ref>{{Cite web |title=STAR-FINDER AND IDENTIFIER, 2102-D |url=https://catalogs.marinersmuseum.org/object/CL29293 |access-date= |website=catalogs.marinersmuseum.org}}</ref><ref>{{Cite web |title=Rude Star Finder (2102-D) |url=https://americanhistory.si.edu/collections/object/nmah_1253892 |access-date= |website=National Museum of American History |language=en}}</ref><ref>{{Cite web |title=Star finder and identifier no. 2102-D by Weems and Plath |url=https://collection.sciencemuseumgroup.org.uk/objects/co56188/star-finder-and-identifier-no-2102-d-by-weems-and-plath |access-date= |website=collection.sciencemuseumgroup.org.uk |language=en}}</ref> Its use described in ''The Star Finder Book: A Complete Guide to the Many Uses of the 2102-D Star Finder'' by David Burch.<ref>{{Cite web |title=David Burch Navigation Blog |url=https://davidburchnavigation.blogspot.com/search?q=2102-d |access-date= |website=davidburchnavigation.blogspot.com |language=en}}</ref> Unlike other pocket planispheres, commonly used in [[amateur astronomy]],{{Efn|Here is a list of the most popular planispheres used by stargazers in amateur astronomy, including [[DIY]] templates for makers: ''Philip's Planisphere'' ([[George Philip & Son Ltd.]]), ''Pocket Planisphere'' (Francis  Chichester), ''Study the Stars: Pocket Astronomy and Pocket Planisphere'' (Eduactional Novelty Co.), ''[https://skyandtelescope.org/astronomy-resources/make-a-star-wheel/ Star Wheel]'' ([[Sky & Telescope]]), ''[[BBC Sky at Night Magazine]] Planisphere'', ''The Miller Planisphere'', ''[[William Collins, Sons|Collins]] Planisphere'' ([[Royal Observatory Greenwich]]), ''[[Celestron]] Sky Maps with Glow-in-the-Dark Star Finder'', ''Rob Walrecht Planisphere'' (Rob Walrecht Production, et al.), ''The Night Sky'' (David S. Chandler), ''Orion Star Target'' or ''Tirion Double-Sided Multi-Latitude Planisphere'' (Wil Tirion), ''Guide to the Stars'' (Ken Graun), ''Pocket Star Finder'' (Toysmith), ''Star Wheel'' (Wild Life Outdoor Adventures), ''The Messier Observer's Planisphere'' (Celestial Teapot Designs), ''[https://assa.saao.ac.za/wp-content/uploads/sites/23/2023/12/southern-star-wheel-v14.pdf Southern Star Wheel]'' ([https://www.docdb.net/tutorials/southern_star_wheel.php DOCdb]/{{abbr|CfAH|Centre for Astronomical Heritage}}), ''Oculum Drehbare Himmelskarte'' (Michael Feiler, Stephan Schuring), ''{{Langx|1=uk|text=Рухома карта зоряного неба|translation=Movable map of the star sky}}'' (НЦ «Українська Дидактика»), ''Planisphere Geocoin'' (CompassRoseGeocoin), ''Die Drehbare Taschen-Sternkarte'' (AstroMedia), Drehbare Kosmos Mini-Sternkarte (Hermann-Michael Hahn, Gerhard Weiland), DIY [http://deepsky.square7.ch/kostenlose-drehbare-sternkarte-zum-selber-ausdrucken-star-wheel-for-free Drehbare Sternkarte/Planisphere{{bullet}}Star Wheel] (Joahim Broser), DIY ''[https://in-the-sky.org/planisphere/ In-The-Sky.org Planisphere]'' ([https://github.com/dcf21/planisphere Dominic Ford]), DIY ''[https://drifted.in/planisphere-app/ Drifted.in Planisphere]'' ([https://github.com/drifted-in/planisphere-core Jan Tošovsky]), etc.}}<ref>[https://lawrencehallofscience.org/activities/star-wheels/ Star Wheels]. ''lawrencehallofscience.org''.</ref> the ''Star Finder 2102-D'' disk star chart has only dots representing stars positions and size, labeled only with its common names, and no other info (such as constellation lines and names, grids, etc.), making it unusable without overlays set and data table.
+
+==Footnotes==
+{{reflist|group=lower-alpha}}
+;; '''Notes'''
+{{Reflist|group=Note}}
+
+;; '''Citations'''
+{{Reflist|colwidth=30em}}
+
+==References==
+*{{cite book
+  | first = Nathaniel
+  | last = Bowditch
+  | author-link = Nathaniel Bowditch
+  | title = The American Practical Navigator: An Epitome of Navigation
+  | publisher = [[National Imagery and Mapping Agency]]
+  | url = http://www.1yachtua.com/nauticalcharts/downloads/Practical_navigator.pdf
+  | date = 2002
+  | orig-year = 1802
+  | location= Bethesda, MD
+  | isbn =  0-939837-54-4
+  | chapter = 15: Navigational Astronomy
+  | access-date=2016-09-20
+}}
+*{{cite web
+| url         =http://simbad.u-strasbg.fr/simbad/
+| title       =SIMBAD
+| author      =Strasbourg Astronomical Data Center (CDS)
+| author-link  =Centre de Données astronomiques de Strasbourg
+| date        = 2010
+| work        =Set of Identifications, Measurements, and Bibliography for Astronomical Data
+| publisher   =University of Strasbourg
+| location    =Strasbourg
+| access-date  = 2010-09-05
+}}
+*{{cite book |author=United States Army Research Office |title=2010 Nautical Almanac |publisher=Paradise Cay Publications |location=Arcata, CA |date=2009 |pages=28, leaf |isbn=978-0-939837-85-4 }}
+*{{cite book |last1=Wright | first1 = Frances |last2=Whitney | first2= Charles Allen |title=Learn to navigate by the tutorial system developed at Harvard |publisher=Cornell Maritime Press |location=Cambridge, Md |date=1992 |isbn=0-87033-426-3 }}
+<!-- both fail WP:XL: [http://www.fourmilab.ch/yoursky/catalogues/navstars.html Object Catalogue: Navigation Stars] [http://www.navigation-spreadsheets.com/almanac_data.html Navigation Spreadsheets: Almanac data] -->
+{{Lists of stars}}
+
+{{featured list}}
+
+{{DEFAULTSORT:Navigational Stars}}
+[[Category:Celestial navigation|Stars]]
+[[Category:Lists of stars|Navigation]]
+[[Category:Navigation]]

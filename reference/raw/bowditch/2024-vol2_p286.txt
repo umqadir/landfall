@@ -1,0 +1,60 @@
+272                                 CALCULATIONS OF CELESTIAL NAVIGATION
+
+
+     The intersection of the vertical date line and the hori-     obtain moonset. These solutions are made for both May 5
+zontal latitude line occurs approximately one-sixth of the        and 6, and the difference determined in minutes. The ad-
+distance from the 2h line toward the 1h20m line; or at            justment to be applied to the ZT on May 5 at Greenwich is
+about 1h53m. Morning twilight begins at this interval be-         determined by multiplying this difference by the ratio
+fore sunrise, and evening twilight ends at this interval after    λ/360. The phase is determined by noting the position of the
+sunset.                                                           vertical date line with respect to the phase symbols. If the
+                                                                  answer indicates that the phenomenon occurs on a date dif-
+     The “Semiduration of Moonlight” graphs give the              fering from that desired, a new solution should be made,
+number of hours between moonrise and meridian transit or          adjusting the starting date accordingly. The phenomenon
+between meridian transit and moonset. The dot scale near          may occur twice on the same day, or it may not occur at all.
+the top of the graph indicates the LMT of meridian transit,       In high latitudes the effect on the time of moonrise and
+each dot representing one hour. The phase symbols indicate        moonset of a relatively small change in declination is con-
+the date on which the principal Moon phases occur, the            siderably greater than in lower latitudes, resulting in great-
+open circle indicating full moon and the dark circle indicat-     er differences from day to day.
+ing new moon. If the intersection of the vertical date line
+and the horizontal latitude line falls in the “moon above              Sunlight, twilight, and moonlight graphs are not given
+horizon” or “moon below horizon” area, the Moon remains           for south latitudes. Beyond latitude 65°S, the northern
+above or below the horizon, respectively, for the entire 24       hemisphere graphs can be used for determining the semi-
+hours of the day.                                                 duration or duration, by using the vertical date line for a day
+     If approximations of the times of moonrise and moon-         when the declination has the same numerical value but op-
+set are sufficient, the values of semiduration taken from the     posite sign. The time of meridian transit and the phase of
+graph can be used without adjustment. For more accurate           the Moon are determined as explained above, using the cor-
+results, the times on the required date and the adjacent date     rect date. Between latitudes 60°S and 65°S solution is made
+(the following date in west longitude and the preceding date      by interpolation between the tables and the graphs.
+in east longitude) should be determined, and an interpola-             Several other methods of solution of these phenomena
+tion made for longitude, as in any latitude, since the inter-     are available. Semiduration or duration can be determined
+vals given are for the Greenwich meridian.                        graphically by means of a diagram on the plane of the ce-
+                                                                  lestial meridian (Appendix G), or by computation. When
+Example 6: Find the zone time of moonrise and moonset at          computation is used, solution is made for the meridian
+lat. 74°00.0'N, long 108°00.0'W on May 5, 2024.                   angle at which the required negative altitude occurs. The
+                                                                  meridian angle expressed in time units is the semiduration
+Solution:                                                         in the case of sunrise, sunset, moonrise, and moonset; and
+        May 5          May 6                                      the semiduration of the combined sunlight and twilight, or
+   LMT 0930        LMT 1012 meridian transit, from graph          the time from meridian transit at which morning twilight
+    dλ (+)12        dλ (+)12                                      begins or evening twilight ends. For sunrise and sunset the
+    ZT 0942          ZT 1024 meridian transit                     altitude used is (-)50'. Allowance for height of eye can be
+semidur. 6h45m semidur. 8h48m from graph                          made by algebraically subtracting (numerically adding) the
+    ZT 0257         ZT 0136 (moonrise - semidur.)                 dip correction from this altitude. The altitude used for twi-
+    ZT 1627         ZT 1912 (moonrise + semidur.)                 light is (-)6°, (-)12°, or (-)18° for civil, nautical, or astro-
+                                                                  nomical twilight, respectively. The altitude used for moon-
+            Moonrise                     Moonset                  rise and moonset is -34' - SD + HP, where SD is semidiam-
+            ZT 0257 May 5            ZT 1627 May 5                eter and HP is horizontal parallax, from the daily pages of
+            ZT 0136 May 6            ZT 1912 May 6                the Nautical Almanac.
+           diff. (-) 81             diff. (+)165
+81 x 108.0/360 (-) 24   165 x 108.0/360 (+) 50                    715. Rising, Setting, and Twilight at a Moving Craft
+            ZT 0233                  ZT 1717
+                                                                       Instructions given in the preceding three articles relate
+     The phase is crescent, about two days before new             to a fixed position on the Earth. Aboard a moving craft the
+moon. The LMT of meridian transits are found by noting            problem is complicated somewhat by the fact that time of
+the intersections of the vertical date lines with the dot scale   occurrence depends upon position of the craft, and vice ver-
+near the top of the graph, interpolating by eye. At longitude     sa. At ship speeds, it is generally sufficiently accurate to
+108°00.0'W the ZT is 12m later. The semiduration is found         make an approximate mental solution, and use the position
+by noting the position, with respect to the semiduration          of the vessel at this time to make a more accurate solution.
+curves, of the intersection of the vertical date line with the    If higher accuracy is required, the position at the time indi-
+horizontal latitude line. This interval is subtracted from the    cated in the second solution can be used for a third solution.
+time of meridian transit to obtain moonrise, and added to         If desired, this process can be repeated until the same an-
+

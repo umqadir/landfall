@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Gacrux</name>
+  <!-- Q130086 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 448ms [448] -->
+    <oid>3296515</oid>
+    <oname>* gam Cru</oname>
+    <otype>PM*</otype>
+    <jpos>12:31:09.95 -57:06:47.5</jpos>
+    <jradeg>187.791498376</jradeg>
+    <jdedeg>-57.113213457</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.23</errRAmas><errDEmas>1.06</errDEmas>
+    <pm>
+      <v>266.58</v><e>0.18</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>173.92</pa>
+      <pmRA>28.23</pmRA><epmRA>0.12</epmRA>
+      <pmDE>-265.08</pmDE><epmDE>0.14</epmDE>
+    </pm>
+    <plx><v>36.83</v><e>0.18</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>21.00</v><e>0.1</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>M3.5III</spType><spNum>0.00027B00.0020.0000000000000000</spNum>
+    <alias>2MASS J12310993-5706474</alias>
+    <alias>CCDM J12312-5706A</alias>
+    <alias>CD-56 4504</alias>
+    <alias>CPC 20 3840</alias>
+    <alias>CPD-56 5272</alias>
+    <alias>CSV 101285</alias>
+    <alias>[DS98] 174</alias>
+    <alias>FK5 468</alias>
+    <alias>* gam Cru</alias>
+    <alias>GC 17052</alias>
+    <alias>GCRV 7528</alias>
+    <alias>GEN# +1.00108903</alias>
+    <alias>GJ 470</alias>
+    <alias>HD 108903</alias>
+    <alias>HIC 61084</alias>
+    <alias>HIP 61084</alias>
+    <alias>HR 4763</alias>
+    <alias>IDS 12256-5633 A</alias>
+    <alias>IRAS 12283-5650</alias>
+    <alias>JP11 2226</alias>
+    <alias>[L91b] 208</alias>
+    <alias>LTT 4752</alias>
+    <alias>N30 2892</alias>
+    <alias>NAME Gacrux</alias>
+    <alias>NLTT 30973</alias>
+    <alias>NSV 5672</alias>
+    <alias>PPM 341058</alias>
+    <alias>RAFGL 4150</alias>
+    <alias>SAO 240019</alias>
+    <alias>SKY# 23406</alias>
+    <alias>SV* BV 839</alias>
+    <alias>SV* ZI 944</alias>
+    <alias>TIC 272314138</alias>
+    <alias>TYC 8654-3422-1</alias>
+    <alias>UBV 11239</alias>
+    <alias>UBV M 18297</alias>
+    <alias>WDS J12312-5707A</alias>
+    <alias>WEB 10875</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:37:11z)==== -->

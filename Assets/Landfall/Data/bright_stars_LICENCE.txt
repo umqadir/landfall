@@ -1,0 +1,29 @@
+bright_stars.txt - source and terms of use
+
+Data: The Bright Star Catalogue, 5th Revised Ed. (Preliminary Version), Hoffleit D., Warren Jr W.H.,
+Astronomical Data Center, NSSDC/ADC (1991). Bibcodes 1964BS....C......0H, 1991bsc..book.....H.
+Obtained from CDS/VizieR, catalogue V/50 (mirror https://vizier.cfa.harvard.edu/ftp/cats/V/50/), files
+ReadMe and catalog.gz, saved unmodified in reference/raw/stars/bsc5/ (URLs, dates and SHA-256 in
+reference/SOURCES.stars.part.tsv). bright_stars.txt is a subset (V <= 6.5) with RA/Dec converted to degrees,
+produced by reference/tools/stars_03_bright.py.
+
+Terms relied on:
+1. The catalogue's own ReadMe (reference/raw/stars/bsc5/ReadMe) contains no copyright statement or usage
+   restriction. It describes the catalogue as prepared at the NASA Goddard Space Flight Center National
+   Space Science Data Center (Astronomical Data Center) and distributed on the ADC CD-ROM.
+2. CDS "Rules of usage of VizieR data" (https://cds.unistra.fr/vizier-org/licences_vizier.html, captured
+   from the Internet Archive on 2026-10-25 because cds.unistra.fr served an "unavailable" page on the
+   retrieval date; saved as reference/raw/stars/vizier_licences.html). In summary: VizieR data are free of
+   use in a scientific context provided the original authors and publication are cited; commercial use
+   is subject to the rules of the data's origin; for copyright the user is referred to the catalogue's
+   ReadMe ("Please refer to the ReadMe file associated to the catalogue to verify if a copyright exists").
+   The VizieR service asks for the acknowledgement: "This research has made use of the VizieR catalogue
+   access tool, CDS, Strasbourg, France (DOI: 10.26093/cds/vizier)."
+
+Attribution to show with the app's credits:
+   Star data: The Bright Star Catalogue, 5th Revised Ed., D. Hoffleit and W. H. Warren Jr. (1991),
+   via the VizieR catalogue access tool, CDS, Strasbourg, France (DOI: 10.26093/cds/vizier).
+
+Open point: no explicit licence grant exists for redistribution in a commercial product. The ReadMe states
+no copyright and the data originate from a NASA data center, but whether the app is "scientific use" under
+the CDS rules is a judgement for the project owner.

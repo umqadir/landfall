@@ -1,0 +1,45 @@
+                                         SEXTANT ALTITUDE CORRECTIONS                                                      307
+
+Example 4: On November 28, 2024, Mars is observed with          Example: On June 2, 2024, a back sight is taken of the low-
+a marine sextant having an index error of 3.5' off the arc,     er limb of the Sun, with a marine sextant having an index
+from a height of eye of 17 feet. The hs is 4°02.6', air tem-    error of 2'.0 on the arc, from a height of eye of 24 feet. The
+perature 2° F, and atmospheric pressure 29.67 inches.           measured sextant altitude is 118°41.4'. Note: As stated in
+Required: Ho using (1) Nautical Almanac and (2) Tables          Section 613, the lower limb is observed when the image is
+27 and 28.                                                      brought below the horizon, appearing as a normal upper
+                                                                limb observation.
+Solution:                                                       Required: Ho
+              (1)  Mars            (2) Mars
+               hs 4° 02.6'         hs 4° 02.6'                  Solution: 180° - 118°41.4' = hs 61°18.6'
+               IC    +3.5'        IC    +3.5'                                        S
+                D    -4.0'          D    -4.0'                               hs 61° 18.6'
+               ha 4° 02.1'       ha 4° 02.1'                                 IC       +2.0'
+             St-P   -11.6'      St-P    -11.6'                                D       +4.8'
+            add’l   +0.2'      add’l    +0.2'                                ha 61° 25.4'
+                                                                              L      +15.4'
+              A4     -1.3'        T      -1.2'
+                                                                            Ho 61° 40.8'
+              Ho 3° 49.4'          B     +0.1'
+                                 Ho 3° 49.6'                    1624. Correcting Horizontal Angles
+
+    The solution for Jupiter and Saturn, and for stars, is            When a marine sextant is used to measure the horizon-
+identical with that of example 4, except, that the additional   tal angle between two objects, the result is not usually
+correction (phase and parallax) is omitted.                     desired to a precision that makes correction necessary, un-
+                                                                less the sextant has an unusually large index error.
+1623. Back Sights                                               However, if precise results are desired, corrections of the
+                                                                first group only of Section 1612 are applied. If a personal
+     An altitude measured by facing away from the celestial     error exists, it is not likely to be the same as for altitudes.
+body being observed is called a back sight. It may be used      For measuring angles between two objects differing widely
+when an obstruction, such as another vessel, obscures the       in altitude, as between two stars, it is not likely that results
+horizon under the body; when that horizon is indistinct; or     will be required to such precision that additional correction
+when observations are made in both directions, either to de-    for the third, fourth and fifth groups of Section 1612 will be
+termine dip or to avoid error due to suspected abnormal dip.    needed. If they are, the method of application can be deter-
+Such an observation is possible only when the arc of the        mined from the principles of spherical trigonometry,
+sextant is sufficiently long to permit measurement of the       Volume II, Section 145. In this case, the altitudes of both
+angle, which is the supplement of the altitude. For such an     bodies will also be needed. Corrections for the second
+observation of the Sun or Moon, the lower limb is observed      group of Section 1612 are not applicable.
+when the image is brought below the horizon, appearing as
+a normal upper limb observation, and vice versa. To correct     1625. Problems
+such an altitude, subtract it from 180° and reverse the sign
+of corrections of the first two groups of Section 1612 (nor-    See Volume II, Chapter 6, Section 625, Sextant Altitude
+mally only index correction and dip).                           Corrections for more practice examples.
+

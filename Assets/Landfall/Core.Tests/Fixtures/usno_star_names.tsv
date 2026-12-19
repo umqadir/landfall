@@ -1,0 +1,69 @@
+# Service star name (as returned by USNO api/celnav) -> Nautical Almanac navigational star number.
+# almanac_number: USNO's own 'nav_star_number' field in the saved responses (reference/raw/usno_celnav/*.json);
+#   the 57 numbers follow the Almanac order of decreasing SHA (1 Alpheratz ... 57 Markab).
+#   Polaris has an empty nav_star_number in the service; it is given 0 here, which is the library's star
+#   index for Polaris, not an Almanac number.
+# crosscheck_name: the name listed under the same number in Wikipedia 'List of stars for navigation'
+#   (https://en.wikipedia.org/w/index.php?title=List_of_stars_for_navigation&action=raw, saved as
+#   reference/raw/usno_celnav/navstar_list_wikipedia.wikitext; that page states its numbers are the
+#   Nautical Almanac's). names_agree compares letters only; 'spelling differs' rows were checked by eye.
+# appearances: number of rows for this name in usno_celnav.tsv.
+service_name	almanac_number	crosscheck_name	names_agree	appearances
+POLARIS	0		n/a	18
+Alpheratz	1	Alpheratz	yes	23
+Ankaa	2	Ankaa	yes	21
+Schedar	3	Schedar	yes	20
+Diphda	4	Diphda	yes	21
+ACHERNAR	5	Achernar	yes	18
+Hamal	6	Hamal	yes	22
+Acamar	7	Acamar	yes	21
+Menkar	8	Menkar	yes	22
+Mirfak	9	Mirfak	yes	22
+ALDEBARAN	10	Aldebaran	yes	19
+RIGEL	11	Rigel	yes	20
+CAPELLA	12	Capella	yes	23
+Bellatrix	13	Bellatrix	yes	19
+Elnath	14	Elnath	yes	21
+Alnilam	15	Alnilam	yes	21
+BETELGEUSE	16	Betelgeuse	yes	19
+CANOPUS	17	Canopus	yes	16
+SIRIUS	18	Sirius	yes	20
+Adhara	19	Adhara	yes	18
+PROCYON	20	Procyon	yes	18
+POLLUX	21	Pollux	yes	19
+Avior	22	Avior	yes	16
+Suhail	23	Suhail	yes	17
+Miaplacidus	24	Miaplacidus	yes	15
+Alphard	25	Alphard	yes	17
+REGULUS	26	Regulus	yes	15
+Dubhe	27	Dubhe	yes	18
+Denebola	28	Denebola	yes	16
+Gienah	29	Gienah	yes	13
+ACRUX	30	Acrux	yes	15
+Gacrux	31	Gacrux	yes	15
+Alioth	32	Alioth	yes	17
+SPICA	33	Spica	yes	13
+Alkaid	34	Alkaid	yes	17
+HADAR	35	Hadar	yes	16
+Menkent	36	Menkent	yes	13
+ARCTURUS	37	Arcturus	yes	15
+RIGIL KENTAURUS	38	Rigil Kentaurus	yes	16
+Zubenelgenubi	39	Zubenelgenubi	yes	15
+Kochab	40	Kochab	yes	19
+Alphecca	41	Alphecca	yes	13
+ANTARES	42	Antares	yes	14
+Atria	43	Atria	yes	15
+Sabik	44	Sabik	yes	17
+Shaula	45	Shaula	yes	14
+Rasalhague	46	Rasalhague	yes	16
+Eltanin	47	Eltanin	yes	18
+Kaus Australis	48	Kaus Australis	yes	13
+VEGA	49	Vega	yes	16
+Nunki	50	Nunki	yes	14
+ALTAIR	51	Altair	yes	17
+Peacock	52	Peacock	yes	16
+DENEB	53	Deneb	yes	18
+Enif	54	Enif	yes	19
+Alnair	55	Al Na'ir	yes	21
+FOMALHAUT	56	Fomalhaut	yes	20
+Markab	57	Markab	yes	19

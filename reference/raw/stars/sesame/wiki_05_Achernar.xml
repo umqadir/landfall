@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Achernar</name>
+  <!-- Q130000 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>11684864</oid>
+    <oname>* alf Eri</oname>
+    <otype>Be*</otype>
+    <jpos>01:37:42.84 -57:14:12.3</jpos>
+    <jradeg>24.428522833</jradeg>
+    <jdedeg>-57.236752806</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>5.09</errRAmas><errDEmas>4.40</errDEmas>
+    <pm>
+      <v>95.03</v><e>0.77</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>113.7</pa>
+      <pmRA>87.00</pmRA><epmRA>0.50</epmRA>
+      <pmDE>-38.24</pmDE><epmDE>0.58</epmDE>
+    </pm>
+    <plx><v>23.39</v><e>0.57</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>8.470</v><e>2.160</e><q>C</q><r>2023ApJS..266...11B</r></Vel>
+    <spType>B6Vpe</spType><spNum>0.0000A000.0030.0000000001010000</spNum>
+    <alias>2MASS J01374284-5714119</alias>
+    <alias>2XMM J013742.5-571413</alias>
+    <alias>* alf Eri</alias>
+    <alias>ALS 16724</alias>
+    <alias>CD-57 316</alias>
+    <alias>CPC 20 447</alias>
+    <alias>CPD-57 334</alias>
+    <alias>EM* CDS 176</alias>
+    <alias>FK5 54</alias>
+    <alias>GC 1979</alias>
+    <alias>GCRV 916</alias>
+    <alias>GEN# +1.00010144</alias>
+    <alias>GSC 08478-01395</alias>
+    <alias>HD 10144</alias>
+    <alias>HIC 7588</alias>
+    <alias>HIP 7588</alias>
+    <alias>HR 472</alias>
+    <alias>IRAS 01358-5729</alias>
+    <alias>[JE82] 39</alias>
+    <alias>JP11 517</alias>
+    <alias>N30 335</alias>
+    <alias>NAME Achernar</alias>
+    <alias>NSV 15353</alias>
+    <alias>PLX 344</alias>
+    <alias>PLX 344.00</alias>
+    <alias>PPM 331199</alias>
+    <alias>ROT 233</alias>
+    <alias>SAO 232481</alias>
+    <alias>SKY# 2444</alias>
+    <alias>TD1 938</alias>
+    <alias>TIC 230981971</alias>
+    <alias>TYC 8478-1395-1</alias>
+    <alias>UBV 1700</alias>
+    <alias>UBV M 8330</alias>
+    <alias>uvby98 100010144</alias>
+    <alias>V* alf Eri</alias>
+    <alias>WEB 1623</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:34:26z)==== -->

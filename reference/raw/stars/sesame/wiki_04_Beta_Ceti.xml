@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Beta Ceti</name>
+  <!-- Q129998 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 316ms [316] -->
+    <oid>1296450</oid>
+    <oname>* bet Cet</oname>
+    <otype>PM*</otype>
+    <jpos>00:43:35.37 -17:59:11.7</jpos>
+    <jradeg>10.897378736</jradeg>
+    <jdedeg>-17.986606316</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.58</errRAmas><errDEmas>1.06</errDEmas>
+    <pm>
+      <v>234.74</v><e>0.22</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>82.17</pa>
+      <pmRA>232.55</pmRA><epmRA>0.12</epmRA>
+      <pmDE>31.99</pmDE><epmDE>0.18</epmDE>
+    </pm>
+    <plx><v>33.86</v><e>0.16</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>13.257</v><e>0.0002</e><q>A</q><r>2018A&amp;A...616A...7S</r></Vel>
+    <spType>G9.5IIICH-1</spType><spNum>0.0001EF00.0020.0000000000000000</spNum>
+    <alias>* 16 Cet</alias>
+    <alias>1AXG J004337-1759</alias>
+    <alias>1ES 0041-18.2</alias>
+    <alias>1RXS J004335.3-175911</alias>
+    <alias>2E 0041.0-1815</alias>
+    <alias>2E 163</alias>
+    <alias>2EUVE J0043-17.9</alias>
+    <alias>2MASS J00433536-1759117</alias>
+    <alias>2RE J0043-175</alias>
+    <alias>2RE J004335-175907</alias>
+    <alias>BD-18 115</alias>
+    <alias>* bet Cet</alias>
+    <alias>CSV 100058</alias>
+    <alias>EUVE J0043-17.9</alias>
+    <alias>FK5 22</alias>
+    <alias>GC 865</alias>
+    <alias>GCRV 396</alias>
+    <alias>GEN# +1.00004128</alias>
+    <alias>GJ 31</alias>
+    <alias>HD 4128</alias>
+    <alias>HIC 3419</alias>
+    <alias>HIP 3419</alias>
+    <alias>HR 188</alias>
+    <alias>IRAS 00410-1815</alias>
+    <alias>IRC -20010</alias>
+    <alias>JP11 410</alias>
+    <alias>LTT 398</alias>
+    <alias>N30 146</alias>
+    <alias>NAME Diphda</alias>
+    <alias>NLTT 2380</alias>
+    <alias>NSV 272</alias>
+    <alias>PLX 134</alias>
+    <alias>PLX 134.00</alias>
+    <alias>PMC 90-93 16</alias>
+    <alias>PPM 209214</alias>
+    <alias>RAFGL 106</alias>
+    <alias>RBS 103</alias>
+    <alias>RE J0043-175</alias>
+    <alias>RE J004335-175912</alias>
+    <alias>ROT 127</alias>
+    <alias>RX J0043.5-1759</alias>
+    <alias>SACS 11</alias>
+    <alias>SAO 147420</alias>
+    <alias>SKY# 1137</alias>
+    <alias>SV* ZI 38</alias>
+    <alias>TD1 399</alias>
+    <alias>TIC 114434141</alias>
+    <alias>TYC 5847-2333-1</alias>
+    <alias>UBV 582</alias>
+    <alias>WEB 604</alias>
+    <alias>YZ 108 175</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:34:20z)==== -->

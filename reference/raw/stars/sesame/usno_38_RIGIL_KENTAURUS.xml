@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Rigil Kentaurus</name>
+  <!-- Q130113 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 248ms [248] -->
+    <oid>3396054</oid>
+    <oname>* alf Cen A</oname>
+    <otype>SB*</otype>
+    <jpos>14:39:36.49 -60:50:02.3</jpos>
+    <jradeg>219.902058332</jradeg>
+    <jdedeg>-60.833992688</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>34.18</errRAmas><errDEmas>28.46</errDEmas>
+    <pm>
+      <v>3709.62</v><e>5.06</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>277.3</pa>
+      <pmRA>-3679.25</pmRA><epmRA>3.24</epmRA>
+      <pmDE>473.67</pmDE><epmDE>3.89</epmDE>
+    </pm>
+    <plx><v>742.12</v><e>1.40</e><q>A</q><r>1997A&amp;A...323L..49P</r></plx>
+    <Vel><v>-15.252000</v><e>0.167000</e><q>A</q><r>2021MNRAS.506..150B</r></Vel>
+    <spType>G2V</spType><spNum>0.0001A400.0030.0000000000000000</spNum>
+    <alias>2MASS J14393592-6050069</alias>
+    <alias>* alf01 Cen</alias>
+    <alias>* alf Cen A</alias>
+    <alias>CCDM J14396-6050A</alias>
+    <alias>CD-60 5293A</alias>
+    <alias>CNS5 3627</alias>
+    <alias>CPD-60 5483A</alias>
+    <alias>CSI-60 5483 41</alias>
+    <alias>GALAH 140708001701306</alias>
+    <alias>GCRV 8517</alias>
+    <alias>GEN# +1.00128620A</alias>
+    <alias>GJ 559 A</alias>
+    <alias>HD 128620</alias>
+    <alias>HIC 71683</alias>
+    <alias>HIP 71683</alias>
+    <alias>HR 5459</alias>
+    <alias>IDS 14328-6025 A</alias>
+    <alias>LFT 1127</alias>
+    <alias>LHS 50</alias>
+    <alias>LTT 5806</alias>
+    <alias>NAME Rigel Kentaurus</alias>
+    <alias>NAME Rigil Kentaurus</alias>
+    <alias>NLTT 37984</alias>
+    <alias>PLX 3309</alias>
+    <alias>PM 14362-6038A</alias>
+    <alias>PMSC 14328-6025A</alias>
+    <alias>PPM 360911</alias>
+    <alias>** RHD 1A</alias>
+    <alias>SBC7 520</alias>
+    <alias>SBC9 815</alias>
+    <alias>SKY# 26645</alias>
+    <alias>SPOCS 610</alias>
+    <alias>TD1 17606</alias>
+    <alias>TIC 471011145</alias>
+    <alias>TYC 9007-5849-1</alias>
+    <alias>WDS J14396-6050A</alias>
+    <alias>WEB 12354</alias>
+    <alias>Zkh 209</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:37:53z)==== -->

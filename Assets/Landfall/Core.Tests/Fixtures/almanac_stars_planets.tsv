@@ -1,0 +1,68 @@
+# STARS AND PLANETS altitude correction (apparent altitude 10-90 deg), page A2, The Nautical Almanac 2019, with the 2019 additional corrections for Venus and Mars.
+# Source: The Nautical Almanac 2019, https://archive.org/details/nautical-almanac_2019 ; page image nautical-almanac_2019_jp2.zip/nautical-almanac_2019_0002.jp2 (PDF page 2)
+# Critical table: each correction applies to the open/closed interval between the two printed boundary arguments.
+# Almanac Explanation sec. 14 (p. 259): at a critical entry the upper of the two possible corrections applies.
+# i.e. an argument exactly equal to a printed boundary takes the correction printed ABOVE it (the row whose *_upper equals that boundary).
+# Example given by the Almanac: dip -4.1' applies to all heights of eye from 5.3 to 5.5 m (17.5 to 18.3 ft) inclusive.
+# app_alt_lower/upper printed as 'deg min' (e.g. '9 55' = 9 deg 55'); corrections in arcminutes as printed.
+# Additional-correction rows: the printed column lists app_alt boundaries in degrees with the correction between them (e.g. 0 / +0.2 / 41 / +0.1 / 76).
+# Explanation (p. 259): the additional corrections for Venus and Mars allow for parallax; 2019 parallax p: Venus 0.2' (Jan 1-Feb 15), 0.1' (Feb 15-Dec 31); Mars 0.1' (Jan 1-Dec 31); correction = p cos H.
+# table	app_alt_lower	app_alt_upper	corr_arcmin	note
+main	9 55	10 07	-5.3	
+main	10 07	10 20	-5.2	
+main	10 20	10 32	-5.1	
+main	10 32	10 46	-5.0	
+main	10 46	10 59	-4.9	
+main	10 59	11 14	-4.8	
+main	11 14	11 29	-4.7	
+main	11 29	11 44	-4.6	
+main	11 44	12 00	-4.5	
+main	12 00	12 17	-4.4	
+main	12 17	12 35	-4.3	
+main	12 35	12 53	-4.2	
+main	12 53	13 12	-4.1	
+main	13 12	13 32	-4.0	
+main	13 32	13 53	-3.9	
+main	13 53	14 16	-3.8	
+main	14 16	14 39	-3.7	
+main	14 39	15 03	-3.6	
+main	15 03	15 29	-3.5	
+main	15 29	15 56	-3.4	
+main	15 56	16 25	-3.3	
+main	16 25	16 55	-3.2	
+main	16 55	17 27	-3.1	
+main	17 27	18 01	-3.0	
+main	18 01	18 37	-2.9	
+main	18 37	19 16	-2.8	
+main	19 16	19 56	-2.7	
+main	19 56	20 40	-2.6	
+main	20 40	21 27	-2.5	
+main	21 27	22 17	-2.4	
+main	22 17	23 11	-2.3	
+main	23 11	24 09	-2.2	
+main	24 09	25 12	-2.1	
+main	25 12	26 20	-2.0	
+main	26 20	27 34	-1.9	
+main	27 34	28 54	-1.8	
+main	28 54	30 22	-1.7	
+main	30 22	31 58	-1.6	
+main	31 58	33 43	-1.5	
+main	33 43	35 38	-1.4	
+main	35 38	37 45	-1.3	
+main	37 45	40 06	-1.2	
+main	40 06	42 42	-1.1	
+main	42 42	45 34	-1.0	
+main	45 34	48 45	-0.9	
+main	48 45	52 16	-0.8	
+main	52 16	56 09	-0.7	
+main	56 09	60 26	-0.6	
+main	60 26	65 06	-0.5	
+main	65 06	70 09	-0.4	
+main	70 09	75 32	-0.3	
+main	75 32	81 12	-0.2	
+main	81 12	87 03	-0.1	
+main	87 03	90 00	0.0	
+venus_2019-01-01_to_2019-02-15	0	41	+0.2	additional correction; app_alt in whole degrees
+venus_2019-01-01_to_2019-02-15	41	76	+0.1	additional correction; app_alt in whole degrees; nothing printed above 76
+venus_2019-02-16_to_2019-12-31	0	60	+0.1	additional correction; app_alt in whole degrees; nothing printed above 60
+mars_2019-01-01_to_2019-12-31	0	60	+0.1	additional correction; app_alt in whole degrees; nothing printed above 60

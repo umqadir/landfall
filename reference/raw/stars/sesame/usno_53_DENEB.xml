@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Deneb</name>
+  <!-- Q130169 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>92338</oid>
+    <oname>* alf Cyg</oname>
+    <otype>sg*</otype>
+    <jpos>20:41:25.91 +45:16:49.2</jpos>
+    <jradeg>310.357979753</jradeg>
+    <jdedeg>45.280338807</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>2.99</errRAmas><errDEmas>2.38</errDEmas>
+    <pm>
+      <v>2.73</v><e>0.43</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>47</pa>
+      <pmRA>2.01</pmRA><epmRA>0.27</epmRA>
+      <pmDE>1.85</pmDE><epmDE>0.34</epmDE>
+    </pm>
+    <plx><v>2.31</v><e>0.32</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-4.90</v><e>0.3</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>A2Ia</spType><spNum>0.0000DC00.0008.0000000000000000</spNum>
+    <alias>2MASS J20412592+4516491</alias>
+    <alias>* 50 Cyg</alias>
+    <alias>ADS 14172 A</alias>
+    <alias>AG+45 1730</alias>
+    <alias>* alf Cyg</alias>
+    <alias>ALS 11488</alias>
+    <alias>BD+44 3541</alias>
+    <alias>CCDM J20415+4517A</alias>
+    <alias>CEL 5144</alias>
+    <alias>CSI+44 3541 1</alias>
+    <alias>EM* MWC 351</alias>
+    <alias>FK5 777</alias>
+    <alias>GC 28846</alias>
+    <alias>GCRV 12971</alias>
+    <alias>GEN# +1.00197345</alias>
+    <alias>GSC 03574-03347</alias>
+    <alias>HD 197345</alias>
+    <alias>[HFE83] 1387</alias>
+    <alias>HIC 102098</alias>
+    <alias>HIP 102098</alias>
+    <alias>HR 7924</alias>
+    <alias>IDS 20380+4455 A</alias>
+    <alias>IRC +50337</alias>
+    <alias>JP11 3264</alias>
+    <alias>[KW97] 48-33</alias>
+    <alias>LS III +45 15</alias>
+    <alias>MCW 940</alias>
+    <alias>N30 4579</alias>
+    <alias>NAME Deneb</alias>
+    <alias>PLX 4935</alias>
+    <alias>PLX 4935.00</alias>
+    <alias>PMC 90-93 546</alias>
+    <alias>PPM 60323</alias>
+    <alias>RAFGL 2633</alias>
+    <alias>ROT 3019</alias>
+    <alias>SAO 49941</alias>
+    <alias>SKY# 39204</alias>
+    <alias>SV* ZI 1938</alias>
+    <alias>TD1 27159</alias>
+    <alias>TIC 195554360</alias>
+    <alias>TYC 3574-3347-1</alias>
+    <alias>UBV 17953</alias>
+    <alias>UBV M 25099</alias>
+    <alias>uvby98 100197345</alias>
+    <alias>V* alf Cyg</alias>
+    <alias>WDS J20414+4517A</alias>
+    <alias>WEB 18466</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:39:34z)==== -->

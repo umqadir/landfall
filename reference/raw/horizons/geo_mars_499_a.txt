@@ -1,0 +1,178 @@
+API VERSION: 1.2
+API SOURCE: NASA/JPL Horizons API
+
+
+
+*******************************************************************************
+Ephemeris / API_USER Mon Nov 23 15:50:18 2026 Pasadena, USA      / Horizons    
+*******************************************************************************
+Target body name: Mars (499)                      {source: mar099}
+Center body name: Earth (399)                     {source: DE441}
+Center-site name: GEOCENTRIC
+*******************************************************************************
+Start time      : A.D. 1991-Jan-01 13:25:11.0000 UT      
+Stop  time      : A.D. 2026-May-25 21:58:40.0000 UT      
+Step-size       : DISCRETE TIME-LIST
+*******************************************************************************
+Target pole/equ : IAU_MARS                        {West-longitude positive}
+Target radii    : 3396.19, 3396.19, 3376.2 km     {Equator_a, b, pole_c}       
+Center geodetic : 0.0, 0.0, -6378.137             {E-lon(deg),Lat(deg),Alt(km)}
+Center cylindric: 0.0, 0.0, 0.0                   {E-lon(deg),Dxy(km),Dz(km)}
+Center pole/equ : ITRF93                          {East-longitude positive}
+Center radii    : 6378.137, 6378.137, 6356.752 km {Equator_a, b, pole_c}       
+Target primary  : Sun
+Vis. interferer : MOON (R_eq= 1737.400) km        {source: DE441}
+Rel. light bend : Sun                             {source: DE441}
+Rel. lght bnd GM: 1.3271E+11 km^3/s^2                                          
+Atmos refraction: NO (AIRLESS)
+RA format       : DEG
+Time format     : BOTH
+Calendar mode   : Mixed Julian/Gregorian
+EOP file        : eop.261123.p270219                                           
+EOP coverage    : DATA-BASED 1962-JAN-20 TO 2026-NOV-23. PREDICTS-> 2027-FEB-18
+Units conversion: 1 au= 149597870.700 km, c= 299792.458 km/s, 1 day= 86400.0 s 
+Table cut-offs 1: Elevation (-90.0deg=NO ),Airmass (>38.000=NO), Daylight (NO )
+Table cut-offs 2: Solar elongation (  0.0,180.0=NO ),Local Hour Angle( 0.0=NO )
+Table cut-offs 3: RA/DEC angular rate (     0.0=NO )                           
+Table format    : Comma Separated Values (spreadsheet)
+**********************************************************************************************************************************************************
+ Date__(UT)__HR:MN:SC.fff, Date_________JDUT, , , R.A.__(a-app), DEC___(a-app),    APmag,  S-brt,  Ang-diam,             delta,     deldot,        TDB-UT,
+**********************************************************************************************************************************************************
+$$SOE
+ 1991-Jan-01 13:25:11.000, 2448258.059155093, , ,  54.917318204,  21.942628177,   -0.993,  4.378,  13.72871,  0.68216874028960, 12.4254280,     58.183946,
+ 1993-Jan-08 15:52:44.000, 2448996.161620371, , , 109.415806546,  26.319120939,   -1.566,  4.035,  14.89061,  0.62894002197521,  1.9392413,     59.184176,
+ 1995-Jun-11 07:43:28.000, 2449879.821851852, , , 160.058530983,   9.619245329,    0.930,  4.525,  6.243916,  1.49990817129479, 13.8473694,     61.184654,
+ 1995-Nov-25 20:42:11.000, 2450047.362627315, , , 266.090022974, -24.312308074,    1.274,  4.056,  4.102270,  2.28295538465338,  2.9088295,     61.182932,
+ 1996-Apr-29 01:38:32.000, 2450202.568425926, , ,  25.466010106,   9.958751230,    1.253,  3.955,  3.927901,  2.38430174110651, -0.3209619,     62.185516,
+ 2002-Nov-04 08:26:06.000, 2452582.851458333, , , 191.919793946,  -4.018138020,    1.744,  4.369,  3.823277,  2.44954770635795, -9.2979435,     64.182587,
+ 2003-Mar-23 18:13:18.000, 2452722.259236111, , , 283.039716634, -23.346927516,    0.661,  4.515,  7.090925,  1.32074454962126,-15.5749313,     64.185611,
+ 2006-Oct-21 12:38:17.000, 2454030.026585648, , , 206.665465446, -10.579583833,    1.482,  4.004,  3.607037,  2.59639668803870, -2.1227234,     65.182397,
+ 2008-May-08 13:47:19.000, 2454595.074525463, , , 121.866924103,  22.014631060,    1.260,  4.608,  5.527903,  1.69418671945221, 15.4899191,     65.185378,
+ 2009-Jan-26 08:58:05.000, 2454857.873668981, , , 294.814002610, -22.395822067,    1.176,  3.893,  3.956977,  2.36678177259233, -4.5814836,     66.184650,
+ 2009-Aug-03 21:18:15.000, 2455047.387673611, , ,  74.488136051,  22.422446075,    1.148,  4.422,  5.350559,  1.75034059041817, -8.1853350,     66.183197,
+ 2012-Apr-14 20:00:12.000, 2456032.333472222, , , 156.603737920,  12.691108052,   -0.462,  4.478,  11.33073,  0.82654016427995, 11.4731177,     66.185620,
+ 2015-Jan-16 03:57:25.000, 2457038.664872685, , , 335.232070088, -11.348912780,    1.225,  4.218,  4.593353,  2.03888110407669,  7.9053444,     67.184364,
+ 2015-Sep-07 21:51:30.000, 2457273.410763889, , , 141.976299801,  16.183490685,    1.739,  4.335,  3.766008,  2.48679738796944, -6.0941559,     68.182533,
+ 2017-Aug-28 12:16:55.000, 2457994.011747685, , , 147.666645673,  14.285267986,    1.689,  4.171,  3.546042,  2.64105722956843, -2.6062882,     69.182658,
+ 2019-Jan-11 12:00:32.000, 2458495.000370370, , ,   6.468997271,   2.716723919,    0.605,  4.408,  6.936229,  1.35020052979147, 14.7917040,     69.184229,
+ 2020-Jul-15 12:19:36.000, 2459046.013611111, , ,  10.602987731,   0.776505972,   -0.895,  4.198,  12.78046,  0.73278275939765, -9.8936459,     69.183695,
+ 2022-Oct-29 16:31:37.000, 2459882.188622685, , ,  85.200712283,  23.768738182,   -1.156,  4.363,  14.86107,  0.63019006114894, -7.9964443,     69.182470,
+ 2024-May-19 14:20:21.000, 2460450.097465278, , ,  13.835245392,   4.588835675,    1.130,  4.243,  4.912557,  1.90640035943900, -6.5622611,     69.185178,
+ 2024-Jun-05 16:20:28.000, 2460467.180879630, , ,  25.838349437,   9.471749630,    1.061,  4.239,  5.087142,  1.84097483379195, -6.7443081,     69.184799,
+ 2024-Jun-13 22:54:35.000, 2460475.454571759, , ,  31.676421568,  11.664202120,    1.024,  4.236,  5.178749,  1.80840966856766, -6.8875579,     69.184592,
+ 2024-Jul-07 14:37:31.000, 2460499.109386574, , ,  48.501096642,  17.072924219,    1.009,  4.327,  5.475201,  1.71049419741370, -7.5279564,     69.183947,
+ 2024-Aug-17 10:03:35.000, 2460539.919155092, , ,  77.503348382,  22.596661285,    0.818,  4.379,  6.189018,  1.51321262699615, -9.3501964,     69.182913,
+ 2024-Nov-09 12:17:45.000, 2460624.012326389, , , 124.362832539,  21.421682296,   -0.084,  4.487,  9.791437,  0.95647856454953,-12.6396279,     69.182651,
+ 2024-Dec-10 01:27:59.000, 2460654.561099537, , , 129.273439605,  21.615028245,   -0.683,  4.474,  12.48090,  0.75037032235407, -9.9202671,     69.183312,
+ 2025-Aug-31 15:46:01.000, 2460919.156956018, , , 194.550738616,  -5.940751667,    1.556,  4.335,  4.141494,  2.26133376955146,  6.7153256,     69.182659,
+ 2025-Dec-31 23:16:05.000, 2461041.469502315, , , 283.854181578, -23.722045780,    1.082,  3.766,  3.884852,  2.41072273142089, -1.3600318,     69.183920,
+ 2026-Apr-24 00:59:25.000, 2461154.541261574, , ,  10.500953591,   3.505093974,    1.229,  4.033,  4.148446,  2.25754423590564, -2.9702844,     69.185541,
+ 2026-Apr-25 13:30:19.000, 2461156.062719908, , ,  11.578447872,   3.971390950,    1.304,  4.110,  4.153264,  2.25492502932027, -2.9912977,     69.185527,
+ 2026-May-25 21:58:40.000, 2461186.415740741, , ,  33.178577872,  12.621251605,    1.311,  4.160,  4.262210,  2.19728714062553, -3.6770182,     69.185036,
+$$EOE
+**********************************************************************************************************************************************************
+Column meaning:
+ 
+TIME
+
+  Times PRIOR to 1962 are UT1, a mean-solar time closely related to the
+prior but now-deprecated GMT. Times AFTER 1962 are in UTC, the current
+civil or "wall-clock" time-scale. UTC is kept within 0.9 seconds of UT1
+using integer leap-seconds for 1972 and later years.
+
+  Conversion from the internal Barycentric Dynamical Time (TDB) of solar
+system dynamics to the non-uniform civil UT time-scale requested for output
+has not been determined for UTC times after the next July or January 1st.
+Therefore, the last known leap-second is used as a constant over future
+intervals.
+
+  Time tags refer to the UT time-scale conversion from TDB on Earth
+regardless of observer location within the solar system, although clock
+rates may differ due to the local gravity field and no analog to "UT"
+may be defined for that location.
+
+  Any 'b' symbol in the 1st-column denotes a B.C. date. First-column blank
+(" ") denotes an A.D. date.
+ 
+CALENDAR SYSTEM
+
+  Mixed calendar mode was active such that calendar dates after AD 1582-Oct-15
+(if any) are in the modern Gregorian system. Dates prior to 1582-Oct-5 (if any)
+are in the Julian calendar system, which is automatically extended for dates
+prior to its adoption on 45-Jan-1 BC.  The Julian calendar is useful for
+matching historical dates. The Gregorian calendar more accurately corresponds
+to the Earth's orbital motion and seasons. A "Gregorian-only" calendar mode is
+available if such physical events are the primary interest.
+
+  NOTE: "n.a." in output means quantity "not available" at the print-time.
+ 
+ 'R.A.__(a-app), DEC___(a-app),' =
+  Airless apparent right ascension and declination of the target center
+with respect to an instantaneous reference frame defined by the Earth equator
+of-date (z-axis) and meridian containing the Earth equinox of-date (x-axis,
+EOP-corrected IAU76/80). Compensated for down-leg light-time delay,
+gravitational deflection of light, stellar aberration, precession & nutation.
+Note: equinox (RA origin) is offset -53 mas from the of-date frame defined by
+the IAU06/00a P & N system.
+
+  Units: RA  in decimal degrees, ddd.fffff{ffff}
+         DEC in decimal degrees  sdd.fffff{ffff}
+
+ 
+ 'APmag,  S-brt,' =
+  The targets' approximate apparent visual magnitude and surface brightness.
+For planets and natural satellites, output is restricted to solar phase angles
+covered by observational data. Outside the observed phase angle range, "n.a."
+may be output to avoid extrapolation beyond the limit of model validity.
+
+   For Earth-based observers, the estimated dimming due to atmospheric
+absorption (extinction) is available as a separate, requestable quantity.
+
+   Surface brightness is the average airless visual magnitude of a
+square-arcsecond of the illuminated portion of the apparent disk. It is
+computed only if the target radius is known.
+
+   Units: MAGNITUDES & MAGNITUDES PER SQUARE ARCSECOND
+ 
+ 'Ang-diam,' =
+   The equatorial angular width of the target body full disk, if it were fully
+illuminated and visible to the observer. If the target body diameter is unknown
+"n.a." is output.
+
+   Units: ARCSECONDS
+ 
+ 'delta,     deldot,' =
+   Apparent range ("delta", light-time aberrated) and range-rate ("delta-dot")
+of the target center relative to the observer. A positive "deldot" means the
+target center is moving away from the observer, negative indicates movement
+toward the observer.  Units: AU and KM/S
+ 
+ 'TDB-UT,' =
+   Difference between the uniform Barycentric Dynamical time-scale and the
+Earth-rotation dependent Universal Time. Prior to 1962, the difference is with
+respect to UT1 (TDB-UT1) and the 0.002 second maximum amplitude distinction
+between TT and TDB is not maintained. For 1962 and later, the difference is
+with respect to UTC (TDB-UTC) and periodic terms less than 1.e-6 second are
+ignored. Values beyond the next July or January 1st may change if a leap-second
+is later required by the IERS. Values from the present date forward through
+the next ~78 days are predictions. Beyond that prediction interval, the last
+prediction is taken as a constant for all future dates. Units: SECONDS
+
+Computations by ...
+
+    Solar System Dynamics Group, Horizons On-Line Ephemeris System
+    4800 Oak Grove Drive, Jet Propulsion Laboratory
+    Pasadena, CA  91109   USA
+
+    General site: https://ssd.jpl.nasa.gov/
+    Mailing list: https://ssd.jpl.nasa.gov/email_list.html
+    System news : https://ssd.jpl.nasa.gov/horizons/news.html
+    User Guide  : https://ssd.jpl.nasa.gov/horizons/manual.html
+    Connect     : browser        https://ssd.jpl.nasa.gov/horizons/app.html#/x
+                  API            https://ssd-api.jpl.nasa.gov/doc/horizons.html
+                  command-line   telnet ssd.jpl.nasa.gov 6775
+                  e-mail/batch   https://ssd.jpl.nasa.gov/ftp/ssd/horizons_batch.txt
+                  scripts        https://ssd.jpl.nasa.gov/ftp/ssd/SCRIPTS
+    Inquiries   : Jon.D.Giorgini@jpl.nasa.gov
+
+**********************************************************************************************************************************************************

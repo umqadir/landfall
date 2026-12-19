@@ -1,0 +1,63 @@
+Chapter 8 - Sight Reduction
+
+
+
+
+                                                                                 CHAPTER 8
+                                                                        SIGHT REDUCTION
+
+                              800. Introduction                                                 necessary interpolation can be avoided when using modern
+                                                                                                sight reduction tables by selecting an AP for the reduction
+                                   The process of deriving from a celestial observation         that will result in two of the three variables being exact en-
+                              the information needed for establishing a line of position is     try values or table arguments. In these tables altitudes and
+                              called sight reduction. The observation itself consists of        azimuth angles are given for each whole degree of latitude
+                              measuring the altitude of a celestial body and noting the         and each whole degree of either meridian angle or local
+                              time. The process of finding such a line of position may be       hour angle. Since the assumed position should be within 30'
+                              divided into six steps:                                           of the actual position, the whole degree of latitude nearest
+                                                                                                to the DR or EP at the time of the sight is selected as the as-
+                                   1. Correct the sextant altitude, hs, to obtain ob-           sumed latitude (aL). The assumed longitude (aλ) is also
+                                       served altitude, Ho, (sometimes called true              selected within 30' of the DR or EP so that no minutes of arc
+                                       altitude). See Chapter 6.                                will remain after it is applied to GHA. This means that in
+                                   2. Determine the body’s Greenwich Hour Angle,                west longitude the minutes of aλ must be the same as those
+                                       GHA and declination, Dec. See Chapter 7.                 of GHA; while in east longitude the minutes of aλ must he
+                                   3. Select an assumed position, AP and find its Local         equal to 60' minus the minutes of GHA.
+                                       Hour Angle, LHA or meridian angle at that point.
+                                   4. Compute altitude, Hc and azimuth, Zn, for the             802. Finding the Local Hour Angle and Meridian Angle
+                                       AP. See Chapter 7.
+                                                                                                     Meridian angle is the angular distance that the celestial
+                                   5. Compare the Hc and Ho.                                    body is east or west of the celestial meridian. It is found
+                                   6. Plot the line of position, LOP.                           from local hour angle (LHA), which, in turn, is found from
+                                   Broadly speaking, tables which assist in any of these        Greenwich hour angle (GHA) by adding east longitude or
+                              steps can be considered sight reduction tables. However,          subtracting west longitude. A time diagram (Appendix G)
+                              the expression is generally limited to tables intended pri-       is useful in visualizing this relationship.
+                              marily for computation of altitude and azimuth. A great
+                              variety of such tables exists. In Volume I various methods        Example 1: The GHA is 168°42.6'.
+                              of sight reduction, including graphical and mechanical            Required: The LHA and t at. (1) long. 137°24.6'W, and (2)
+                              solutions, are contrasted. All are based, directly or indirect-   158°24.7'E.
+                              ly, upon solution of the navigational triangle (Appendix G).
+                              Thus, the process of sight reduction, in its limited sense, is    Solution:
+                              one of converting coordinates of the celestial equator sys-           (1) GHA 168° 42.6'           (2) GHA 168° 42.6'
+                              tem (Appendix G) to those of the horizon system.                            λ 137° 24.6'W                λ 158° 24.7'E
+                                   The correction of the sextant altitude (hs) to find ob-              LHA 31° 18.0'                LHA 327° 07.3'
+                              served altitude (Ho) is not necessarily performed first. If                 t 31° 18.0' W                t 32° 52.7' E
+                              any form of time other than GMT is used for timing the ob-
+                              servation, it is first converted to GMT because this is the           In west longitude, if GHA is less than longitude, add
+                              kind of time used for entering the almanacs. From the alma-       360° to GHA before subtracting. In east longitude, if the
+                              nac, the GHA and declination are determined.                      sum exceeds 360°, subtract this amount. If LHA is less than
+                                                                                                180°, it is numerically equal to meridian angle, which is la-
+                              801. Selection of the Assumed Position (AP)                       beled W (west). If LHA is greater than 180°, t is 360°- LHA
+                                                                                                and is labeled E (east).
+                                   The following variables are needed to compute the al-
+                              titude and azimuth:
+                                                                                                Example 2: The GHA is 168°42.6'; observations are made
+                                  1. Latitude (L).                                              at (1) long. 137°24.6'W, and (2) long. 158°24.7'E.
+                                  2. Declination (d).                                           Required: The aλ providing whole degrees of LHA and t.
+                                  3. Local hour angle (LHA) or meridian angle (t).
+                                                                                                Solution:
+                                   Except for declination, these variables are dependent            (1) GHA 168° 42.6'           (2) GHA 168° 42.6'
+                              upon the position from which the altitude and azimuth are                   aλ 137° 42.6'W              aλ 158° 17.4'E
+                              to be computed for the time of the observation. Although                  LHA 31° 00.0'                LHA 327° 00.0'
+                              the dead reckoning or estimated position can be used, un-                    t 31° 00.0'W                t 33° 00.0'E
+
+                                                                                                                                                          279
+

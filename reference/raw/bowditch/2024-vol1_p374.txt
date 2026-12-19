@@ -1,0 +1,37 @@
+362                                                  SIGHT REDUCTION
+
+
+
+
+                               Figure 2009b. Data from main tables and Interpolation Table.
+
+2010. Complete Solution by Pub. No. 229 and Nautical                                           Sextant
+Almanac                                                             Body            UTC                        SHA        Declination
+                                                                                              Altitude
+                                                                  Spica       8h24m03s        33° 01.3'    158° 22.6'      11° 17.4'
+      The complete solution includes all of the parts listed in
+Section 2000. Because of the various alternatives available       Regulus     8h29m58s        37° 13.3'    207° 35.1'      11° 35.1'
+for the separate parts, a large number of variations might be     Procyon     8h35m59s        34° 57.2'    244° 51.6'        5° 51.6'
+used in the complete solution.                                                  h    m    s
+                                                                  Canopus 8 41 55             52° 18.9'    263° 53.1'      52° 53.1'
+      It is good practice to have a standard work form. The
+first step should then be to fill in the known information. If        Table 2010a. Example positions for Spica, Regulus,
+the solution for observed altitude is made first, this value                       Procyon, and Canopus.
+can then be copied in the main solution, so that it will be
+ready for comparison when He is determined. The best              2011. High Altitude Sights
+form to use is that which the individual navigator finds most           High altitude sights are usually avoided for at least two
+logical and least likely to result in errors.                     reasons. First, bodies near the zenith are difficult to
+      Some navigators include a time diagram in the form as       observe. A star or planet is difficult to “bring down” to the
+a check both on the time and meridian angle computation.          horizon. It is not always easy to determine the azimuth
+                                                                  accurately, and when near the zenith, a body may be chang-
+Example: On June 2, 2024, the 1742 dead reckoning posi-           ing azimuth rapidly. On the other hand, such observations
+tion of a ship is lat. 41°10'S, long. 128°00'E. The ship is on    are little affected by astronomical refraction. The second
+course 315°, speed 20 knots. Observations are made from a         reason for avoiding high altitudes is one of geometry. As
+height of eye of 31 feet using a sextant having an index cor-     the altitude increases, the radius of the circle of position
+rection of -1.0' (1.0' on the arc) as indicated below. Deter-     decreases. For a body near the zenith, the radius is so small
+mine the 1742 fix.                                                that the use of a straight line to approximate the circle may
+Solution:                                                         introduce serious error.
+See Table 2010a, Table 2010b, and Figure 2010.                          With higher altitudes, it is good practice to avoid use of lines
+                                                                  of position extending a considerable distance from the azimuth
+Answer: 1724 fix: Lat 40° 42'S, Long. 128° 13.5'E.                line. Since the decrease in radius is gradual, there is no one alti-
+

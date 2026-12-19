@@ -1,0 +1,46 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+!/dotnet/**/*.csproj
+*.suo
+*.user
+*.pidb
+*.booproj
+*.pdb
+*.mdb
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+/Assets/Plugins/Editor/JetBrains*
+.vs/
+.idea/
+.vscode/
+.gradle/
+# dotnet
+/dotnet/**/bin/
+/dotnet/**/obj/
+/dotnet/**/TestResults/
+# local artifacts
+/artifacts/
+/reference/pdf/
+test-results*.xml
+.DS_Store
+__pycache__/
+*.pyc
+# kept locally, not published
+/NOTES.md
+/reference/raw/almanac/
+/reference/raw/visibility/crumey2014_excerpts.txt
+/reference/raw/visibility/patat2006_excerpts.txt
+/reference/raw/refraction/

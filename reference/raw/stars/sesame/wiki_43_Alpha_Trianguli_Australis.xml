@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpha Trianguli Australis</name>
+  <!-- Q130137 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 200ms [200] -->
+    <oid>3400251</oid>
+    <oname>* alf TrA</oname>
+    <otype>*</otype>
+    <jpos>16:48:39.89 -69:01:39.7</jpos>
+    <jradeg>252.166229507</jradeg>
+    <jdedeg>-69.027711847</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>1.32</errRAmas><errDEmas>0.97</errDEmas>
+    <pm>
+      <v>36.34</v><e>0.19</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>150.3</pa>
+      <pmRA>17.99</pmRA><epmRA>0.15</epmRA>
+      <pmDE>-31.58</pmDE><epmDE>0.11</epmDE>
+    </pm>
+    <plx><v>8.35</v><e>0.15</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-3.00</v><e>0.1</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>K2III_Ba1</spType><spNum>0.00020800.0020.0000000000000000</spNum>
+    <alias>1RXS J164840.4-690138</alias>
+    <alias>2MASS J16483989-6901398</alias>
+    <alias>2XMM J164840.1-690139</alias>
+    <alias>* alf TrA</alias>
+    <alias>CPC 21.1 3219</alias>
+    <alias>CPD-68 2822</alias>
+    <alias>FK5 625</alias>
+    <alias>GC 22558</alias>
+    <alias>GCRV 9640</alias>
+    <alias>GEN# +1.00150798</alias>
+    <alias>HD 150798</alias>
+    <alias>HIC 82273</alias>
+    <alias>HIP 82273</alias>
+    <alias>HR 6217</alias>
+    <alias>IRAS 16433-6856</alias>
+    <alias>[L91b] 270</alias>
+    <alias>N30 3745</alias>
+    <alias>NAME Atria</alias>
+    <alias>PLX 3802</alias>
+    <alias>PLX 3802.00</alias>
+    <alias>PPM 362330</alias>
+    <alias>SAO 253700</alias>
+    <alias>SKY# 30264</alias>
+    <alias>TD1 19468</alias>
+    <alias>TIC 364216056</alias>
+    <alias>TYC 9275-3641-1</alias>
+    <alias>UBV 14160</alias>
+    <alias>UBV M 21635</alias>
+    <alias>WDS J16487-6902A</alias>
+    <alias>WEB 13888</alias>
+    <alias>** WFC 179A</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:38:27z)==== -->

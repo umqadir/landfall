@@ -1,0 +1,1063 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celestial Navigation Data for Assumed Position and Time</title>
+    <meta name="description" content="Provides the astronomical information necessary for celestial navigation">
+    <meta name="keywords" content="celestial navigation, star positions">
+
+    <link rel="stylesheet" href="/uswds/css/uswds.min.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/aa.css">
+    <link rel="shortcut icon" href="/img/favicon.ico">
+    <script src="/uswds/js/uswds-init.min.js"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>   
+</head>
+
+<body>
+    
+
+<a class="usa-skipnav" href="#main-content">Skip to main content</a>
+
+
+
+<div class="site-banner usa-banner">
+    <div class="usa-accordion">
+        <header class="usa-banner__header">
+            <div class="usa-banner__inner">
+                <div class="grid-col-auto">
+                    <img class="usa-banner__header-flag" src="/uswds/img/us_flag_small.png" alt="U.S. flag">
+                </div>
+                <div class="grid-col-fill tablet:grid-col-auto">
+                    <p class="usa-banner__header-text">An official website of the United States government</p>
+                    <p class="usa-banner__header-action" aria-hidden="true">Here’s how you know</p>
+                </div>
+                <button class="usa-accordion__button usa-banner__button" aria-expanded="false" aria-controls="gov-banner">
+            <span class="usa-banner__button-text">Here’s how you know</span>
+            </button>
+            </div>
+        </header>
+        <div class="usa-banner__content usa-accordion__content" id="gov-banner">
+            <div class="grid-row grid-gap-lg">
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                    <img class="usa-banner__icon usa-media-block__img" src="/uswds/img/icon-dot-gov.svg" alt="Dot gov">
+                    <div class="usa-media-block__body">
+                        <p>
+                            <strong>The .gov means it’s official.</strong>
+                            <br> Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site.
+                        </p>
+                    </div>
+                </div>
+                <div class="usa-banner__guidance tablet:grid-col-6">
+                    <img class="usa-banner__icon usa-media-block__img" src="/uswds/img/icon-https.svg" alt="Https">
+                    <div class="usa-media-block__body">
+                        <p>
+                            <strong>The site is secure.</strong>
+                            <br> The <strong>https://</strong> ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="usa-overlay"></div>
+<header class="usa-header site-header site-header-dark" role="banner">
+    <div class="usa-navbar site-header-navbar">
+        <div class="usa-logo site-logo" id="logo">
+            <em class="usa-logo__text">
+                <a class="margin-right-05" href="/" title="Home" aria-label="USNO Astronomical Applications Home">
+                <span aria-hidden="true" class="site-title-short">AA Dept</span>
+                <span class="site-title">Astronomical Applications Department</span>
+                </a>
+            </em>
+        </div>
+        <div class="urania-logo-container">
+            <a href="https://www.cnmoc.usff.navy.mil/usno/">
+                <img class="urania-logo" src="/graphics/urania_logo_circle.png" alt="Urania Logo">
+            </a>
+        </div>
+        <button class="usa-menu-btn">Menu</button>
+    </div>
+
+</header>
+<nav class="site-nav-secondary sticky">
+    <ul>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/index"><span>Main</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item is-current" >
+        <a class="usa-current" href="/data/index"><span>Data Services</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/faq/index"><span>Information Center</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/publications/index"><span>Publications</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/software/index"><span>Software</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/about/index"><span>About Us</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/sitemap/"><span>Site Map</span></a>
+        </li>
+        
+    </ul>
+</nav>
+    
+
+<nav role="navigation" aria-label="Mobile Navigation" class="usa-nav site-nav sidenav-mobile">
+    <div class="usa-nav__inner"><button class="usa-nav__close"><img src="/uswds/img/close.svg" role="img" alt="close"></button>
+    <ul class="usa-nav__primary">
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/index"><span>Main</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item is-current" >
+        <a class="usa-current" href="/data/index"><span>Data Services</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/faq/index"><span>Information Center</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/publications/index"><span>Publications</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/software/index"><span>Software</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/about/index"><span>About Us</span></a>
+        </li>
+        
+        <li class="usa-nav__primary-item " >
+        <a class="" href="/sitemap/"><span>Site Map</span></a>
+        </li>
+        
+    </ul>
+</nav>
+
+
+<main class="usa-layout-docs usa-section" id="main-content">
+    <div class="grid-container">
+        <div class="grid-row grid-gap">
+            <aside class="usa-layout-docs__sidenav desktop:grid-col-3">
+                <nav aria-label="Secondary navigation">
+                    <ul class="usa-sidenav"> 
+                         
+
+
+
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/index">
+            <span><strong>Data Services</strong></span></a>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Rise/Set/Transit/Twilight Data</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/RS_OneDay">
+            <span>Complete Sun and Moon Data for One Day</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/RS_OneYear">
+            <span>Table of Sunrise/Sunset, Moonrise/Moonset, or Twilight Times for an Entire Year</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/mrst">
+            <span>Rise/Set/Transit Times for Major Solar System Objects and Bright Stars</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Dur_OneYear">
+            <span>Duration of Daylight and Darkness Table for One Year</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Phases of the Moon</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/MoonPhases">
+            <span>Dates of Primary Phases of the Moon</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/MoonFraction">
+            <span>Fraction of the Moon Illuminated</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Eclipses and Transits</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a href="http://astro.ukho.gov.uk/eclbin/query_usno.cgi"><span>Eclipses Online Portal</span></a>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/UpcomingEclipses">
+            <span>Eclipses of the Sun and Moon</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Eclipse2017">
+            <span>2017 August 21 Total Solar Eclipse</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Eclipse2023">
+            <span>2023 October 14 Annular Solar Eclipse</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Eclipse2024">
+            <span>2024 April 8 Total Solar Eclipse</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/SolarEclipses">
+            <span>Solar Eclipse Computer</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/LunarEclipse">
+            <span>Lunar Eclipse Computer</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/UpcomingTransits">
+            <span>Transits of Mercury and Venus</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Transit">
+            <span>Transit Computer</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Positions of Selected Celestial Objects</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/AltAz">
+            <span>Altitude and Azimuth of the Sun or Moon During One Day</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/ssconf">
+            <span>Topocentric Configuration of Major Solar System Bodies</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/geocentric">
+            <span>Geocentric Positions of Major Solar System Objects and Bright Stars</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/topocentric">
+            <span>Topocentric Positions of Major Solar System Objects and Bright Stars</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Dates and Times</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Earth_Seasons">
+            <span>Earth&#39;s Seasons - Equinoxes, Solstices, Perihelion, and Aphelion</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/JulianDate">
+            <span>Julian Date Converter</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/siderealtime">
+            <span>Sidereal Time</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/daylight_time">
+            <span>Daylight Saving Time</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Celestial Navigation</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="usa-current" 
+            href="/data/celnav">
+            <span>Celestial Navigation Data for Assumed Position and Time</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+
+ 
+    
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/Nav_Star_Chart">
+            <span>Navigational Star Chart</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <strong><span>Documentation</span></strong>
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/api">
+            <span>API Documentation</span></a>
+        
+        
+    </li>
+    
+
+ 
+    
+    
+    <li class="usa-sidenav__item">
+        
+            <a class="" 
+            href="/data/help">
+            <span>Printing and Exporting Data</span></a>
+        
+        
+    </li>
+    
+
+
+
+
+
+     
+                     </ul>
+                </nav>
+            </aside>
+            <div class="usa-layout-docs__main desktop:grid-col-9 usa-prose">
+                <div>
+                
+
+<h1>Celestial Navigation Data for Assumed Position and Time</h1>
+
+<p class="usa-intro">This data service provides all the astronomical information necessary to
+    plot navigational lines of position from observations of the altitudes of celestial
+    bodies.  Simply fill in the form below and click on the <strong>"Get Data"</strong>
+    button at the end of the form.</p>
+    
+    <p>The output table gives both almanac data and
+    altitude corrections for each celestial body that is above the horizon
+    at the place and time that you specify.  Sea-level observations are
+    assumed.  The almanac data consist of Greenwich hour angle (GHA),
+    declination (Dec), computed altitude (Hc), and computed azimuth (Zn).
+    The altitude corrections consist of atmospheric refraction (Refr),
+    semidiameter (SD), parallax in altitude (PA), and the sum of the altitude corrections
+    (Sum&nbsp;=&nbsp;Refr&nbsp;+&nbsp;SD&nbsp;+&nbsp;PA).  The SD and PA values are
+    zero for stars.  The SD values are non-zero only for the Sun and Moon; for all other objects, 
+    it is assumed that the center of light is observed.</p>
+    
+    <p>The assumed position that you enter below can be your best estimate
+    of your actual location (e.g., your DR position); there is no need to round
+    the coordinate values, since all data is computed specifically for the exact
+    position you provide without any table lookup.</p>
+
+    
+<p>Use the buttons under <b>Location</b> to find coordinates of cities or towns in the U.S. or its territories, 
+or to convert between Degrees-Minutes-Seconds (DMS) and Decimal Degrees.</p>
+
+    
+    <p>Data can be produced for any date and time from year 1800 through year
+        2050.</p>
+    
+    <p>Be sure to check <a href="/data/celnav#notes">Notes on
+    the Data</a>, located after the form.</p>
+    
+    <hr>
+    <a name="form"></a>
+    
+   <!-- The Modal -->
+   <div id="usa-location-modal" class="modal">
+
+        <!-- Modal content -->
+        <div class="modal-content">
+         <div class="usa-alert usa-alert--slim" id="location-message" style="display: none">
+            <div class="usa-alert__body">
+               <p class="usa-alert__text"></p>
+            </div>    
+         </div>
+           <form method="GET" action="JavaScript:getUSPlacesInfo()">
+
+            <span class="close">&times;</span>
+            <div class="center">
+              
+
+
+<fieldset class="usa-fieldset">
+    <legend class="usa-legend">US Location</legend>
+    <span class="usa-hint" id="usLocationHint">For example: Washington, DC</span>
+    <div class="usa-us-location">
+        <div class="usa-form-group usa-form-group--city">
+            <label class="usa-label usa-label--city" for="city">City</label>
+            <input class="usa-input usa-input--city" id="city" name="city" type="text" aria-describedby="usLocationHint" maxlength="32">
+        </div>
+        <div class="usa-form-group usa-form-group--state">
+            <label class="usa-label" for="state">State or Territory</label>
+            <select name="state" class="usa-select" id="state">
+                    <option value>- Select -</option>
+                    
+                    <option value="AL">Alabama</option>
+                    
+                    <option value="AK">Alaska</option>
+                    
+                    <option value="AS">American Samoa</option>
+                    
+                    <option value="AZ">Arizona</option>
+                    
+                    <option value="AR">Arkansas</option>
+                    
+                    <option value="CA">California</option>
+                    
+                    <option value="CO">Colorado</option>
+                    
+                    <option value="CT">Connecticut</option>
+                    
+                    <option value="DE">Delaware</option>
+                    
+                    <option value="DC">District of Columbia</option>
+                    
+                    <option value="FL">Florida</option>
+                    
+                    <option value="GA">Georgia</option>
+                    
+                    <option value="GU">Guam</option>
+                    
+                    <option value="HI">Hawaii</option>
+                    
+                    <option value="ID">Idaho</option>
+                    
+                    <option value="IL">Illinois</option>
+                    
+                    <option value="IN">Indiana</option>
+                    
+                    <option value="IA">Iowa</option>
+                    
+                    <option value="KS">Kansas</option>
+                    
+                    <option value="KY">Kentucky</option>
+                    
+                    <option value="LA">Louisiana</option>
+                    
+                    <option value="ME">Maine</option>
+                    
+                    <option value="MD">Maryland</option>
+                    
+                    <option value="MA">Massachusetts</option>
+                    
+                    <option value="MI">Michigan</option>
+                    
+                    <option value="MN">Minnesota</option>
+                    
+                    <option value="MS">Mississippi</option>
+                    
+                    <option value="MO">Missouri</option>
+                    
+                    <option value="MT">Montana</option>
+                    
+                    <option value="NE">Nebraska</option>
+                    
+                    <option value="NV">Nevada</option>
+                    
+                    <option value="NH">New Hampshire</option>
+                    
+                    <option value="NJ">New Jersey</option>
+                    
+                    <option value="NM">New Mexico</option>
+                    
+                    <option value="NY">New York</option>
+                    
+                    <option value="NC">North Carolina</option>
+                    
+                    <option value="ND">North Dakota</option>
+                    
+                    <option value="MP">N. Mariana Islands</option>
+                    
+                    <option value="OH">Ohio</option>
+                    
+                    <option value="OK">Oklahoma</option>
+                    
+                    <option value="OR">Oregon</option>
+                    
+                    <option value="PA">Pennsylvania</option>
+                    
+                    <option value="PR">Puerto Rico</option>
+                    
+                    <option value="RI">Rhode Island</option>
+                    
+                    <option value="SC">South Carolina</option>
+                    
+                    <option value="SD">South Dakota</option>
+                    
+                    <option value="TN">Tennessee</option>
+                    
+                    <option value="TX">Texas</option>
+                    
+                    <option value="UT">Utah</option>
+                    
+                    <option value="VT">Vermont</option>
+                    
+                    <option value="VI">Virgin Islands</option>
+                    
+                    <option value="VA">Virginia</option>
+                    
+                    <option value="WA">Washington</option>
+                    
+                    <option value="WV">West Virginia</option>
+                    
+                    <option value="WI">Wisconsin</option>
+                    
+                    <option value="WY">Wyoming</option>
+                    
+                    </select>
+        </div>
+    </div>
+</fieldset>
+
+              <br>
+              <button type="button" class="usa-button" id="import-usa-loc-data">Import Data</button>
+              
+              <p>The place name you enter above must be a city or town in the U.S. The place's location will be retrieved from a list of over 22,000 places. Either upper- or lower-case letters or a combination can be used. Spell out place name prefixes, as in "East Orange", "Fort Lauderdale", "Mount Vernon", etc. The only exception is "St.", which is entered as an abbreviation with a period, as in "St. Louis". You need only enter as many characters as will unambiguously identify the place. </p>
+            </div>
+           </form>
+        </div>
+     
+        </div>
+     <!-- The Modal -->
+ <div id="dms-location-modal" class="modal">
+
+        <!-- Modal content -->
+        <div class="modal-content">
+           <div class="usa-alert usa-alert--slim" id="dms-message" style="display: none">
+            <div class="usa-alert__body">
+               <p class="usa-alert__text"></p>
+            </div>
+          </div>
+           <form>
+            <span class="close">&times;</span>
+            <div class="center">
+              
+<fieldset class="usa-fieldset">
+    <legend class="usa-legend">Location</legend>
+    <span class="usa-hint" id="dmsLocationHint">Coordinates in DMS. For example: Latitude: 38° 15' 42", Longitude: -77° 56' 34"</span>
+    <div class="input-location" style="display: block;">
+        <div style="display: inline-block;">
+            <label class="usa-label usa-label--latitude" for='latitude'>Latitude (North Positive)</label>
+            <div class="usa-form-group usa-form-group--latd">
+                <label class="usa-label usa-label--latdeg" for="latdeg">°</label>
+                <input class="usa-input usa-input--latdeg" id="latdeg" name="latdeg" type="number" aria-describedby="dmsLocationHint" aria-label="Latitude Degrees" maxlength="3" value='0' min="-90" max="90">
+            </div>
+            <div class="usa-form-group usa-form-group--latm">
+                <label class="usa-label usa-label--latmin" for="latmin">'</label>
+                <input class="usa-input usa-input--latmin" id="latmin" name="latmin" type="number" aria-describedby="dmsLocationHint" aria-label="Latitude Minutes" maxlength="2"  value='0' min="0" max="59">
+            </div>
+            <div class="usa-form-group usa-form-group--lats">
+                <label class="usa-label usa-label--latsec" for="latsec">"</label>
+                <input class="usa-input usa-input--latsec" id="latsec" name="latsec" type="number" aria-describedby="dmsLocationHint" aria-label="Latitude Seconds" maxlength="4"  value='0' min="0.0" max="59.9">
+            </div>
+        </div>
+        <div>
+            <label class="usa-label usa-label--longitude">Longitude (East Positive)</label>
+            <div class="usa-form-group usa-form-group--lond">
+                <label class="usa-label usa-label--londeg" for="londeg">°</label>
+                <input class="usa-input usa-input--londeg" id="londeg" name="londeg" type="number" aria-describedby="dmsLocationHint" aria-label="Longitude Degrees" maxlength="4"  value='0' min="-180" max="180">
+            </div>
+            <div class="usa-form-group usa-form-group--lonm">
+                <label class="usa-label usa-label--lonmin" for="lonmin">'</label>
+                <input class="usa-input usa-input--lonmin" id="lonmin" name="lonmin" type="number" aria-describedby="dmsLocationHint" aria-label="Longitude Minutes" maxlength="2"  value='0' min="0" max="59">
+            </div>
+            <div class="usa-form-group usa-form-group--lons">
+                <label class="usa-label usa-label--lonsec" for="lonsec">"</label>
+                <input class="usa-input usa-input--lonsec" id="lonsec" name="lonsec" type="number" aria-describedby="dmsLocationHint" aria-label="Longitude Seconds" maxlength="4"  value='0' min="0.0" max="59.9">
+            </div>
+        </div>
+    </div>
+</fieldset>
+
+              <br>
+              <button type="button" class="usa-button" id="import-dms-loc-data">Import Data</button>
+              
+            </div>
+           </form>
+
+        </div>
+     
+        </div>
+    <form method="get" target="_self" action="/calculated/celnav">
+    <input type="hidden" name="ID" value="AA">
+    
+    <p>Use <a href="/faq/UT">UT</a> (Universal Time).
+    Specifically, the program assumes UT1.</p>
+    
+    <p>   
+<fieldset class="usa-fieldset">
+  <legend class="usa-legend"><label>Date</label></legend>
+  <span class="usa-hint" id="dateHint">Format: YYYY-MM-DD</span>
+  <div class="usa-form-group--date">    
+    <input data-provide="datepicker" id="date" name="date" data-date-format="YYYY-MM-DD" type="date" value=2026-11-23 min="1700-01-01" max="2100-12-31">
+  </div>
+</fieldset>
+</p>  
+    <p>
+
+<fieldset class="usa-fieldset">
+    <legend class="usa-legend">Time (UT1)</legend>
+    <span class="usa-hint" id="timeHint">Format HH:MM:SS.S </span>
+    <div class="usa-form-group usa-form-group--time-s">
+        <input aria-describedby="timeHint" aria-label="Time Input" class="usa-input usa-input--inline" id="time" name="time" required step="0.1" type="time" value="23:40:38">
+    </div>
+</fieldset>
+</p>  
+    <p>   
+
+
+<fieldset class="usa-fieldset">
+    <legend class="usa-legend">Location</legend>
+    <span class="usa-hint" id="locationHint">Coordinates in decimal degrees,  North and East are positive. For example: 38.9072, -77.0369 </span>
+    <div class="input-location">
+        <div class="usa-form-group usa-form-group--lat">
+        <label class="usa-label" for="lat">Latitude</label>
+        <input aria-describedby="locationHint" class="usa-input usa-input--inline" id="lat" max="90.0" min="-90.0" name="lat" step="0.0001" type="number" value="0.0000">
+        </div>
+        <div class="usa-form-group usa-form-group--lon">
+        <label class="usa-label" for="lon">Longitude</label>
+        <input aria-describedby="locationHint" class="usa-input usa-input--inline" id="lon" max="180.0" min="-180.0" name="lon" step="0.0001" type="number" value="0.0000">
+        </div>
+        
+        <div><button type="button" class="usa-button usa-button--outline" id="get-usa-loc-info" aria-label="Use this button if you want to input City and State Name rather than geographic coordinates for location." style="display: block;">Need USA Location?</button>
+       
+        <button type="button" class="usa-button usa-button--outline" id="get-dms-loc-info" aria-label="Use this button if you want to input degree minutes seconds rather than decimal degrees for location." style="display: block;">Prefer DMS Input?</button></div>
+       
+    </div>
+    <br>
+    <legend class="usa-legend">Location Label</legend>
+    <span class="usa-hint" id="locLabelHint">Custom label for printed output. For example: Washington, DC</span>
+    <div class="input-loc-label" style="vertical-align: middle;">
+        <input aria-describedby="locLabelHint" aria-label="location label" class="usa-input" id="label" name="label" type="text" value=""><!--&nbsp;<button type="button" class="usa-button usa-button--outline" id="get-usa-loc-coords" onclick="JavaScript:getUSPlacesCoords()" style="display: block;">Update Location Coordinates</button>-->
+    </div>
+    <br>
+    
+<span>Need coordinates?&nbsp; Try
+    
+
+<a href='http://geonames.nga.mil/gns/html/' target="_blank" rel="noreferrer">NGA's GEOnet Names Server (GNS)</a>
+
+
+    <br>Need U.S. coordinates?&nbsp; Try the
+    
+
+<a href='https://www.usgs.gov/core-science-systems/ngp/board-on-geographic-names' target="_blank" rel="noreferrer">USGS Geographic Names Information System (GNIS)</a>
+
+.</span>
+
+</fieldset>
+
+        <strong>(Enter best-estimate sea level coordinates)</strong></p>
+    <p><input class="usa-button" id="submit" name="submit" type="submit" value="Get Data"></p>
+    </form>
+    
+    <hr>
+    <div class="notes">
+    <a name="notes"></a>
+    <h3>Notes on the Data:</h3>
+    
+    <p>Data are shown for the navigational stars and planets only if their
+    computed geocentric altitude, Hc, is equal to or greater than
+    +1&deg; at the place and time specified.  Almanac data for the Sun is
+    shown if its Hc is greater than -12&deg;, the limit for nautical
+    twilight (this is intended as an aid in judging the brightness of the
+    sky).  Almanac data for the Moon is shown if its Hc is greater than
+    -3&deg;; when data for the Moon is shown, a note on its phase
+    appears at the end of the table.</p>
+    
+    <p>Data are shown for objects above the horizon without regard to
+    whether observations of them are practical.  For example, daytime data for
+    stars and data for objects that may be too close to the Sun for observation
+    are listed.</p>
+    
+    <p>The GHA of Aries is always shown at the end of the list of objects.</p>
+    
+    <p>The data are color-coded as follows:  Data for solar system objects
+    are shown in <span class="red"><strong>red</strong></span> and always appear first in the
+    table.  Data for the stars that are listed in <em>Sight Reduction Tables
+    for Air Navigation</em> Vol.&nbsp;1 (Selected Stars)
+    (
+
+<a href='https://msi.nga.mil/Publications/SRTAir' target="_blank" rel="noreferrer">Pub. No. 249</a>
+
+,
+    
+
+<a href='http://astro.ukho.gov.uk/nao/publicat/ap3270.html' target="_blank" rel="noreferrer">AP3270</a>
+
+) are shown in <span
+    class="blue"><strong>blue</strong></span> providing that their Hc values are between 15 and
+    65&deg;; otherwise they are shown in <strong>black</strong>.  Data for the other
+    navigational stars are also shown in <strong>black</strong>.  Data for Polaris and the
+    GHA of Aries are shown in <span class="seagreen"><strong>green</strong></span>.</p>
+    
+    <p>The altitude corrections are intended for use during sight reduction.
+    For a given object, to obtain the observed altitude (Ho), the sum of the
+    altitude corrections (in the rightmost column) is added to the apparent
+    altitude (ha), which is itself obtained from the sextant altitude (hs) by
+    removing instrumental and dip (height of eye) corrections.  That
+    is, <strong>Ho = ha&nbsp;+&nbsp;Sum</strong>.  Then Ho can be compared to Hc to
+    obtain the altitude intercept in the usual way.  The altitude
+    correction values strictly apply only in the case where the observations
+    were in fact made from the assumed position, and, for the Sun or Moon, the lower limb of the object was observed.  Generally, however,
+    these corrections are weak functions of altitude and can therefore be
+    applied, with some small error, to sights made close to the assumed
+    position.  The first of the listed corrections, refraction, applies to
+    sea level observations made under standard atmospheric conditions.  The
+    SD correction for the Moon includes augmentation.</p>
+    
+    <p>The data for Venus has been corrected for phase, as in the Nautical Almanac, 
+        assuming the center of light is observed.</p>
+    
+    <p>The tabulated data can also be used for observation planning, where a
+    prediction of the apparent altitude (ha) may be formed by subtracting
+    the sum of the altitude corrections (in the rightmost column) from the computed
+    altitude: <strong>ha&nbsp;(predicted) = Hc&nbsp;-&nbsp;Sum</strong>.  In many cases, the
+    sum of the altitude corrections is negative, so that ha&nbsp;(predicted) will
+    be greater than Hc.</p>
+
+    
+<h4>Application Programming Interface</h4>
+   <p>This data service uses one of our Application Programming Interfaces (APIs). The API returns data in JavaScript Object Notation (JSON) format for users who wish to manipulate data into a customized format. For more information on the API, please see the <a href="/data/api">documentation page</a>.</p>
+
+
+
+                </div>
+            </div>
+        </div> 
+    </div>
+</main>
+ 
+
+<footer class="usa-footer usa-footer--slim">
+    <div class="usa-footer">
+      <div class="usa-footer grid-row">
+        <div class="mobile-lg:grid-col-12 bg-gold padding-y-1 line-height-sans-3 font-lang-4">
+          <nav class="usa-footer__nav" aria-label="Footer navigation">
+            <ul class="grid-row grid-gap">
+              <li class="mobile-lg:grid-col-6 desktop:grid-col-3 usa-footer">
+                <p class="usa-footer">This is an official 
+
+<a href='https://www.navy.mil' target="_blank" rel="noreferrer">U.S. Navy</a>
+
+ Web site</p>
+              </li>
+              <li class="mobile-lg:grid-col-6 desktop:grid-col-7 usa-footer">
+                <p class="usa-footer">
+                  Hyperlinks do not constitute endorsement by the U.S. Navy of non-U.S.Government sites or the information, products, or services contained therein.
+                </p>
+              </li>
+              <li class="mobile-lg:grid-col-6 desktop:grid-col-2 usa-footer">
+                <p><a class="usa-footer" href="/about/PrivacyNotice">Privacy and Security Notice</a></p>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </footer> 
+
+
+
+<script src="/js/aa.js"></script>
+<script src="/uswds/js/uswds.min.js"></script>
+</body>
+
+</html>

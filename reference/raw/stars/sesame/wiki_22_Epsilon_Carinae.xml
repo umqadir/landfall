@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Epsilon Carinae</name>
+  <!-- Q130055 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 380ms [380] -->
+    <oid>3048338</oid>
+    <oname>* eps Car</oname>
+    <otype>**</otype>
+    <jpos>08:22:30.83 -59:30:34.1</jpos>
+    <jradeg>125.628480243</jradeg>
+    <jdedeg>-59.509484192</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>4.75</errRAmas><errDEmas>4.48</errDEmas>
+    <pm>
+      <v>33.73</v><e>0.74</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>311</pa>
+      <pmRA>-25.52</pmRA><epmRA>0.51</epmRA>
+      <pmDE>22.06</pmDE><epmDE>0.54</epmDE>
+    </pm>
+    <plx><v>5.39</v><e>0.42</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>11.60</v><e>0.5</e><q>A</q><r>2006AstL...32..759G</r></Vel>
+    <spType>K3:III+B2:V</spType><spNum>0.10021200.0020.1000000000100000</spNum>
+    <alias>2MASS J08223082-5930340</alias>
+    <alias>CCDM J08225-5931AB</alias>
+    <alias>CPC 20 2212</alias>
+    <alias>CPD-59 1032</alias>
+    <alias>* eps Car</alias>
+    <alias>FAUST 2427</alias>
+    <alias>FK5 315</alias>
+    <alias>GC 11463</alias>
+    <alias>GCRV 5546</alias>
+    <alias>GEN# +1.00071129</alias>
+    <alias>GSC 08579-02692</alias>
+    <alias>** HDS 1190</alias>
+    <alias>HIC 41037</alias>
+    <alias>HIP 41037</alias>
+    <alias>HR 3307</alias>
+    <alias>IRAS 08214-5920</alias>
+    <alias>JP11 1671</alias>
+    <alias>N30 1949</alias>
+    <alias>NAME Avior</alias>
+    <alias>NSV 4058</alias>
+    <alias>PPM 336856</alias>
+    <alias>SACS 185</alias>
+    <alias>SAO 235932</alias>
+    <alias>SKY# 15897</alias>
+    <alias>TD1 12403</alias>
+    <alias>TIC 342884451</alias>
+    <alias>UBV 8042</alias>
+    <alias>UBV M 14307</alias>
+    <alias>WDS J08225-5931AB</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:36:14z)==== -->

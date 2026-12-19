@@ -1,0 +1,66 @@
+                                    CALCULATIONS OF CELESTIAL NAVIGATION                                                    269
+
+moonset tables for each day.                                      of the Sun below the horizon may vary considerably from
+     The tabulations are in local mean time (Section 309).        day to day, depending upon the amount of cloudiness and
+On the zone meridian, this is the zone time (ZT). For every       other atmospheric conditions. In general, however, the
+15' of longitude that the observer's position differs from that   most effective period for observing stars and planets occurs
+of the zone meridian, the zone time of the phenomena dif-         when the center of the Sun is between about 3° and 9°
+fers by 1m, being later if the observer is west of the zone       below the celestial horizon. Hence, the darker limit of civil
+meridian, and earlier if he is east of the zone meridian. The     twilight occurs at about the mid point of this period. At the
+local mean time of the phenomena varies with latitude of          darker limit of nautical twilight the horizon is generally too
+the observer, declination of the body, and hour angle of the      dark for good observations. At the darker limit of astronom-
+body relative to that of the mean Sun.                            ical twilight (center of the Sun 18° below the celestial hori-
+                                                                  zon) full night has set in. Time of twilight’s approximate
+712. Finding Time of Sunrise and Sunset                           value can be determined by extrapolation (Section 205) in
+                                                                  the Nautical Almanac, noting that the duration of the differ-
+     In the Nautical Almanac, enter the table on the daily        ent kinds of twilight is not proportional to the number of de-
+page, and extract the LMT for the tabulated latitude next         grees of depression at the darker limit. More precise deter-
+smaller than the observer's latitude (unless this is an exact     mination of the time at which the center of the Sun is any
+tabulated value). Apply a correction from table I on alma-        given number of degrees below the celestial horizon can be
+nac page xxxii to interpolate for latitude, determining the       determined by a large-scale diagram on the plane of the ce-
+sign of the correction by inspection. Then convert LMT to         lestial meridian (Appendix G).
+ZT by means of the difference in longitude (dλ) between                The method of finding the darker limit of twilight is the
+the local and zone meridians.                                     same as that for sunrise and sunset.
+
+Example: Find the zone time of sunrise and sunset at lat.         Example: Find the zone time of beginning of morning nau-
+43°31.4'N, long 36°14.3'W on June 1, 2024.                        tical twilight and ending of evening nautical twilight at lat.
+                                                                  21°54.7'S, long 109°04.2'E on June 1, 2024.
+Solution:
+                     L 43° 31.4'N June                            Solution:
+                     λ 36° 14.3'W                                                      L 21°54.7'S June 1
+                                                                                       λ 109°04.2'E
+DR latitude lies between tabular latitudes 40°N and 45°N
+in the Nautical Almanac.                                          DR latitude lies between tabular latitudes 20°S and 30°S in
+                                                                  the Nautical Almanac.
+                Sunrise                   Sunset
+            40° 0434                  40° 1922                            Nautical Twilight   Nautical Twilight
+  (5°/-17m) T I (-) 10 (5°/+17m) T I (+) 10                               20°S 0537           20°S 1819
+          LMT 0424             LMT 1932                           (10°/-15m)T I (+) 3 (10°/+15m)T I (-) 3
+            dλ (+) 25             dλ (+) 25                               LMT 0540            LMT 1816
+           ZT 0449              ZT 1957                                    dλ (-) 16            dλ (-) 16
+                                                                           ZT 0524             ZT 1800
+     Table I is to be entered, in the appropriate column on
+the left, with the difference between true latitude and the
+                                                                  714. Finding Time of Moonrise and Moonset
+nearest tabular latitude which is less than the true latitude.
+In this example, that it 3° 31.4' which would take you to the
+                                                                       Finding the time of moonrise and moonset is similar to
+row for 3° 30.0'; and with the argument at the top which is
+                                                                  finding the time of sunrise and sunset, with one important
+the nearest value of the difference between the times for the
+                                                                  difference. Because of the Moon's rapid change of declina-
+tabular latitude and the next higher one. In this example,
+                                                                  tion, and its fast eastward motion relative to the Sun, the
+the differences are -16 minutes and +17 minutes, respec-
+                                                                  time of moonrise and moonset varies considerably from day
+tively. Both of these would land you in the column for 15m        to day. These changes of position on the celestial sphere
+and thus a correction of 10m.                                     (Appendix G) are continuous, as moonrise and moonset
+                                                                  occur successively at various longitudes around the Earth.
+713. Finding Time of Twilight                                     Therefore, the change in time is distributed over all longi-
+                                                                  tudes. For ordinary purposes of navigation, it is sufficiently
+     Morning twilight ends at sunrise, and evening twilight       accurate to interpolate between consecutive moonrises or
+begins at sunset. The time of the darker limits of both civil     moonsets at the Greenwich meridian. Since apparent mo-
+and nautical twilights (center of the Sun 6° and 12°, respec-     tion of the Moon is westward, relative to an observer on the
+tively, below the celestial horizon) is given in the Nautical     Earth, interpolation in west longitude is between the phe-
+Almanac. The brightness of the sky at any given depression        nomenon on the given date and the following one. In east
+

@@ -1,0 +1,80 @@
+SOURCE: P. M. Janiczek and J. A. DeYoung, "Computer Programs for Sun and Moon Illuminance With Contingent Tables and
+        Diagrams", U.S. Naval Observatory Circular No. 171, Washington 1987 (approved for public release; DTIC ADA182110).
+        Scan: https://archive.org/details/DTIC_ADA182110
+        File: https://archive.org/download/DTIC_ADA182110/DTIC_ADA182110.pdf  (saved locally as
+              reference/pdf/visibility/usno_circ171.pdf, git-ignored)
+        SHA-256 of PDF: e8358e9fa3e8a3b408b4077d79a0c814123e09e5a55965796d2f7f791dbfeb85
+        Retrieved 2026-11-23 (UTC).
+METHOD: archive.org OCR text (DTIC_ADA182110_djvu.txt) for the located passages, every line proof-read against the page
+        image rendered with pdftoppm at 110-150 dpi and OCR errors corrected by hand (e.g. OCR "IS-133775" is printed
+        "IS=133775", OCR "/\.632" is a printed caret "^.632"). Page numbers: PDF page / printed page.
+        "[...]" marks text left out.
+
+======================================================================== PDF page 10 (Section I, definitions: Twilight)
+
+Thus, civil twilight begins in the morning and ends at sunrise or begins at sunset and ends in the evening when the Sun
+is geometrically six degrees below the local horizon. Before morning civil twilight and after evening civil twilight,
+artificial illumination is ordinarily required. Nautical twilight begins in the morning and ends in the evening when
+the Sun is geometrically 12 degrees below the horizon. As the name implies, the principal use of the term nautical
+twilight is in navigational astronomy, and during the intervals between civil twilight and nautical twilight the
+brightest stars are visible and the sea horizon is clearly defined. Before morning nautical twilight and after evening
+nautical twilight the horizon is generally not visible and cannot be used as a reference without aided vision.
+Astronomical twilight begins and ends when the Sun is geometrically 18 degrees below the horizon. It is of
+significance principally in observational astronomy and indicates those times when scattered Sunlight on a horizontal
+surface becomes approximately equivalent to the light of the night sky.
+
+======================================================================== PDF page 32 / printed 29 (BASIC routine for personal computers)
+
+970 Z=H*DR
+980 H=H-.95*(N-1)*COS(H*DR)
+990 GOSUB 2160
+1000 GOSUB 2200
+1010 HA=INT(ABS(HA)+.5)*SGN(HA)
+1020 ON N GOTO 1030,1090
+1030 IS=133775.*M/SK
+
+======================================================================== PDF page 33 / printed 30
+
+1090 E=FNARCOS(COS(V-LS)*CB)
+1100 P=.892*EXP(-3.343/((TAN(E/2.))^.632))+.0344*(SIN(E)-E*COS(E))
+1110 P=.418*P/(1.-.005*COS(E)-.03*SIN(Z))
+1120 IL=P*M/SK
+1130 IS=IS+IL+.0005/SK
+[...]
+1170 IL=INT(50.*(1.-COS(E))+.5)
+1180 PRINT" (";IL;"% OF MOON ILLUMINATED)"
+
+======================================================================== PDF page 35 / printed 32
+
+2160 HA=H
+2170 IF H<(-5./6.) THEN GOTO 2190
+2180 HA=H+1./(TAN((H+8.59/(H+4.42))*DR))/60.
+2190 RETURN
+2200 U=SIN(HA*DR)
+2210 X=753.6616
+2220 S=FNARCSIN(X*COS(HA*DR)/(X+1.))
+2230 M=X*(COS(S)-U)+COS(S)
+2240 M=EXP(-.21*M)*U+.0289*EXP(-.042*M)*(1.+(HA+90.)*U/57.29578)
+2250 RETURN
+
+(SK is the sky-condition factor entered by the user, 1 for a clear sky (line 870 'SKY CONDITION = 1,2,3,10').)
+
+======================================================================== Appendix B (Illuminance), printed pp. 129-131
+
+The model for illuminance calculation recognizes three contributions at ground level: the direct rays of the Sun and
+Moon, indirect or skylight and the light of the night sky background. [...] For the direct rays of the Sun or Moon,
+the illuminance is that at the top of the atmosphere, reduced by the scattering and absorption of the mass of air
+along the light path to the surface. To approximate the atmosphere, we have adopted a spherical, homogeneous (or
+constant density) model; and for the air mass, the values determined by Bemporad (3) were fit. [...] The resulting
+expression for the direct rays is then a simple exponential formula, factored by the sine of the altitude to provide
+the horizontal component of illuminance by direct radiation.
+For the light of the sky with direct rays excluded, the second contribution to total illuminance, a purely empirical
+representation was built up from the tables for indirect light provided by Jones and Condit. [...] In order to model
+the situation near rising, setting and twilight, the formulas were extended to fit data collected and reduced by
+Brown (5), which provide light levels for solar altitude ranging from +90 deg. to -90 deg. [...]
+The formula finally adopted in the present work represents the data of the two cited works for altitudes of the Sun
+from the zenith to that of nautical twilight.
+The third component of illuminance, which can vary unpredictably, has been represented by a constant, additive term
+equal to .0003 lux.
+[...] For the phase function, the approximation derived by Lumme and Bowell (6) was adopted [...]
+[Note by transcriber: the appendix states .0003 lux for the night-sky term; the BASIC line 1130 adds .0005 lux.]

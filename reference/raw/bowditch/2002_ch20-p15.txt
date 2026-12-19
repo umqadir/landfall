@@ -1,0 +1,60 @@
+                                                       SIGHT REDUCTION                                                         309
+
+   Body                           Mars                               July 27, 1995, the v factor is 1.1. If no algebraic sign
+   Index Correction               +0.2'                              precedes the v factor, add the resulting correction to the
+   Dip Correction (25 feet)       -4.9'                              tabulated GHA. Subtract the resulting correction only when
+   Sum                            -4.7'                              a negative sign precedes the v factor. Entering the v or d
+   hs                             33° 20.5'                          correction table corresponding to 45 minutes yields a
+   ha                             33° 15.8'                          correction of 0.8'. Remember, because no sign preceded the
+   Altitude Correction            -1.5'                              v factor on the daily pages, add this correction to the
+   Additional Correction          Not applicable                     tabulated GHA. The final GHA is 267°31.4'.
+   Horizontal Parallax            Not applicable
+   Additional Correction for Mars +0.1'                                 Tabulated Declination / d             S 01° 06.1' / 0.6
+   Correction to ha               -1.4'                                 d Correction                          +0.5'
+   ho                             33° 14.4'                             True Declination                      S 01° 06.6'
+
+rections to ha results in an ho of 33° 14.4'.                             Read the tabulated declination directly from the daily
+                                                                     pages of the Nautical Almanac. The d correction factor is
+   Tabulated GHA / v           256°10.6' / 1.1                       listed at the bottom of the planet column; in this case, the
+   GHA Increment               11° 20.0'
+                                                                     factor is 0.6. Note the trend in the declination values for the
+   v correction                +0.8'
+   GHA                         267°31.4'                             planet; if they are increasing during the day, the correction
+                                                                     factor is positive. If the planet’s declination is decreasing
+     The only difference between determining the Sun’s GHA           during the day, the correction factor is negative. Next, enter
+and a planet’s GHA lies in applying the v correction. Calculate      the v or d correction table corresponding to 45 minutes and
+this correction from the v or d correction section of the Incre-     extract the correction for a d factor of 0.6. The correction in
+ments and Correction table in the Nautical Almanac.                  this case is +0.5'.
+Find the v factor at the bottom of the planets’ GHA columns               From this point, reducing a planet sight is exactly the
+on the daily pages of the Nautical Almanac. For Mars on              same as reducing a Sun sight.
+
+                                                   MERIDIAN PASSAGE
+
+      This section covers determining both latitude and              passage for May 16, 1995, is 1156. That is, the Sun crosses the
+longitude at the meridian passage of the Sun, or Local               central meridian of the time zone at 1156 ZT and the observer’s
+Apparent Noon (LAN). Determining a vessel’s latitude at              local meridian at 1156 local time. Next, determine the vessel’s
+LAN requires calculating the Sun’s zenith distance and               DR longitude for the time of meridian passage. In this case, the
+declination and combining them according to the rules                vessel’s 1156 DR longitude is 157° 23.0' W. Determine the time
+discussed below.                                                     zone in which this DR longitude falls and record the longitude
+      Latitude at LAN is a special case of the navigational          of that time zone’s central meridian. In this case, the central
+triangle where the Sun is on the observer’s meridian and the         meridian is 150° W. Enter the Conversion of Arc to Time table
+triangle becomes a straight north/south line. No “solution” is       in the Nautical Almanac with the difference between the DR
+necessary, except to combine the Sun’s zenith distance and           longitude and the central meridian longitude. The conversion for
+its declination according to the rules discussed below.              7° of arc is 28m of time, and the conversion for 23' of arc is
+      Longitude at LAN is a function of the time elapsed since the   1m32s of time. Sum these two times. If the DR position is west
+Sun passed the Greenwich meridian. The navigator must                of the central meridian (as it is in this case), add this time to the
+determine the time of LAN and calculate the GHA of the Sun at        time of tabulated meridian passage. If the longitude difference is
+that time. The following examples demonstrates these processes.      to the east of the central meridian, subtract this time from the
+                                                                     tabulated meridian passage. In this case, the DR position is west
+2010. Latitude at Meridian Passage                                   of the central meridian. Therefore, add 29 minutes and 32
+                                                                     seconds to 1156, the tabulated time of meridian passage. The
+      At 1056 ZT, May 16, 1995, a vessel’s DR position is L          estimated time of LAN is 12-25-32 ZT.
+40° 04.3'N and λ 157° 18.5' W. The ship is on course 200°T                 This first estimate for LAN does not take into account the
+at a speed of ten knots. (1) Calculate the first and second es-      vessel’s movement. To calculate the second estimate of LAN,
+timates of Local Apparent Noon. (2) The navigator actually           first determine the DR longitude for the time of first estimate of
+observes LAN at 12-23-30 zone time. The sextant altitude             LAN (12-25-32 ZT). In this case, that longitude would be 157°
+at LAN is 69° 16.0'. The index correction is +2.1' and the           25.2' W. Then, calculate the difference between the longitude of
+height of eye is 45 feet. Determine the vessel’s latitude.           the 12-25-32 DR position and the central meridian longitude.
+      First, determine the time of meridian passage from the daily   This would be 7° 25.2'. Again, enter the arc to time conversion
+pages of the Nautical Almanac. In this case, the meridian            table and calculate the time difference corresponding to this
+

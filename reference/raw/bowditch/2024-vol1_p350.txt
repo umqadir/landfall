@@ -1,0 +1,60 @@
+338                                                THE ALMANACS
+
+
+On those days on which no moonrise or no moonset occurs,
+the next succeeding one is shown with 24h added to the
+time. Thus, at latitude 60°N the Moon rises at 2335 on May
+24, while the next moonrise occurs 25h13m later, at 0048 on
+May 26. This is listed both as 2448 on May 25 and as 0048
+on May 26 (Figure 1811d). Interpolation for longitude is
+always made between consecutive moonrises or moonsets,
+regardless of the days on which they fall.
+
+                                                                Figure 1811d. Excerpt of moonrise from the Nautical
+                                                                          Almanac for May 24-27, 2024.
+
+                                                                    Beyond the northern limits of the almanacs the values
+                                                              can be obtained from a series of graphs given near the back
+                                                              of the books (pages 322-325 for Nautical Almanac, A153-
+                                                              A157 for Air Almanac). For high latitudes, graphs are used
+                                                              instead of tables because graphs give a clearer picture of
+                                                              conditions, which may change radically with relatively lit-
+  Figure 1811a. Excerpt of moonrise from the Nautical         tle change in position or date. Under these conditions inter-
+             Almanac for July 8-10, 2024.                     polation to practical precision is simpler by graph than by
+                                                              table. In those parts of the graph which are difficult to read,
+                                                              the times of the phenomena’s occurrence are uncertain,
+                                                              being altered considerably by a relatively small change in
+                                                              refraction or height of eye.
+                                                                    On all of these graphs, any given latitude is represented
+                                                              by a horizontal line and any given date by a vertical line. At
+                                                              the intersection of these two lines the duration is read from
+                                                              the curves, interpolating by eye between curves.
+                                                                    The “Semiduration of Sunlight” graph (Figure 1811e)
+                                                              gives the number of hours between sunrise and meridian
+                                                              transit or between meridian transit and sunset. The dot scale
+Figure 1811b. Excerpt from the Nautical Almanac for June      near the top of the graph indicates the LMT of meridian
+                      11-13, 2024.                            transit, the time represented by the minute dot nearest the
+                                                              vertical dateline being used. If the intersection occurs in the
+                                                              area marked “Sun above horizon,” the Sun does not set; and
+                                                              if in the area marked “Sun below horizon,” the Sun does not
+                                                              rise. In Figure 1811e the red line indicates August 25, 2024.
+                                                              On this date, the LMT of meridian passage is 1202. For lat-
+                                                              itudes above 78.5° North, the sun never sets. At a latitude
+                                                              of 74° North, the sun is visible for 18 hours, 9 hours before
+                                                              and after meridian transit.
+                                                                    The “Duration of Twilight” graph (Figure 1811f)
+                                                              gives the number of hours between the beginning of morn-
+                                                              ing civil twilight (center of Sun 6° below the horizon) and
+                                                              sunrise, or between sunset and the end of evening civil twi-
+                                                              light. If the Sun does not rise, but twilight occurs, the time
+                                                              taken from the graph is half the total length of the single
+                                                              twilight period, or the number of hours from beginning of
+                                                              morning twilight to LAN, or from LAN to end of evening
+                                                              twilight. If the intersection occurs in the area marked “con-
+                                                              tinuous twilight or Sunlight,” the center of the Sun does not
+                                                              move more than 6° below the horizon, and if in the area
+ Figure 1811c. Excerpt of moonrise/set from the Nautical      marked “no twilight nor Sunlight,” the Sun remains more
+              Almanac for June 2-5, 2024.                     than 6° below the horizon throughout the entire day. In Fig-
+                                                              ure 1811f the red line indicates August 25, 2024. Above
+                                                              73.5° North there is continuous twilight or sunlight. At
+

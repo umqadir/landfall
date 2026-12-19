@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Alpha Cassiopeiae</name>
+  <!-- Q129996 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 441ms [441] -->
+    <oid>106481</oid>
+    <oname>* alf Cas</oname>
+    <otype>PM*</otype>
+    <jpos>00:40:30.44 +56:32:14.3</jpos>
+    <jradeg>10.12684600769125</jradeg>
+    <jdedeg>56.53732921704277</jdedeg>
+    <refPos>2020yCat.1350....0G</refPos>
+    <errRAmas>0.2199</errRAmas><errDEmas>0.2866</errDEmas>
+    <pm>
+      <v>58.409</v><e>0.565</e><q>A</q><r>2020yCat.1350....0G</r>
+      <pa>122.7</pa>
+      <pmRA>49.126</pmRA><epmRA>0.346</epmRA>
+      <pmDE>-31.595</pmDE><epmDE>0.447</epmDE>
+    </pm>
+    <plx><v>14.0910</v><e>0.4988</e><q>A</q><r>2020yCat.1350....0G</r></plx>
+    <Vel><v>-4.204</v><e>0.0006</e><q>A</q><r>2018A&amp;A...616A...7S</r></Vel>
+    <spType>K0-IIIa</spType><spNum>0.0001F400.001E.0000000000000000</spNum>
+    <alias>* 18 Cas</alias>
+    <alias>2MASS J00403044+5632145</alias>
+    <alias>AAVSO 0034+55</alias>
+    <alias>ADS 561 A</alias>
+    <alias>AG+56 65</alias>
+    <alias>* alf Cas</alias>
+    <alias>BD+55 139</alias>
+    <alias>CCDM J00405+5632A</alias>
+    <alias>CSI+55 139 1</alias>
+    <alias>FK5 21</alias>
+    <alias>Gaia DR2 418551920279473536</alias>
+    <alias>Gaia DR3 418551920284673408</alias>
+    <alias>GC 792</alias>
+    <alias>GCRV 364</alias>
+    <alias>GEN# +1.00003712</alias>
+    <alias>GSC 03663-02668</alias>
+    <alias>HD 3712</alias>
+    <alias>HIC 3179</alias>
+    <alias>HIP 3179</alias>
+    <alias>HR 168</alias>
+    <alias>IDS 00348+5559 A</alias>
+    <alias>IRAS 00376+5615</alias>
+    <alias>IRC +60017</alias>
+    <alias>JP11 402</alias>
+    <alias>N30 133</alias>
+    <alias>NAME Schedar</alias>
+    <alias>PLX 114</alias>
+    <alias>PLX 114.00</alias>
+    <alias>PMC 90-93 15</alias>
+    <alias>PPM 25578</alias>
+    <alias>RAFGL 100</alias>
+    <alias>ROT 121</alias>
+    <alias>SAO 21609</alias>
+    <alias>SKY# 1065</alias>
+    <alias>TD1 360</alias>
+    <alias>TIC 312141546</alias>
+    <alias>TYC 3663-2668-1</alias>
+    <alias>UBV 517</alias>
+    <alias>UBV M 7548</alias>
+    <alias>V* alf Cas</alias>
+    <alias>WDS J00405+5632A</alias>
+    <alias>WEB 569</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:34:13z)==== -->

@@ -1,0 +1,73 @@
+258                                      SEXTANT ALTITUDE CORRECTIONS
+
+
+a marine sextant having an index error of 3.5' off the arc,      624. Correcting Horizontal Angles
+from a height of eye of 17 feet. The hs is 4°02.6', air tem-
+perature 2° F, and atmospheric pressure 29.67 inches.                 When a marine sextant is used to measure the horizon-
+Required: Ho using (1) Nautical Almanac and (2) Tables           tal angle between two objects, the result is not usually de-
+27 and 28.                                                       sired to a precision that makes correction necessary, unless
+                                                                 the sextant has an unusually large index error. However, if
+Solution:
+                                                                 precise results are desired, corrections of the first group on-
+              (1)  Mars             (2) Mars
+                                                                 ly of Section 612 are applied. If a personal error exists, it is
+               hs 4° 02.6'          hs 4° 02.6'
+                                                                 not likely to be the same as for altitudes. For measuring an-
+               IC    +3.5'         IC    +3.5'
+                                                                 gles between two objects differing widely in altitude, as be-
+                D    -4.0'           D    -4.0'
+                                                                 tween two stars, it is not likely that results will be required
+               ha 4° 02.1'        ha 4° 02.1'
+                                                                 to such precision that additional correction for the third,
+             St-P   -11.6'       St-P    -11.6'
+                                                                 fourth and fifth groups of Section 612 will be needed. If
+            add’l   +0.2'       add’l    +0.2'
+                                                                 they are, the method of application can be determined from
+              A4     -1.3'         T      -1.2'
+                                                                 the principles of spherical trigonometry, Section 145. In
+              Ho 3° 49.4'           B     +0.1'
+                                                                 this case, the altitudes of both bodies will also be needed.
+                                  Ho 3° 49.6'
+                                                                 Corrections for the second group of Section 612 are not ap-
+                                                                 plicable.
+    The solution for Jupiter and Saturn, and for stars, is
+identical with that of example 4, except, that the additional
+                                                                 625. Problems
+correction (phase and parallax) is omitted.
+                                                                 Use Appendix E for extracts from the 2024 Nautical Almanac.
+623. Back Sights
+
+    An altitude measured by facing away from the celestial       Section: 616a. At about GMT 0800 on June 2, 2024, the
+body being observed is called a back sight. It may be used         following bodies are observed with marine sextants hav-
+when an obstruction, such as another vessel, obscures the          ing an index error of 2.2' off the arc, using an artificial
+horizon under the body; when that horizon is indistinct; or        horizon: Sun (lower limb) hs 134°33.9', Moon (upper
+when observations are made in both directions, either to de-       limb) hs 77°23.4', Venus hs 98°04.6', Schedar hs
+termine dip or to avoid error due to suspected abnormal dip.       43°24.4'.
+Such an observation is possible only when the arc of the         Required: Ho of each observation.
+sextant is sufficiently long to permit measurement of the        Answer: Sun: Ho 67°33.6', Moon: Ho 39°11.9', Venus: Ho
+angle, which is the supplement of the altitude. For such an        49°02.7', Schedar: Ho 21°40.9'.
+observation of the Sun or Moon, the lower limb is observed
+when the image is brought below the horizon, appearing as        Section: 616b. At about GMT 0300 on June 2, 2024, the
+a normal upper limb observation, and vice versa. To correct        following bodies are observed with bubble sextants hav-
+such an altitude, subtract it from 180° and reverse the sign       ing no index error: Sun hs 23°51', Moon hs 52°20', Jupi-
+of corrections of the first two groups of Section 612 (nor-        ter hs 63°18', Eltanin hs 24 °45'.
+mally only index correction and dip).                            Required: Ho of each observation.
+                                                                 Answer: Sun: Ho 23°49', Moon: Ho 52°56', Jupiter: Ho
+Example: On June 2, 2024, a back sight is taken of the low-        63°18', Eltanin: Ho 24°43'.
+er limb of the Sun, with a marine sextant having an index
+error of 2'.0 on the arc, from a height of eye of 24 feet. The   Section: 618a. On June 2, 2024, the lower limb of the Sun
+measured sextant altitude is 118°41.4'. Note: As stated in         is observed with a marine sextant having an index error
+Section 613, the lower limb is observed when the image is          of l.8' off the arc, from a height of eye of 34 feet. The hs
+brought below the horizon, appearing as a normal upper             is 41°34.8'.
+limb observation.                                                Required: Ho.
+Required: Ho                                                     Answer: Ho 41°45.8'.
+
+Solution: 180° - 118°41.4' = hs 61°18.6'                         Section: 618b. On June 2, 2024, the upper limb of the Sun
+                     S                                             is observed with a marine sextant having no index error,
+             hs 61° 18.6'                                          from a height of eye of 30 feet. The hs is 15°21.7'.
+             IC       +2.0'                                      Required: Ho.
+              D       +4.8'                                      Answer: Ho 14°57.1'.
+             ha 61° 25.4'
+              L      +15.4'                                      Section: 618c. On June 2, 2024, the lower limb of the Sun
+            Ho 61° 40.8'                                           is observed with a marine sextant having an index error
+

@@ -1,0 +1,54 @@
+# tesseract OCR of pdftoppm -r 300 render of 2024_vol1.pdf page 387; values in fixtures verified by eye against the image
+SIGHT REDUCTION 375
+on the visible horizon. Stars and planets are on the celestial greater or less than the base argument). Record the
+horizon when they are approximately one Sun diameter amplitude and the difference between it and the base
+above the visible horizon. amplitude angle and label it Diff.
+
+¢« Compute the corrections due to latitude and declina-
+2018. Amplitude of a Body Observed on the Celestial tion not being exactly at a tabular value. Apply these
+Horizon corrections to obtain a final amplitude. The final
+amplitude is then converted to a true bearing. The
+Mariners may use Volume II, Table 22 (Amplitudes) to difference between the true bearing and the gyro
+determine the Sun's computed amplitude. The procedure is bearing gives the gyro error.
+similar to that done in Section 2017. Comparing the com-
+puted amplitude to the amplitude measured with the yt0- — Fyample: The DR latitude of a ship is 51° 24.6' N. The nav-
+compass determines the gyro error. In computing an ampli- igator observes the setting Sun on the celestial horizon. Its
+tude, interpolate the tabular amplitude angle for the — qecjination is N 19° 40.4’. Its observed bearing is 303° pgc.
+difference between the table arguments and the actual val- .
+aor : Required: Gyro error.
+ues of declination and latitude.
+Do this double interpolation of the amplitude angle as §9Jution: Interpolate in Table 22 for the Sun’s calculated
+follows: amplitude as follows. See Figure 2018.
+¢ Enter Volume II, Table 22 (Amplitudes) with the Find the tabulated values of latitude and declination
+nearest integral values of declination and latitude. closest to these actual values. In this case, these tabulated
+Extract a base amplitude angle. values are L = 51° and dec. = 19.5°. Record the amplitude
+* Reenter the table with the same declination argu- corresponding to these base values, 32.0°, as the base
+ment but with the latitude to the next tabulated value amplitude.
+(greater or less than the base latitude argument, Next, holding the base declination value constant at
+depending upon whether the actual latitude is greater = 19.5°, increase the value of latitude to the next tabulated
+or less than the base argument). Record the ampli- value: N 52°. Note that this value of latitude was increased
+tude and the difference between it and the base — because the actual latitude value was greater than the base
+amplitude angle and label it Diff. value of latitude. Record the tabulated amplitude for L =
+¢ Reenter the table with the base latitude argument but = 52° and dec. = 19.5°: 32.8°. Then, holding the base latitude
+with the declination to the next tabulated value value constant at 51°, increase the declination value to the
+(greater or less than the base declination argument, next tabulated value: 20°. Record the tabulated amplitude
+depending upon whether the actual declination is for L = 51° and dec. = 20°: 32.9°.
+TABLE 22
+Amplitudes
+TS
+Latitude Latitude
+ve[ ws | wee Yar] ns [ave] |e as] eas]
+0 18.0 | 18.5] 19.0 | 19.5 | 20.0 | 20.5 | 21.0} 21.5 | 22.0 | 22.5 | 23.0) 23.5) 24.0 0
+10 18.3 | 18.8) 19.3 | 19.8 | 20.3 | 20.8 | 21.3 | 21.8 | 22.4 | 22.9 | 23.4 | 23.9] 24.4 10
+15 18.7] 19.2 | 19.7} 20.2 | 20.7 | 21.3 | 21.8) 22.3 | 22.8 | 23.3) 23.9 | 24.4] 24.9 15
+20 19.2 | 19.7) 20.3 | 20.8 | 21.3 | 21.9 | 22.4 | 23.0 | 23.5 | 24.0 | 24.6) 25.1] 25.6 20
+25 19.9] 20.5 | 21.1 | 21.6 | 22.2 | 22.7 | 23.3 | 23.9 | 24.4 | 25.0 | 25.5 | 26.1] 26.7] 25
+49 28.1) 28.9 | 29.8) 30.6) 31.4 | 32.3 | 33.1] 34.0 | 34.8] 35.7) 36.6 | 37.4] 38.3] 49
+50 28.7 | 29.6 | 30.4 | 31.3 | 32.1 | 33.0] 33.9 | 34.8] 35.6] 36.5) 37.4 | 38.3] 39.3 50
+51 29.4 | 30.3 | 31.2 | 32.0] 82.9 | 33.8 | 34.7) 35.6 | 36.5 | 37.5) 38.4 | 39.3] 40.3 51
+52 30.1] 31.0 | 31.9 | 32.8] 33.7 | 34.7 | 35.6 | 36.5 | 37.5 | 38.4 | 39.4 | 40.4] 41.3 52
+53 30.9 | 31.8) 32.8 | 33.7 | 34.6 | 35.6 | 36.5 | 37.5 | 38.5 | 39.5 | 40.5 | 41.5] 42.5 53
+54 31.7 | 32.7 | 33.6 | 34.6 | 35.6 | 36.6 | 37.6 | 38.6 | 39.6 | 40.6) 41.7 | 42.7] 43.8 54
+55 22.6 | 33.6 | 34.6 | 35.6 | 36.6 | 37.6 | 38.7| 39.7 | 40.8| 41.9| 42.9] 44.0| 45.2] 55
+56 36.7 | 37.7) 38.8 | 39.9 | 41.0 | 42.1! 43.2 | 44.3) 45.5] 46.7 56
+Figure 2018. Extracts from Table 22.

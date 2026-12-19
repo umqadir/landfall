@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Sesame xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="https://vizier.cds.unistra.fr/xml/sesame_4x.xsd">
+<Target option="S">
+  <name>Spica</name>
+  <!-- Q130098 #1 -->
+  <Resolver name="Si=Simbad, all IDs (via url)"><!--delay: 0ms [0] -->
+    <INFO>from cache</INFO>
+    <oid>2140887</oid>
+    <oname>* alf Vir</oname>
+    <otype>bC*</otype>
+    <jpos>13:25:11.57 -11:09:40.7</jpos>
+    <jradeg>201.298247362</jradeg>
+    <jdedeg>-11.161319485</jdedeg>
+    <refPos>2007A&amp;A...474..653V</refPos>
+    <errRAmas>5.43</errRAmas><errDEmas>3.32</errDEmas>
+    <pm>
+      <v>52.29</v><e>0.72</e><q>A</q><r>2007A&amp;A...474..653V</r>
+      <pa>234</pa>
+      <pmRA>-42.35</pmRA><epmRA>0.37</epmRA>
+      <pmDE>-30.67</pmDE><epmDE>0.62</epmDE>
+    </pm>
+    <plx><v>13.06</v><e>0.70</e><q>A</q><r>2007A&amp;A...474..653V</r></plx>
+    <Vel><v>-3.310</v><e>0.780</e><q>A</q><r>2023ApJS..266...11B</r></Vel>
+    <spType>B1V</spType><spNum>0.00006E00.0030.0000000000000000</spNum>
+    <alias>1ES 1322-10.8</alias>
+    <alias>1RXS J132511.6-110932</alias>
+    <alias>2E 1322.5-1053</alias>
+    <alias>2E 3039</alias>
+    <alias>2MASS J13251158-1109404</alias>
+    <alias>2RE J132508-111117</alias>
+    <alias>2RE J1325-111</alias>
+    <alias>* 67 Vir</alias>
+    <alias>AKARI-IRC-V1 J1325115-110940</alias>
+    <alias>* alf Vir</alias>
+    <alias>ALS 14813</alias>
+    <alias>BD-10 3672</alias>
+    <alias>CCDM J13252-1109A</alias>
+    <alias>CSI-10 3672 1</alias>
+    <alias>EUVE J1325-11.1</alias>
+    <alias>FK5 498</alias>
+    <alias>GC 18144</alias>
+    <alias>GCRV 7963</alias>
+    <alias>GEN# +1.00116658</alias>
+    <alias>GSC 05547-01518</alias>
+    <alias>HD 116658</alias>
+    <alias>HGAM 623</alias>
+    <alias>HIC 65474</alias>
+    <alias>HIP 65474</alias>
+    <alias>HR 5056</alias>
+    <alias>IDS 13200-1038 A</alias>
+    <alias>IRAS 13225-1054</alias>
+    <alias>IRC -10286</alias>
+    <alias>JP11 2392</alias>
+    <alias>MCW 553</alias>
+    <alias>N30 3066</alias>
+    <alias>NAME Spica</alias>
+    <alias>PLX 3063</alias>
+    <alias>PMC 90-93 354</alias>
+    <alias>PPM 227262</alias>
+    <alias>RAFGL 1622</alias>
+    <alias>RBS 1263</alias>
+    <alias>RE J1325-110</alias>
+    <alias>RE J132512-110856</alias>
+    <alias>ROT 1963</alias>
+    <alias>RX J1325.2-1109</alias>
+    <alias>SACS 290</alias>
+    <alias>SAO 157923</alias>
+    <alias>SBC7 487</alias>
+    <alias>SBC9 766</alias>
+    <alias>SKY# 24751</alias>
+    <alias>TD1 16831</alias>
+    <alias>TIC 178999156</alias>
+    <alias>TYC 5547-1518-1</alias>
+    <alias>UBV 12103</alias>
+    <alias>UBV M 19362</alias>
+    <alias>uvby98 100116658</alias>
+    <alias>V* alf Vir</alias>
+    <alias>WDS J13252-1110A</alias>
+    <alias>WEB 11556</alias>
+  </Resolver>
+</Target>
+</Sesame>
+<!--- ====Done (2026-Nov-24,00:37:24z)==== -->
