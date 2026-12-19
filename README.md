@@ -2,6 +2,8 @@
 
 Landfall is a Quest 3 VR app for practising celestial navigation with a sextant, a chronometer and a glass globe on the deck of a yacht in mid-ocean. The sky comes from a real ephemeris, and the corrections and sight reduction follow the Nautical Almanac's procedures.
 
+Trailer (90 s): [landfall-trailer.mp4](https://github.com/umqadir/landfall/releases/download/trailer/landfall-trailer.mp4)
+
 ## Requirements
 
 | Item | Version or note |
